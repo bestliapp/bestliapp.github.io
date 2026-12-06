@@ -23,7 +23,7 @@
     ja: ["訪問者がこのウェブサイトをどのように利用しているかを把握するため、GoogleアナリティクスのCookieを使用したいと考えています。Cookieは許可した場合にのみ設定されます。", "許可する", "拒否する", "Cookie設定", "プライバシーポリシー"],
     ko: ["방문자가 이 웹사이트를 어떻게 이용하는지 알아보기 위해 Google 애널리틱스 쿠키를 사용하고자 합니다. 허용하는 경우에만 설정됩니다.", "허용", "거부", "쿠키 설정", "개인정보 처리방침"],
     lt: ["Norėtume naudoti „Google Analytics“ slapukus, kad matytume, kaip lankytojai naudojasi šia svetaine. Jie nustatomi tik jums leidus.", "Leisti", "Atmesti", "Slapukų nustatymai", "Privatumo politika"],
-    lv: ["Vēlamies izmantot Google Analytics sīkdatnes, lai redzētu, kā apmeklētāji izmanto šo vietni. Tās tiek iestatītas tikai tad, ja tu tās atļauj.", "Atļaut", "Noraidīt", "Sīkdatņu iestatījumi", "Privātuma politika"],
+    lv: ["Vēlamies izmantot Google Analytics sīkdatnes, lai redzētu, kā apmeklētāji izmanto šo vietni. Tās tiek iestatītas tikai tad, ja jūs tās atļaujat.", "Atļaut", "Noraidīt", "Sīkdatņu iestatījumi", "Privātuma politika"],
     nl: ["We willen graag cookies van Google Analytics gebruiken om te zien hoe bezoekers deze website gebruiken. Ze worden alleen geplaatst als je ze toestaat.", "Toestaan", "Weigeren", "Cookie-instellingen", "Privacybeleid"],
     no: ["Vi vil gjerne bruke informasjonskapsler fra Google Analytics for å se hvordan besøkende bruker dette nettstedet. De settes bare hvis du tillater dem.", "Tillat", "Avslå", "Innstillinger for informasjonskapsler", "Personvernerklæring"],
     pl: ["Chcielibyśmy używać plików cookie Google Analytics, aby sprawdzać, jak odwiedzający korzystają z tej strony. Są zapisywane tylko wtedy, gdy na to pozwolisz.", "Zezwól", "Odrzuć", "Ustawienia cookies", "Polityka prywatności"],
