@@ -17,26 +17,26 @@
     fi: ["Haluaisimme käyttää Google Analyticsin evästeitä nähdäksemme, miten kävijät käyttävät tätä sivustoa. Ne asetetaan vain, jos sallit ne.", "Salli", "Hylkää", "Evästeasetukset", "Tietosuojakäytäntö"],
     fr: ["Nous aimerions utiliser les cookies de Google Analytics pour voir comment les visiteurs utilisent ce site. Ils ne sont déposés que si vous les autorisez.", "Autoriser", "Refuser", "Paramètres des cookies", "Politique de confidentialité"],
     hi: ["हम यह देखने के लिए Google Analytics कुकीज़ का उपयोग करना चाहेंगे कि विज़िटर इस वेबसाइट का उपयोग कैसे करते हैं। ये केवल तभी सेट होती हैं जब आप अनुमति देते हैं।", "अनुमति दें", "अस्वीकार करें", "कुकी सेटिंग्स", "गोपनीयता नीति"],
-    hr: ["Željeli bismo koristiti kolačiće Google Analyticsa kako bismo vidjeli kako posjetitelji koriste ovu web-stranicu. Postavljaju se samo ako ih dopustite.", "Dopusti", "Odbij", "Postavke kolačića", "Pravila privatnosti"],
-    hu: ["Szeretnénk Google Analytics sütiket használni, hogy lássuk, hogyan használják a látogatók ezt a weboldalt. Csak akkor kerülnek beállításra, ha engedélyezed őket.", "Engedélyezem", "Elutasítom", "Süti-beállítások", "Adatvédelmi tájékoztató"],
+    hr: ["Željeli bismo koristiti kolačiće Google Analyticsa kako bismo vidjeli kako posjetitelji koriste ovu web-stranicu. Postavljaju se samo ako ih dopustite.", "Dopusti", "Odbij", "Postavke kolačića", "Pravila o privatnosti"],
+    hu: ["Szeretnénk Google Analytics-sütiket használni, hogy lássuk, hogyan használják a látogatók ezt a weboldalt. Csak akkor állítjuk be őket, ha engedélyezed.", "Engedélyezem", "Elutasítom", "Süti-beállítások", "Adatvédelmi tájékoztató"],
     it: ["Vorremmo usare i cookie di Google Analytics per vedere come i visitatori usano questo sito. Vengono impostati solo se li consenti.", "Consenti", "Rifiuta", "Impostazioni cookie", "Informativa sulla privacy"],
-    ja: ["訪問者がこのウェブサイトをどのように利用しているかを把握するため、Google アナリティクスの Cookie を使用したいと考えています。許可した場合にのみ設定されます。", "許可する", "拒否する", "Cookie 設定", "プライバシーポリシー"],
+    ja: ["訪問者がこのウェブサイトをどのように利用しているかを把握するため、GoogleアナリティクスのCookieを使用したいと考えています。Cookieは許可した場合にのみ設定されます。", "許可する", "拒否する", "Cookie設定", "プライバシーポリシー"],
     ko: ["방문자가 이 웹사이트를 어떻게 이용하는지 알아보기 위해 Google 애널리틱스 쿠키를 사용하고자 합니다. 허용하는 경우에만 설정됩니다.", "허용", "거부", "쿠키 설정", "개인정보 처리방침"],
     lt: ["Norėtume naudoti „Google Analytics“ slapukus, kad matytume, kaip lankytojai naudojasi šia svetaine. Jie nustatomi tik jums leidus.", "Leisti", "Atmesti", "Slapukų nustatymai", "Privatumo politika"],
     lv: ["Vēlamies izmantot Google Analytics sīkdatnes, lai redzētu, kā apmeklētāji izmanto šo vietni. Tās tiek iestatītas tikai tad, ja tu tās atļauj.", "Atļaut", "Noraidīt", "Sīkdatņu iestatījumi", "Privātuma politika"],
     nl: ["We willen graag cookies van Google Analytics gebruiken om te zien hoe bezoekers deze website gebruiken. Ze worden alleen geplaatst als je ze toestaat.", "Toestaan", "Weigeren", "Cookie-instellingen", "Privacybeleid"],
     no: ["Vi vil gjerne bruke informasjonskapsler fra Google Analytics for å se hvordan besøkende bruker dette nettstedet. De settes bare hvis du tillater dem.", "Tillat", "Avslå", "Innstillinger for informasjonskapsler", "Personvernerklæring"],
     pl: ["Chcielibyśmy używać plików cookie Google Analytics, aby sprawdzać, jak odwiedzający korzystają z tej strony. Są zapisywane tylko wtedy, gdy na to pozwolisz.", "Zezwól", "Odrzuć", "Ustawienia cookies", "Polityka prywatności"],
-    pt: ["Gostaríamos de usar cookies do Google Analytics para ver como os visitantes usam este site. Só são definidos se os permitir.", "Permitir", "Recusar", "Definições de cookies", "Política de privacidade"],
+    pt: ["Gostaríamos de usar cookies do Google Analytics para ver como os visitantes usam este site. Só são definidos se os permitir.", "Permitir", "Recusar", "Definições de cookies", "Política de Privacidade"],
     ro: ["Am dori să folosim cookie-uri Google Analytics pentru a vedea cum folosesc vizitatorii acest site. Sunt setate doar dacă le permiți.", "Permite", "Refuză", "Setări cookie", "Politica de confidențialitate"],
     ru: ["Мы хотели бы использовать файлы cookie Google Analytics, чтобы видеть, как посетители пользуются этим сайтом. Они устанавливаются, только если вы это разрешите.", "Разрешить", "Отклонить", "Настройки cookie", "Политика конфиденциальности"],
-    sk: ["Radi by sme používali súbory cookie Google Analytics, aby sme videli, ako návštevníci používajú tento web. Nastavia sa len vtedy, keď ich povolíte.", "Povoliť", "Odmietnuť", "Nastavenia cookies", "Zásady ochrany súkromia"],
+    sk: ["Radi by sme používali súbory cookie Google Analytics, aby sme videli, ako návštevníci používajú tento web. Nastavia sa len vtedy, keď ich povolíte.", "Povoliť", "Odmietnuť", "Nastavenia cookies", "Zásady ochrany osobných údajov"],
     sl: ["Radi bi uporabljali piškotke Google Analytics, da bi videli, kako obiskovalci uporabljajo to spletno mesto. Nastavijo se le, če jih dovolite.", "Dovoli", "Zavrni", "Nastavitve piškotkov", "Politika zasebnosti"],
     sr: ["Желели бисмо да користимо колачиће Google Analytics-а да бисмо видели како посетиоци користе овај веб-сајт. Постављају се само ако их дозволите.", "Дозволи", "Одбиј", "Подешавања колачића", "Политика приватности"],
     "sr-Latn": ["Želeli bismo da koristimo kolačiće Google Analytics-a da bismo videli kako posetioci koriste ovaj veb-sajt. Postavljaju se samo ako ih dozvolite.", "Dozvoli", "Odbij", "Podešavanja kolačića", "Politika privatnosti"],
     sv: ["Vi vill gärna använda cookies från Google Analytics för att se hur besökare använder den här webbplatsen. De sätts bara om du tillåter dem.", "Tillåt", "Avböj", "Cookieinställningar", "Integritetspolicy"],
     th: ["เราต้องการใช้คุกกี้ของ Google Analytics เพื่อดูว่าผู้เยี่ยมชมใช้เว็บไซต์นี้อย่างไร คุกกี้จะถูกตั้งค่าก็ต่อเมื่อคุณอนุญาตเท่านั้น", "อนุญาต", "ปฏิเสธ", "การตั้งค่าคุกกี้", "นโยบายความเป็นส่วนตัว"],
-    tr: ["Ziyaretçilerin bu web sitesini nasıl kullandığını görmek için Google Analytics çerezlerini kullanmak istiyoruz. Bunlar yalnızca izin verirseniz ayarlanır.", "İzin ver", "Reddet", "Çerez ayarları", "Gizlilik Politikası"],
+    tr: ["Ziyaretçilerin bu web sitesini nasıl kullandığını görmek için Google Analytics çerezlerini kullanmak istiyoruz. Bu çerezler yalnızca izin verirseniz yerleştirilir.", "İzin ver", "Reddet", "Çerez ayarları", "Gizlilik Politikası"],
     uk: ["Ми хотіли б використовувати файли cookie Google Analytics, щоб бачити, як відвідувачі користуються цим вебсайтом. Вони встановлюються, лише якщо ви це дозволите.", "Дозволити", "Відхилити", "Налаштування cookie", "Політика конфіденційності"],
     "zh-Hans": ["我们希望使用 Google Analytics Cookie 来了解访客如何使用本网站。只有在您允许后才会设置这些 Cookie。", "允许", "拒绝", "Cookie 设置", "隐私政策"]
   };
@@ -151,7 +151,7 @@
     "bg", "ro", "el", "et", "lv", "lt", "ru", "uk", "tr", "hi", "th", "ja", "ko", "zh-Hans"];
   document.addEventListener("change", function (e) {
     var s = e.target;
-    if (!s || s.tagName !== "SELECT" || !(s.hasAttribute("data-lang-menu") || s.getAttribute("aria-label") === "Language")) return;
+    if (!s || s.tagName !== "SELECT" || !(s.hasAttribute("data-lang-menu") || /location\.href/.test(s.getAttribute("onchange") || ""))) return;
     var m = String(s.value).match(/\/([A-Za-z-]+)\/$/), c = m && CODES.indexOf(m[1]) >= 0 ? m[1] : "en";
     try { localStorage.setItem("bestli-lang", c === "nb" ? "no" : c); } catch (err) {}
   }, true);
