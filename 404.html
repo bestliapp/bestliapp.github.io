@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bestli</title>
+<title>Bestli</title><script src="/assets/i18n-runtime.js"></script>
 <!-- Generic, not per-business: link-preview crawlers (iMessage, WhatsApp, Slack, …) don't run
      this page's JS, so they only ever see this static markup, never the fetched business name —
      a real per-slug preview would need server-side rendering, which a static GitHub Pages site
@@ -45,7 +45,7 @@ img.banner{display:block}
 <body><div class="shell">
 <div class="wrap">
   <div class="card" id="card">
-    <div class="center" id="loading">Loading…</div>
+    <div class="center" id="loading" data-i18n="biz.loading">Loading…</div>
   </div>
   <a class="footer-brand" href="/"><img src="/assets/bestli-logo.webp" alt="">Bestli</a>
 </div>
@@ -86,17 +86,17 @@ img.banner{display:block}
 
   function storeButtons() {
     var b = [];
-    if (APP_STORE_URL) b.push('<a class="store" href="' + APP_STORE_URL + '"> Download on the App Store</a>');
-    if (PLAY_STORE_URL) b.push('<a class="store" href="' + PLAY_STORE_URL + '">▶ Get it on Google Play</a>');
-    return b.length ? '<div class="stores"><div class="hint">No Bestli yet? Get the free app:</div>' + b.join("") + '</div>' : "";
+    if (APP_STORE_URL) b.push('<a class="store" href="' + APP_STORE_URL + '"> ' + escapeHtml(BL_T("store.ios")) + '</a>');
+    if (PLAY_STORE_URL) b.push('<a class="store" href="' + PLAY_STORE_URL + '">▶ ' + escapeHtml(BL_T("store.android")) + '</a>');
+    return b.length ? '<div class="stores"><div class="hint">' + escapeHtml(BL_T("biz.noapp")) + '</div>' + b.join("") + '</div>' : "";
   }
 
   function notFound(card) {
     card.innerHTML =
       '<div class="center">' +
       '<div style="font-size:40px;margin-bottom:8px;">🔍</div>' +
-      '<div style="font-weight:600;margin-bottom:4px;color:#1c1c1c;">Business not found</div>' +
-      '<div style="font-size:13px;">This link may be out of date, or the business removed its page.</div>' +
+      '<div style="font-weight:600;margin-bottom:4px;color:#1c1c1c;">' + escapeHtml(BL_T("biz.notfound")) + '</div>' +
+      '<div style="font-size:13px;">' + escapeHtml(BL_T("biz.notfound.text")) + '</div>' +
       '</div>';
   }
 
@@ -104,7 +104,7 @@ img.banner{display:block}
     card.innerHTML =
       '<div class="center">' +
       '<div style="font-size:40px;margin-bottom:8px;">🤔</div>' +
-      '<div style="font-weight:600;color:#1c1c1c;">Page not found</div>' +
+      '<div style="font-weight:600;color:#1c1c1c;">' + escapeHtml(BL_T("biz.pagenotfound")) + '</div>' +
       '</div>';
   }
 
@@ -146,8 +146,7 @@ img.banner{display:block}
       var ratingHtml = "";
       if (biz.reviews && Number(biz.reviews) > 0) {
         var n = Number(biz.reviews);
-        ratingHtml = '<div class="rating">★ ' + Number(biz.rating).toFixed(1) + ' · ' + n +
-          (n === 1 ? " review" : " reviews") + '</div>';
+        ratingHtml = '<div class="rating">★ ' + Number(biz.rating).toFixed(1) + ' · ' + escapeHtml(BL_N("biz.reviews", n)) + '</div>';
       }
 
       var addrHtml = biz.loc
@@ -169,9 +168,9 @@ img.banner{display:block}
 
       var svcHtml = "";
       if (services.length) {
-        svcHtml = '<div class="section-title">Services</div>' + services.slice(0, 8).map(function (s) {
+        svcHtml = '<div class="section-title">' + escapeHtml(BL_T("biz.services")) + '</div>' + services.slice(0, 8).map(function (s) {
           var price = (s.price != null) ? escapeHtml(money(s.price, biz.currency)) : "";
-          var dur = s.duration ? (escapeHtml(s.duration) + " min") : "";
+          var dur = s.duration ? escapeHtml(BL_N("biz.minutes", s.duration)) : "";
           return '<div class="svc"><div><div class="svc-name">' + escapeHtml(s.name) + '</div>' +
             (dur ? '<div class="svc-meta">' + dur + '</div>' : '') + '</div>' +
             '<div class="price">' + price + '</div></div>';
@@ -186,8 +185,8 @@ img.banner{display:block}
         '<div><h1>' + escapeHtml(biz.name) + '</h1>' + ratingHtml + '</div></div>' +
         '<div class="rows">' + addrHtml + phoneHtml + hoursHtml + '</div>' +
         svcHtml +
-        '<a class="cta" href="' + appLink + '">📱 Open in Bestli</a>' +
-        '<div class="hint">Opens directly if you already have the app installed.</div>' +
+        '<a class="cta" href="' + appLink + '">' + escapeHtml(BL_T("biz.open")) + '</a>' +
+        '<div class="hint">' + escapeHtml(BL_T("biz.openhint")) + '</div>' +
         storeButtons() + '</div>';
     })
     .catch(function () { notFound(card); });

@@ -145,6 +145,17 @@
     else if (choice !== "denied") showBanner();
   }
 
+  // Remember a language picked from a language menu, so the English pages stop sending the
+  // visitor to their system language (see the lang-redirect script in the English pages).
+  var CODES = ["en", "hu", "de", "fr", "it", "es", "nl", "pt", "da", "sv", "no", "nb", "fi", "pl", "cs", "sk", "sl", "hr", "sr", "sr-Latn",
+    "bg", "ro", "el", "et", "lv", "lt", "ru", "uk", "tr", "hi", "th", "ja", "ko", "zh-Hans"];
+  document.addEventListener("change", function (e) {
+    var s = e.target;
+    if (!s || s.tagName !== "SELECT" || s.getAttribute("aria-label") !== "Language") return;
+    var m = String(s.value).match(/\/([A-Za-z-]+)\/$/), c = m && CODES.indexOf(m[1]) >= 0 ? m[1] : "en";
+    try { localStorage.setItem("bestli-lang", c === "nb" ? "no" : c); } catch (err) {}
+  }, true);
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
