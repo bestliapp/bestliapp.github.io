@@ -151,7 +151,7 @@
     "bg", "ro", "el", "et", "lv", "lt", "ru", "uk", "tr", "hi", "th", "ja", "ko", "zh-Hans"];
   document.addEventListener("change", function (e) {
     var s = e.target;
-    if (!s || s.tagName !== "SELECT" || s.getAttribute("aria-label") !== "Language") return;
+    if (!s || s.tagName !== "SELECT" || !(s.hasAttribute("data-lang-menu") || s.getAttribute("aria-label") === "Language")) return;
     var m = String(s.value).match(/\/([A-Za-z-]+)\/$/), c = m && CODES.indexOf(m[1]) >= 0 ? m[1] : "en";
     try { localStorage.setItem("bestli-lang", c === "nb" ? "no" : c); } catch (err) {}
   }, true);
