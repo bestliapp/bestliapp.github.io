@@ -382,7 +382,17 @@
   "hfe67b59454": "Najděte službu a zarezervujte ji za minutu.",
   "hff1f48dc5b": "Připomínka večer předem, s časem, adresou a pracovníkem",
   "hff96b69f4f": "Přehled příjmů v Bestli na telefonu",
-  "h03688ba6aa": "Časté dotazy"
+  "h03688ba6aa": "Časté dotazy",
+  "h556be61c03": "Skupinové lekce",
+  "h96a877bc97": "Skupinové lekce (brzy)",
+  "he4115be258": "Již brzy",
+  "h93486d1144": "Týdenní rozvrh a k tomu jednorázové lekce, třeba workshopy",
+  "h872ac5da82": "Počet míst na lekci – klienti vidí, kolik jich zbývá",
+  "h36b85f103b": "Klienti si rezervují místo pro sebe i své přátele",
+  "h215e68e129": "Seznam účastníků: označte u všech najednou účast nebo nedostavení se",
+  "hcc8330a0c3": "Přesuňte nebo zrušte lekci a všichni přihlášení dostanou zprávu",
+  "h39fc9822b1": "Mohu vést skupinové lekce?",
+  "h9fd23c4a41": "Brzy. Do Bestli přicházejí skupinové lekce: týdenní rozvrh a jednorázové lekce s pevným počtem míst, klienti, kteří si rezervují místo pro sebe i své přátele, a seznam účastníků, kde označíte všechny najednou. Do té doby Bestli zvládá individuální rezervace a můžete povolit, aby si stejný čas rezervovalo více klientů (místa nebo pracovníci, kteří pracují vedle sebe)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Obnovení hesla",

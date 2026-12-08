@@ -382,7 +382,17 @@
   "hfe67b59454": "Poiščite storitev in jo rezervirajte v minuti.",
   "hff1f48dc5b": "Opomnik večer prej, s časom, naslovom in osebo",
   "hff96b69f4f": "Pregled prihodkov v Bestli na telefonu",
-  "h03688ba6aa": "Pogosta vprašanja"
+  "h03688ba6aa": "Pogosta vprašanja",
+  "h556be61c03": "Skupinske vadbe",
+  "h96a877bc97": "Skupinske vadbe (kmalu)",
+  "he4115be258": "Kmalu",
+  "h93486d1144": "Tedenski urnik in enkratni termini, kot so delavnice",
+  "h872ac5da82": "Število mest na termin – stranke vidijo, koliko jih je še prostih",
+  "h36b85f103b": "Stranke rezervirajo mesto zase in za svoje prijatelje",
+  "h215e68e129": "Seznam udeležencev: vsem naenkrat označite prisotnost ali neudeležbo",
+  "hcc8330a0c3": "Prestavite ali odpovejte termin in vsak, ki je rezerviral, prejme obvestilo",
+  "h39fc9822b1": "Ali lahko vodim skupinske vadbe?",
+  "h9fd23c4a41": "Kmalu. V Bestli prihajajo skupinske vadbe: tedenski urnik in enkratni termini z določenim številom mest, stranke, ki rezervirajo mesto zase in za svoje prijatelje, in seznam udeležencev, na katerem označite vse naenkrat. Do takrat Bestli upravlja posamezne termine, lahko pa omogočite, da več strank rezervira isti čas (mesta ali zaposleni, ki delajo drug ob drugem)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Ponastavitev gesla",

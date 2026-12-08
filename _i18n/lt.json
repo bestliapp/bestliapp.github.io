@@ -382,7 +382,17 @@
   "hfe67b59454": "Raskite paslaugą ir rezervuokite ją per minutę.",
   "hff1f48dc5b": "Priminimas išvakarėse su laiku, adresu ir darbuotoju",
   "hff96b69f4f": "Bestli pajamų apžvalga telefone",
-  "h03688ba6aa": "DUK"
+  "h03688ba6aa": "DUK",
+  "h556be61c03": "Grupiniai užsiėmimai",
+  "h96a877bc97": "Grupiniai užsiėmimai (netrukus)",
+  "he4115be258": "Netrukus",
+  "h93486d1144": "Savaitės tvarkaraštis ir vienkartiniai užsiėmimai, pavyzdžiui, dirbtuvės",
+  "h872ac5da82": "Vietų skaičius kiekvienam užsiėmimui, o klientai mato, kiek vietų liko",
+  "h36b85f103b": "Klientai rezervuoja vietą sau ir savo draugams",
+  "h215e68e129": "Dalyvių sąrašas: visus iš karto pažymėkite kaip atvykusius arba neatvykusius",
+  "hcc8330a0c3": "Perkelkite arba atšaukite užsiėmimą, ir visi užsiregistravę gaus pranešimą",
+  "h39fc9822b1": "Ar galiu vesti grupinius užsiėmimus?",
+  "h9fd23c4a41": "Netrukus. Bestli atsiras grupiniai užsiėmimai: savaitės tvarkaraštis ir vienkartiniai užsiėmimai su nustatytu vietų skaičiumi, klientai, rezervuojantys vietą sau ir savo draugams, ir dalyvių sąrašas, kuriame visus pažymite iš karto. Iki tol Bestli tvarko individualius vizitus, o jūs galite leisti keliems klientams rezervuoti tą patį laiką (šalia vienas kito dirbančios darbo vietos ar darbuotojai)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Slaptažodžio atkūrimas",

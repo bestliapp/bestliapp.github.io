@@ -382,7 +382,17 @@
   "hfe67b59454": "Encontre um serviço e marque-o num minuto.",
   "hff1f48dc5b": "Um lembrete na véspera à noite, com hora, morada e membro da equipa",
   "hff96b69f4f": "Resumo de receitas do Bestli num telemóvel",
-  "h03688ba6aa": "Perguntas frequentes"
+  "h03688ba6aa": "Perguntas frequentes",
+  "h556be61c03": "Aulas de grupo",
+  "h96a877bc97": "Aulas de grupo (em breve)",
+  "he4115be258": "Em breve",
+  "h93486d1144": "Um horário semanal, mais sessões avulsas como workshops",
+  "h872ac5da82": "Lugares por sessão, com os lugares disponíveis visíveis para os clientes",
+  "h36b85f103b": "Os clientes reservam um lugar para si e para os amigos",
+  "h215e68e129": "Lista de participantes: marque todos como concluídos ou como faltas de uma só vez",
+  "hcc8330a0c3": "Altere ou cancele uma sessão, e todos os inscritos são avisados",
+  "h39fc9822b1": "Posso dar aulas de grupo?",
+  "h9fd23c4a41": "Em breve. As aulas de grupo estão a chegar ao Bestli: um horário semanal e sessões avulsas com um número definido de lugares, clientes que reservam um lugar para si e para os amigos, e uma lista de participantes onde marca todos de uma só vez. Até lá, o Bestli gere marcações individuais, e pode permitir que vários clientes reservem a mesma hora (cadeiras ou profissionais a trabalhar lado a lado)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Repor palavra-passe",

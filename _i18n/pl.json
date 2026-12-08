@@ -382,7 +382,17 @@
   "hfe67b59454": "Znajdź usługę i zarezerwuj ją w minutę.",
   "hff1f48dc5b": "Przypomnienie wieczorem przed wizytą, z godziną, adresem i pracownikiem",
   "hff96b69f4f": "Przegląd przychodów w Bestli na telefonie",
-  "h03688ba6aa": "FAQ"
+  "h03688ba6aa": "FAQ",
+  "h556be61c03": "Zajęcia grupowe",
+  "h96a877bc97": "Zajęcia grupowe (wkrótce)",
+  "he4115be258": "Wkrótce",
+  "h93486d1144": "Grafik tygodniowy oraz zajęcia jednorazowe, np. warsztaty",
+  "h872ac5da82": "Liczba miejsc na zajęcia, a klienci widzą, ile zostało wolnych",
+  "h36b85f103b": "Klienci rezerwują miejsce dla siebie i znajomych",
+  "h215e68e129": "Lista uczestników: oznacz wszystkich jednym ruchem jako obecnych lub nieobecnych",
+  "hcc8330a0c3": "Przenieś lub odwołaj zajęcia, a każdy zapisany dostanie powiadomienie",
+  "h39fc9822b1": "Czy mogę prowadzić zajęcia grupowe?",
+  "h9fd23c4a41": "Wkrótce. Zajęcia grupowe pojawią się w Bestli: grafik tygodniowy i zajęcia jednorazowe z określoną liczbą miejsc, klienci rezerwujący miejsce dla siebie i znajomych oraz lista uczestników, na której oznaczasz wszystkich jednym ruchem. Do tego czasu Bestli obsługuje wizyty indywidualne, a Ty możesz pozwolić kilku klientom zarezerwować tę samą godzinę (stanowiska lub pracownicy pracujący obok siebie)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Resetowanie hasła",

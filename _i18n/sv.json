@@ -382,7 +382,17 @@
   "hfe67b59454": "Hitta en tjänst och boka den på en minut.",
   "hff1f48dc5b": "En påminnelse kvällen innan, med tid, adress och personal",
   "hff96b69f4f": "Intäktsöversikt i Bestli på en telefon",
-  "h03688ba6aa": "Vanliga frågor"
+  "h03688ba6aa": "Vanliga frågor",
+  "h556be61c03": "Gruppklasser",
+  "h96a877bc97": "Gruppklasser (snart)",
+  "he4115be258": "Kommer snart",
+  "h93486d1144": "Ett veckoschema, plus enstaka pass som workshoppar",
+  "h872ac5da82": "Platser per pass, och kunderna ser hur många som är kvar",
+  "h36b85f103b": "Kunder bokar en plats åt sig själva och sina vänner",
+  "h215e68e129": "Deltagarlista: markera alla som klara eller uteblivna på en gång",
+  "hcc8330a0c3": "Flytta eller ställ in ett pass, så får alla som bokat besked",
+  "h39fc9822b1": "Kan jag ha gruppklasser?",
+  "h9fd23c4a41": "Snart. Gruppklasser kommer till Bestli: ett veckoschema och enstaka pass med ett bestämt antal platser, kunder som bokar en plats åt sig själva och sina vänner, och en deltagarlista där du markerar alla på en gång. Fram till dess hanterar Bestli enskilda bokningar, och du kan låta flera kunder boka samma tid (stolar eller personal som arbetar sida vid sida)."
  },
  "runtime": {
   "reset.doctitle": "Bestli – Återställ lösenord",

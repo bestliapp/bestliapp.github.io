@@ -382,7 +382,17 @@
   "hfe67b59454": "Löydä palvelu ja varaa se minuutissa.",
   "hff1f48dc5b": "Muistutus edellisenä iltana, jossa aika, osoite ja työntekijä",
   "hff96b69f4f": "Bestlin tulonäkymä puhelimessa",
-  "h03688ba6aa": "UKK"
+  "h03688ba6aa": "UKK",
+  "h556be61c03": "Ryhmätunnit",
+  "h96a877bc97": "Ryhmätunnit (tulossa)",
+  "he4115be258": "Tulossa pian",
+  "h93486d1144": "Viikko-ohjelma sekä kertaluontoiset tunnit, kuten työpajat",
+  "h872ac5da82": "Paikkamäärä kerralle, ja asiakkaat näkevät jäljellä olevat paikat",
+  "h36b85f103b": "Asiakkaat varaavat paikan itselleen ja ystävilleen",
+  "h215e68e129": "Osallistujalista: merkitse kaikki kerralla saapuneiksi tai saapumatta jääneiksi",
+  "hcc8330a0c3": "Siirrä tai peru kerta, niin jokainen varaaja saa tiedon",
+  "h39fc9822b1": "Voinko pitää ryhmätunteja?",
+  "h9fd23c4a41": "Pian. Ryhmätunnit ovat tulossa Bestliin: viikko-ohjelma ja kertaluontoiset tunnit tietyllä paikkamäärällä, asiakkaat varaavat paikan itselleen ja ystävilleen, ja osallistujalistalla merkitset kaikki kerralla. Siihen asti Bestli hoitaa yksittäiset ajanvaraukset, ja voit antaa useamman asiakkaan varata saman ajan (tuolit tai työntekijät, jotka työskentelevät rinnakkain)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Salasanan vaihto",

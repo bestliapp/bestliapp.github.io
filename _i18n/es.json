@@ -382,7 +382,17 @@
   "hfe67b59454": "Encuentra un servicio y resérvalo en un minuto.",
   "hff1f48dc5b": "Un recordatorio la tarde anterior, con hora, dirección y personal",
   "hff96b69f4f": "Resumen de ingresos de Bestli en un móvil",
-  "h03688ba6aa": "Preguntas frecuentes"
+  "h03688ba6aa": "Preguntas frecuentes",
+  "h556be61c03": "Clases grupales",
+  "h96a877bc97": "Clases grupales (pronto)",
+  "he4115be258": "Próximamente",
+  "h93486d1144": "Un horario semanal, además de sesiones puntuales como talleres",
+  "h872ac5da82": "Plazas por sesión, y los clientes ven cuántas quedan",
+  "h36b85f103b": "Los clientes reservan plaza para ellos y sus amigos",
+  "h215e68e129": "Lista de asistentes: marca a todos como atendidos o «no se presentó» de una vez",
+  "hcc8330a0c3": "Mueve o cancela una sesión y se avisa a todos los que reservaron",
+  "h39fc9822b1": "¿Puedo ofrecer clases grupales?",
+  "h9fd23c4a41": "Pronto. Las clases grupales llegan a Bestli: un horario semanal y sesiones puntuales con un número fijo de plazas, clientes que reservan plaza para ellos y sus amigos, y una lista de asistentes donde marcas a todos de una vez. Mientras tanto, Bestli gestiona citas individuales, y puedes permitir que varios clientes reserven la misma hora (puestos o empleados que trabajan a la vez)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Restablecer contraseña",

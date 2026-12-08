@@ -382,7 +382,17 @@
   "hfe67b59454": "Keress szolgáltatást, és foglald le egy perc alatt.",
   "hff1f48dc5b": "Emlékeztető előző este az időponttal, címmel és munkatárssal",
   "hff96b69f4f": "A Bestli bevételi áttekintése telefonon",
-  "h03688ba6aa": "GYIK"
+  "h03688ba6aa": "GYIK",
+  "h556be61c03": "Csoportos órák",
+  "h96a877bc97": "Csoportos órák (hamarosan)",
+  "he4115be258": "Hamarosan",
+  "h93486d1144": "Heti órarend, plusz egyszeri alkalmak, például workshopok",
+  "h872ac5da82": "Alkalmanként megadott számú hely, az ügyfelek látják, hány maradt",
+  "h36b85f103b": "Az ügyfelek magukra és a barátaikra is foglalhatnak helyet",
+  "h215e68e129": "Résztvevőlista: egyszerre jelölhetsz mindenkit megjelentnek vagy meg nem jelentnek",
+  "hcc8330a0c3": "Áthelyezhetsz vagy lemondhatsz egy alkalmat, és minden foglaló értesítést kap",
+  "h39fc9822b1": "Tarthatok csoportos órákat?",
+  "h9fd23c4a41": "Hamarosan. Érkeznek a csoportos órák a Bestlibe: heti órarend és egyszeri alkalmak meghatározott számú hellyel, az ügyfelek magukra és a barátaikra is foglalhatnak helyet, a résztvevőlistán pedig egyszerre jelölhetsz mindenkit. Addig a Bestli egyéni időpontokat kezel, és beállíthatod, hogy több ügyfél is foglalhassa ugyanazt az időpontot (egymás mellett dolgozó székek vagy munkatársak)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Jelszó visszaállítása",

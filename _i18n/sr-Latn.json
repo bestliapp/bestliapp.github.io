@@ -382,7 +382,17 @@
   "hfe67b59454": "Pronađite uslugu i rezervišite je za minut.",
   "hff1f48dc5b": "Podsetnik veče pre, sa vremenom, adresom i zaposlenim",
   "hff96b69f4f": "Pregled prihoda u Bestli-ju na telefonu",
-  "h03688ba6aa": "Pitanja"
+  "h03688ba6aa": "Pitanja",
+  "h556be61c03": "Grupni časovi",
+  "h96a877bc97": "Grupni časovi (uskoro)",
+  "he4115be258": "Uskoro",
+  "h93486d1144": "Nedeljni raspored i jednokratni termini, poput radionica",
+  "h872ac5da82": "Broj mesta po terminu, a klijenti vide koliko ih je još slobodno",
+  "h36b85f103b": "Klijenti rezervišu mesto za sebe i svoje prijatelje",
+  "h215e68e129": "Spisak učesnika: svima odjednom označite dolazak ili nedolazak",
+  "hcc8330a0c3": "Pomerite ili otkažite termin i svi koji su rezervisali dobiće obaveštenje",
+  "h39fc9822b1": "Mogu li da vodim grupne časove?",
+  "h9fd23c4a41": "Uskoro. Grupni časovi stižu u Bestli: nedeljni raspored i jednokratni termini sa određenim brojem mesta, klijenti koji rezervišu mesto za sebe i svoje prijatelje i spisak učesnika na kome svima odjednom označavate dolazak. Dotle Bestli upravlja pojedinačnim terminima, a možete da dozvolite da više klijenata rezerviše isto vreme (mesta ili zaposleni koji rade jedan pored drugog)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Resetovanje lozinke",

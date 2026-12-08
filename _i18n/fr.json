@@ -382,7 +382,17 @@
   "hfe67b59454": "Trouvez un service et réservez-le en une minute.",
   "hff1f48dc5b": "Un rappel la veille au soir, avec l’heure, l’adresse et le membre du personnel",
   "hff96b69f4f": "Aperçu des revenus dans Bestli sur un téléphone",
-  "h03688ba6aa": "FAQ"
+  "h03688ba6aa": "FAQ",
+  "h556be61c03": "Cours collectifs",
+  "h96a877bc97": "Cours collectifs (bientôt)",
+  "he4115be258": "Bientôt disponible",
+  "h93486d1144": "Un emploi du temps hebdomadaire, plus des séances ponctuelles comme des ateliers",
+  "h872ac5da82": "Un nombre de places par séance, avec les places restantes affichées aux clients",
+  "h36b85f103b": "Les clients réservent une place pour eux et leurs amis",
+  "h215e68e129": "Liste des participants : marquez tout le monde comme terminé ou absent en une fois",
+  "hcc8330a0c3": "Déplacez ou annulez une séance, et chaque inscrit est prévenu",
+  "h39fc9822b1": "Puis-je proposer des cours collectifs ?",
+  "h9fd23c4a41": "Bientôt. Les cours collectifs arrivent sur Bestli : un emploi du temps hebdomadaire et des séances ponctuelles avec un nombre de places défini, des clients qui réservent une place pour eux et leurs amis, et une liste des participants où vous marquez tout le monde en une fois. D’ici là, Bestli gère les rendez-vous individuels, et vous pouvez permettre à plusieurs clients de réserver le même créneau (postes ou collaborateurs travaillant côte à côte)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Réinitialiser le mot de passe",

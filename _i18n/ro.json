@@ -382,7 +382,17 @@
   "hfe67b59454": "Găsește un serviciu și rezervă-l într-un minut.",
   "hff1f48dc5b": "Un memento cu o seară înainte, cu ora, adresa și angajatul",
   "hff96b69f4f": "Situația veniturilor în Bestli pe un telefon",
-  "h03688ba6aa": "Întrebări"
+  "h03688ba6aa": "Întrebări",
+  "h556be61c03": "Clase de grup",
+  "h96a877bc97": "Clase de grup (în curând)",
+  "he4115be258": "În curând",
+  "h93486d1144": "Un orar săptămânal, plus sesiuni unice, cum ar fi atelierele",
+  "h872ac5da82": "Locuri pe sesiune, iar clienții văd câte au mai rămas",
+  "h36b85f103b": "Clienții rezervă un loc pentru ei și pentru prietenii lor",
+  "h215e68e129": "Lista participanților: îi marchezi pe toți deodată ca prezenți sau neprezentați",
+  "hcc8330a0c3": "Mută sau anulează o sesiune, iar fiecare persoană care a rezervat este anunțată",
+  "h39fc9822b1": "Pot ține clase de grup?",
+  "h9fd23c4a41": "În curând. Clasele de grup vin în Bestli: un orar săptămânal și sesiuni unice cu un număr stabilit de locuri, clienți care rezervă un loc pentru ei și pentru prietenii lor și o listă a participanților în care îi marchezi pe toți deodată. Până atunci, Bestli gestionează programări individuale și poți permite mai multor clienți să rezerve aceeași oră (scaune sau angajați care lucrează în paralel)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Resetează parola",

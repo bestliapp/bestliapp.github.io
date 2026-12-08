@@ -382,7 +382,17 @@
   "hfe67b59454": "Finn en tjeneste og bestill på et minutt.",
   "hff1f48dc5b": "En påminnelse kvelden før, med tid, adresse og ansatt",
   "hff96b69f4f": "Inntektsoversikt i Bestli på en telefon",
-  "h03688ba6aa": "Spørsmål og svar"
+  "h03688ba6aa": "Spørsmål og svar",
+  "h556be61c03": "Gruppetimer",
+  "h96a877bc97": "Gruppetimer (snart)",
+  "he4115be258": "Kommer snart",
+  "h93486d1144": "En ukeplan, pluss enkeltstående timer som workshoper",
+  "h872ac5da82": "Plasser per økt, og kundene ser hvor mange som er igjen",
+  "h36b85f103b": "Kunder bestiller plass til seg selv og vennene sine",
+  "h215e68e129": "Deltakerliste: merk alle som ferdige eller ikke møtt på én gang",
+  "hcc8330a0c3": "Flytt eller avlys en økt, og alle som har bestilt, får beskjed",
+  "h39fc9822b1": "Kan jeg ha gruppetimer?",
+  "h9fd23c4a41": "Snart. Gruppetimer kommer til Bestli: en ukeplan og enkeltstående timer med et fast antall plasser, kunder som bestiller plass til seg selv og vennene sine, og en deltakerliste der du merker alle på én gang. Inntil da håndterer Bestli enkeltavtaler, og du kan la flere kunder bestille samme tid (stoler eller ansatte som jobber side om side)."
  },
  "runtime": {
   "reset.doctitle": "Bestli – Tilbakestill passord",

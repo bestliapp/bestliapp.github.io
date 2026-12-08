@@ -382,7 +382,17 @@
   "hfe67b59454": "Bir hizmet bul ve bir dakikada randevu al.",
   "hff1f48dc5b": "Önceki akşam saat, adres ve personel bilgisiyle hatırlatma",
   "hff96b69f4f": "Telefonda Bestli gelir özeti",
-  "h03688ba6aa": "SSS"
+  "h03688ba6aa": "SSS",
+  "h556be61c03": "Grup dersleri",
+  "h96a877bc97": "Grup dersleri (yakında)",
+  "he4115be258": "Yakında",
+  "h93486d1144": "Haftalık program ve atölye gibi tek seferlik seanslar",
+  "h872ac5da82": "Seans başına kontenjan; müşteriler kalan yerleri görür",
+  "h36b85f103b": "Müşteriler kendileri ve arkadaşları için yer ayırtır",
+  "h215e68e129": "Katılımcı listesi: herkesi tek seferde geldi ya da gelmedi olarak işaretle",
+  "hcc8330a0c3": "Bir seansı taşı ya da iptal et, rezervasyon yapan herkese bildirim gider",
+  "h39fc9822b1": "Grup dersleri verebilir miyim?",
+  "h9fd23c4a41": "Yakında. Grup dersleri Bestli'ye geliyor: haftalık program ve belirli kontenjanlı tek seferlik seanslar, kendileri ve arkadaşları için yer ayırtan müşteriler ve herkesi tek seferde işaretlediğin bir katılımcı listesi. O zamana kadar Bestli bireysel randevuları yönetir; birden fazla müşterinin aynı saate rezervasyon yapmasına izin verebilirsin (yan yana çalışan koltuklar veya personel)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Şifre sıfırlama",

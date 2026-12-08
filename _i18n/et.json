@@ -382,7 +382,17 @@
   "hfe67b59454": "Leia teenus ja broneeri see minutiga.",
   "hff1f48dc5b": "Meeldetuletus eelmisel õhtul koos aja, aadressi ja töötajaga",
   "hff96b69f4f": "Bestli tulude ülevaade telefonis",
-  "h03688ba6aa": "KKK"
+  "h03688ba6aa": "KKK",
+  "h556be61c03": "Rühmatunnid",
+  "h96a877bc97": "Rühmatunnid (peagi)",
+  "he4115be258": "Peagi tulekul",
+  "h93486d1144": "Nädala ajakava ja lisaks ühekordsed tunnid, näiteks töötoad",
+  "h872ac5da82": "Kohtade arv tunnis – kliendid näevad, mitu kohta on alles",
+  "h36b85f103b": "Kliendid broneerivad koha endale ja oma sõpradele",
+  "h215e68e129": "Osalejate nimekiri: märgi kõik korraga osalenuks või mitteilmunuks",
+  "hcc8330a0c3": "Muuda tunni aega või tühista see ja kõik broneerijad saavad teate",
+  "h39fc9822b1": "Kas saan pidada rühmatunde?",
+  "h9fd23c4a41": "Peagi. Rühmatunnid on Bestlisse tulemas: nädala ajakava ja ühekordsed tunnid kindla kohtade arvuga, kliendid saavad broneerida koha endale ja oma sõpradele ning osalejate nimekirjas märgid kõik korraga. Seni haldab Bestli üksikbroneeringuid ja saad lubada mitmel kliendil sama aja broneerida (kõrvuti töötavad töökohad või töötajad)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Parooli lähtestamine",

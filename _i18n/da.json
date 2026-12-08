@@ -382,7 +382,17 @@
   "hfe67b59454": "Find en ydelse, og book den på et minut.",
   "hff1f48dc5b": "En påmindelse aftenen før, med tid, adresse og medarbejder",
   "hff96b69f4f": "Omsætningsoversigt i Bestli på en telefon",
-  "h03688ba6aa": "FAQ"
+  "h03688ba6aa": "FAQ",
+  "h556be61c03": "Hold",
+  "h96a877bc97": "Hold (snart)",
+  "he4115be258": "Kommer snart",
+  "h93486d1144": "Et ugeskema plus enkeltstående hold som workshops",
+  "h872ac5da82": "Pladser pr. hold, og kunderne kan se, hvor mange der er tilbage",
+  "h36b85f103b": "Kunder booker en plads til sig selv og deres venner",
+  "h215e68e129": "Deltagerliste: markér alle som færdige eller udeblevet på én gang",
+  "hcc8330a0c3": "Flyt eller aflys et hold, og alle, der har booket, får besked",
+  "h39fc9822b1": "Kan jeg have holdundervisning?",
+  "h9fd23c4a41": "Snart. Hold kommer til Bestli: et ugeskema og enkeltstående hold med et fast antal pladser, kunder, der booker en plads til sig selv og deres venner, og en deltagerliste, hvor du markerer alle på én gang. Indtil da håndterer Bestli individuelle aftaler, og du kan lade flere kunder booke samme tid (stole eller medarbejdere, der arbejder side om side)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Nulstil adgangskode",

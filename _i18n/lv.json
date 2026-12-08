@@ -382,7 +382,17 @@
   "hfe67b59454": "Atrodiet pakalpojumu un rezervējiet to minūtes laikā.",
   "hff1f48dc5b": "Atgādinājums iepriekšējā vakarā ar laiku, adresi un darbinieku",
   "hff96b69f4f": "Bestli ieņēmumu pārskats tālrunī",
-  "h03688ba6aa": "BUJ"
+  "h03688ba6aa": "BUJ",
+  "h556be61c03": "Grupu nodarbības",
+  "h96a877bc97": "Grupu nodarbības (drīzumā)",
+  "he4115be258": "Drīzumā",
+  "h93486d1144": "Nedēļas grafiks, kā arī vienreizējas nodarbības, piemēram, darbnīcas",
+  "h872ac5da82": "Vietu skaits katrā nodarbībā, un klienti redz, cik vietu vēl ir brīvas",
+  "h36b85f103b": "Klienti rezervē vietu sev un saviem draugiem",
+  "h215e68e129": "Dalībnieku saraksts: atzīmējiet visus uzreiz kā ieradušos vai neieradušos",
+  "hcc8330a0c3": "Pārceliet vai atceliet nodarbību, un visi pieteikušies saņem paziņojumu",
+  "h39fc9822b1": "Vai varu vadīt grupu nodarbības?",
+  "h9fd23c4a41": "Drīzumā. Bestli tiks ieviestas grupu nodarbības: nedēļas grafiks un vienreizējas nodarbības ar noteiktu vietu skaitu, klienti, kas rezervē vietu sev un saviem draugiem, un dalībnieku saraksts, kurā visus atzīmējat uzreiz. Līdz tam Bestli pārvalda individuālus pierakstus, un jūs varat ļaut vairākiem klientiem rezervēt vienu un to pašu laiku (vietas vai darbinieki, kas strādā blakus)."
  },
  "runtime": {
   "reset.doctitle": "Bestli — Paroles atiestatīšana",
