@@ -50,7 +50,7 @@ INLINE = {"a", "strong", "em", "b", "i", "br", "small", "span", "code", "sup", "
 OPAQUE = {"script", "style", "svg", "noscript", "select"}
 ATTRS = ["alt", "aria-label", "title", "placeholder", "data-alt", "data-caption", "data-ios", "data-android", "data-label"]
 META = {("name", "description"), ("property", "og:title"), ("property", "og:description")}
-KEEP = {"Bestli", "Instagram", "App Store", "Google Play", "Bestli - Book Appointments"}
+KEEP = {"Bestli", "Instagram", "@bestliapp", "App Store", "Google Play", "Bestli - Book Appointments"}
 
 
 def key_of(text):
