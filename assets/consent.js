@@ -156,6 +156,21 @@
     try { localStorage.setItem("bestli-lang", c === "nb" ? "no" : c); } catch (err) {}
   }, true);
 
+
+  /* store_click: which store button was used, and where on the page. Sent only when Analytics was
+   * allowed (window.gtag exists only after consent). Store links open in a new page, so the event
+   * uses the beacon transport. */
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a || !loaded || !window.gtag) return;
+    var h = a.getAttribute("href") || "", store = /apps\.apple\.com/.test(h) ? "app_store" : /play\.google\.com/.test(h) ? "google_play" : "";
+    if (!store) return;
+    var sec = a.closest("section[id], header, footer, nav"), place = sec ? (sec.id || sec.tagName.toLowerCase()) : "page";
+    if (a.closest(".hero")) place = "hero";
+    var page = location.pathname.indexOf("/for/") >= 0 ? "profession" : location.pathname.indexOf("/guide") >= 0 ? "guide" : "home";
+    window.gtag("event", "store_click", { store: store, place: place, page_type: page, transport_type: "beacon" });
+  }, true);
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
