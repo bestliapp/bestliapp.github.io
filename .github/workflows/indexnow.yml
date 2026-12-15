@@ -1,0 +1,32 @@
+# Tells Bing (and the search engines that use its index: DuckDuckGo, Yahoo, ChatGPT search …)
+# which pages changed, right after GitHub Pages has published a push. The key below is public by
+# design: IndexNow checks it against /405446c2fcda26cb5c011e1b9edcd16f.txt on this site.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Submit changed pages
+        env:
+          KEY: 405446c2fcda26cb5c011e1b9edcd16f
+          HOST: bestliapp.github.io
+        run: |
+          # Changed .html files -> their public URLs (index.html -> folder URL).
+          urls=$(git diff --name-only HEAD~1 HEAD -- '*.html' \
+            | grep -v -E '^(_|404\.html|google|billing-|reset-password/|poster/|get/)' \
+            | sed -e 's#index\.html$##' -e "s#^#https://$HOST/#" | head -n 9000)
+          if [ -z "$urls" ]; then echo "No page changed."; exit 0; fi
+          echo "$urls"
+          # Give GitHub Pages time to publish the push first.
+          sleep 120
+          body=$(python3 -c 'import json,os,sys; print(json.dumps({"host": os.environ["HOST"], "key": os.environ["KEY"], "keyLocation": "https://%s/%s.txt" % (os.environ["HOST"], os.environ["KEY"]), "urlList": sys.stdin.read().split()}))' <<< "$urls")
+          curl -sS -o /dev/null -w "IndexNow: HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" --data "$body"

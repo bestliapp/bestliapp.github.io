@@ -234,6 +234,9 @@ def finish(page, s, l):
     s = re.sub(r'<html lang="[^"]*"', '<html lang="%s"' % l, s, count=1)
     s = re.sub(r'<link rel="canonical"[^>]*>(?:<link rel="alternate" hreflang[^>]*>)*', lambda m: head_links(page, l), s, count=1)
     s = re.sub(r'(<meta property="og:url" content=")[^"]*', r"\g<1>" + BASE + lang_url(page, l), s, count=1)
+    # The share image in the page's language (made by _seo/og.py), where there is one.
+    if os.path.isfile(os.path.join(ROOT, "assets", "og", l + ".jpg")):
+        s = s.replace("/assets/og/en.jpg", "/assets/og/%s.jpg" % l)
     s = re.sub(r'(<select[^>]*data-lang-menu[^>]*>).*?(</select>)', lambda m: m.group(1) + menu_options(page, l) + m.group(2), s, count=1, flags=re.S)
     if l != "en":
         s = re.sub(r'<script id="lang-redirect">.*?</script>', "", s, count=1, flags=re.S)

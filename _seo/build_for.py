@@ -146,7 +146,7 @@ def page(lang, slug, T, P):
 <meta property="og:title" content="%(title)s">
 <meta property="og:description" content="%(desc)s">
 <meta property="og:url" content="%(base)s%(me)s">
-<meta property="og:image" content="%(base)s/assets/bestli-logo.webp">
+<meta property="og:image" content="%(base)s/assets/og/%(lang)s.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
 <style>%(css)s</style>
