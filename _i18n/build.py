@@ -45,10 +45,10 @@ PAGES = [
     {"src": "ideas/index.html", "url": "/ideas/", "lang_url": "/ideas/{l}/"},
     {"src": "faq/index.html", "url": "/faq/", "lang_url": "/faq/{l}/"},
     {"src": "about/index.html", "url": "/about/", "lang_url": "/about/{l}/"},
+    {"src": "guide/index.html", "url": "/guide/", "lang_url": "/guide/{l}/"},
 ]
 # Hand-written sections that already exist per language (folder name per language code).
 SECTIONS = {
-    "guide": {c: c for c in CODES},
     "privacy": {c: ("sr" if c == "sr-Latn" else c) for c in CODES},
     "terms": {c: ("sr" if c == "sr-Latn" else c) for c in CODES},
 }
