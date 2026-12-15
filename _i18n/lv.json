@@ -190,7 +190,6 @@
   "h5179ac0a4e": "Mūzika un dejas",
   "h51b4aa1864": "Planšetē redzams vairāk",
   "h51bc1d852e": "Lietotnes ekrānuzņēmumi. Rinda ritinās nepārtraukti un apstājas, kad tai pievēršat fokusu vai uzvirzāt peli.",
-  "h51c1386ffc": "Bestli ir rezervēšanas lietotne ar visiem nepieciešamajiem uzņēmuma rīkiem: kalendārs, klienti, darbinieki, noteikumi, ieņēmumi un PVN. 29 veidu uzņēmumiem, kas strādā ar pierakstu, klientiem bez maksas, iPhone, iPad un Android ierīcēs.",
   "h52638b0bfe": "Rezervējiet laiku trīs pieskārienos.",
   "h5297d64566": "Bestli sadaļa Atklāt ar vietējiem uzņēmumiem tālrunī",
   "h529dcaf089": "Uzņēmuma kategorija",
@@ -370,7 +369,6 @@
   "hb5d81101db": "Lietotnes ekrāni",
   "hb62f4f6de6": "Noteikumi un nosacījumi",
   "hb6fffc5ab7": "Sākt no jauna",
-  "hb70e58dbda": "Bestli der jebkuram uzņēmumam, kas pārdod savu laiku ar pierakstu. Šīs ir 29 kategorijas, ko varat izvēlēties lietotnē.",
   "hb71b4e028a": "Rādīt lapu",
   "hb78308c7eb": "Skaistums un kopšana",
   "hb7eaa83a5d": "Jūsu valsts svētku dienas, pievienojamas ar vienu pieskārienu",
@@ -433,7 +431,6 @@
   "hd7a64d4490": "Grupu nodarbību filtrs sadaļā Atklāt, lai klienti atrastu jūsu nodarbības",
   "hd7cd3df98d": "Nodarbības un darbnīcas, katra vieta saskaitīta.",
   "hd88c0fba5b": "Uzņēmumiem",
-  "hd9287986dd": "Jebkurš uzņēmums, kas strādā ar pierakstu: skaistumkopšana un frizūras, veselība un fizioterapija, terapija, sports un koučings, privātstundas un valodas, mūzika, fotografēšana, pasākumi, uzkopšana, remonts, bērnu pieskatīšana, dzīvnieku aprūpe, auto pakalpojumi, tehnoloģijas un daudz kas cits — kopā 29 kategorijas. Pakalpojumi var būt klātienē, tiešsaistē vai abos veidos, un vienā laika logā var pieņemt vienu klientu vai grupu.",
   "hd96e49150c": "Bez maksas, bez abonementa",
   "hd97418944c": "Šodienas grafiks, kas gaidāms tālāk, un rezervācijas, kas gaida jūsu atbildi, — tiklīdz atverat lietotni.",
   "hd9c883a905": "Uz augšu",
@@ -514,6 +511,14 @@
   "hfe672238db": "Neierašanās rādītājs",
   "hfe67b59454": "Atrodiet pakalpojumu un rezervējiet to minūtes laikā.",
   "hff1f48dc5b": "Atgādinājums iepriekšējā vakarā ar laiku, adresi un darbinieku",
-  "hff96b69f4f": "Bestli ieņēmumu pārskats tālrunī"
+  "hff96b69f4f": "Bestli ieņēmumu pārskats tālrunī",
+  "h83a22f9698": "Bestli ir rezervēšanas lietotne ar visiem nepieciešamajiem uzņēmuma rīkiem: kalendārs, klienti, darbinieki, noteikumi, ieņēmumi un PVN. 33 veidu uzņēmumiem, kas strādā ar pierakstu, klientiem bez maksas, iPhone, iPad un Android ierīcēs.",
+  "ha038b6f7b8": "Bestli der jebkuram uzņēmumam, kas pārdod savu laiku ar pierakstu. Šīs ir 33 kategorijas, ko varat izvēlēties lietotnē.",
+  "h350a0ca70e": "Jebkurš uzņēmums, kas strādā ar pierakstu: skaistumkopšana un frizūras, veselība un fizioterapija, terapija, sports un koučings, privātstundas un valodas, mūzika, fotografēšana, pasākumi, uzkopšana, remonts, bērnu pieskatīšana, dzīvnieku aprūpe, auto pakalpojumi, tehnoloģijas un daudz kas cits — kopā 33 kategorijas. Pakalpojumi var būt klātienē, tiešsaistē vai abos veidos, un vienā laika logā var pieņemt vienu klientu vai grupu.",
+  "h6e6a6f2086": "Cits",
+  "h1b48d3f014": "Finanses",
+  "h902c91d94e": "Juridiskie",
+  "h35b259290e": "Pārtika",
+  "h19d4919c36": "Ceļojumi un ekskursijas"
  }
 }

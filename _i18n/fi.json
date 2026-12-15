@@ -189,7 +189,6 @@
   "h5179ac0a4e": "Musiikki ja tanssi",
   "h51b4aa1864": "Tabletilla näet enemmän",
   "h51bc1d852e": "Kuvakaappauksia sovelluksesta. Rivi vierii jatkuvasti ja pysähtyy, kun se saa kohdistuksen tai osoitin on sen päällä.",
-  "h51c1386ffc": "Bestli on ajanvaraussovellus, jonka ympärillä ovat yrityksen työkalut: kalenteri, asiakkaat, henkilökunta, säännöt, tulot ja ALV. 29 erilaiselle ajanvarauksella toimivalle yritystyypille, ilmainen asiakkaille, iPhonella, iPadilla ja Androidilla.",
   "h52638b0bfe": "Varaa aika kolmella napautuksella.",
   "h5297d64566": "Bestlin Löydä-näkymä paikallisine yrityksineen puhelimessa",
   "h529dcaf089": "Toimialaluokka",
@@ -369,7 +368,6 @@
   "hb5d81101db": "Sovelluksen näkymät",
   "hb62f4f6de6": "Säännöt ja ehdot",
   "hb6fffc5ab7": "Aloita alusta",
-  "hb70e58dbda": "Bestli sopii kaikille yrityksille, jotka myyvät aikaansa ajanvarauksella. Tässä ovat kaikki 29 kategoriaa, joista voit valita sovelluksessa.",
   "hb71b4e028a": "Näytä sivu",
   "hb78308c7eb": "Kauneus ja hoito",
   "hb7eaa83a5d": "Lisää maasi pyhäpäivät yhdellä napautuksella",
@@ -432,7 +430,6 @@
   "hd7a64d4490": "Ryhmätunnit-suodatin Löydä-näkymässä, jotta asiakkaat löytävät tuntisi",
   "hd7cd3df98d": "Ryhmätunnit ja työpajat, jokainen paikka laskettuna.",
   "hd88c0fba5b": "Yrityksille",
-  "hd9287986dd": "Kaikki ajanvarauksella toimivat yritykset: kauneus ja hiukset, terveys ja fysioterapia, terapia, urheilu ja valmennus, yksityisopetus ja kielet, musiikki, valokuvaus, tapahtumat, siivous, korjaukset, lastenhoito, lemmikkien hoito, autopalvelut, teknologia ja muut — yhteensä 29 kategoriaa. Palvelut voivat olla paikan päällä, verkossa tai molempia, ja aikaan voi mahtua yksi asiakas tai ryhmä.",
   "hd96e49150c": "Ilmainen, ei tilausmaksua",
   "hd97418944c": "Päivän aikataulu, mitä on tulossa ja sinua odottavat varaukset heti, kun avaat sovelluksen.",
   "hd9c883a905": "Takaisin ylös",
@@ -513,6 +510,14 @@
   "hfe672238db": "Saapumatta jättämisten osuus",
   "hfe67b59454": "Löydä palvelu ja varaa se minuutissa.",
   "hff1f48dc5b": "Muistutus edellisenä iltana, jossa aika, osoite ja työntekijä",
-  "hff96b69f4f": "Bestlin tulonäkymä puhelimessa"
+  "hff96b69f4f": "Bestlin tulonäkymä puhelimessa",
+  "h83a22f9698": "Bestli on ajanvaraussovellus, jonka ympärillä ovat yrityksen työkalut: kalenteri, asiakkaat, henkilökunta, säännöt, tulot ja ALV. 33 erilaiselle ajanvarauksella toimivalle yritystyypille, ilmainen asiakkaille, iPhonella, iPadilla ja Androidilla.",
+  "ha038b6f7b8": "Bestli sopii kaikille yrityksille, jotka myyvät aikaansa ajanvarauksella. Tässä ovat kaikki 33 kategoriaa, joista voit valita sovelluksessa.",
+  "h350a0ca70e": "Kaikki ajanvarauksella toimivat yritykset: kauneus ja hiukset, terveys ja fysioterapia, terapia, urheilu ja valmennus, yksityisopetus ja kielet, musiikki, valokuvaus, tapahtumat, siivous, korjaukset, lastenhoito, lemmikkien hoito, autopalvelut, teknologia ja muut — yhteensä 33 kategoriaa. Palvelut voivat olla paikan päällä, verkossa tai molempia, ja aikaan voi mahtua yksi asiakas tai ryhmä.",
+  "h6e6a6f2086": "Muu",
+  "h1b48d3f014": "Talous",
+  "h902c91d94e": "Juridiikka",
+  "h35b259290e": "Ruoka",
+  "h19d4919c36": "Matkat ja retket"
  }
 }

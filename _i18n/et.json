@@ -189,7 +189,6 @@
   "h5179ac0a4e": "Muusika ja tants",
   "h51b4aa1864": "Tahvelarvutis on ruumi rohkemaks",
   "h51bc1d852e": "Rakenduse kuvatõmmised. Rida kerib pidevalt ja peatub, kui see on fookuses või kursor on selle kohal.",
-  "h51c1386ffc": "Bestli on broneerimisrakendus koos ettevõtte tööriistadega: kalender, kliendid, personal, reeglid, tulud ja käibemaks. 29 liiki ettevõtetele, kes töötavad etteregistreerimisega, klientidele tasuta, iPhone'is, iPadis ja Androidis.",
   "h52638b0bfe": "Broneeri aeg kolme puudutusega.",
   "h5297d64566": "Bestli Avasta kohalike ettevõtetega telefonis",
   "h529dcaf089": "Tegevusala",
@@ -369,7 +368,6 @@
   "hb5d81101db": "Rakenduse vaated",
   "hb62f4f6de6": "Reeglid ja tingimused",
   "hb6fffc5ab7": "Alusta uuesti",
-  "hb70e58dbda": "Bestli sobib igale ettevõttele, mis müüb aega etteregistreerimisega. Need on 29 kategooriat, mida saad rakenduses valida.",
   "hb71b4e028a": "Näita lehte",
   "hb78308c7eb": "Ilu ja hoolitsus",
   "hb7eaa83a5d": "Lisa oma riigi riigipühad ühe puudutusega",
@@ -432,7 +430,6 @@
   "hd7a64d4490": "Rühmatundide filter vaates Avasta, et kliendid su tunnid üles leiaksid",
   "hd7cd3df98d": "Rühmatunnid ja töötoad, iga koht arvel.",
   "hd88c0fba5b": "Ettevõtetele",
-  "hd9287986dd": "Iga ettevõte, mis töötab etteregistreerimisega: ilu ja juuksed, tervis ja füsioteraapia, teraapia, sport ja coaching, järeleaitamine ja keeled, muusika, fotograafia, üritused, puhastus, remont, lapsehoid, lemmikloomade hoid, autoteenused, tehnoloogia ja palju muud — kokku 29 kategooriat. Teenused võivad olla kohapeal, veebis või mõlemat ning ühele ajale võib tulla üks klient või grupp.",
   "hd96e49150c": "Tasuta, ilma tellimuseta",
   "hd97418944c": "Tänane graafik, mis tuleb järgmisena ja sind ootavad broneeringud kohe, kui rakenduse avad.",
   "hd9c883a905": "Üles",
@@ -513,6 +510,14 @@
   "hfe672238db": "Mitteilmumiste osakaal",
   "hfe67b59454": "Leia teenus ja broneeri see minutiga.",
   "hff1f48dc5b": "Meeldetuletus eelmisel õhtul koos aja, aadressi ja töötajaga",
-  "hff96b69f4f": "Bestli tulude ülevaade telefonis"
+  "hff96b69f4f": "Bestli tulude ülevaade telefonis",
+  "h83a22f9698": "Bestli on broneerimisrakendus koos ettevõtte tööriistadega: kalender, kliendid, personal, reeglid, tulud ja käibemaks. 33 liiki ettevõtetele, kes töötavad etteregistreerimisega, klientidele tasuta, iPhone'is, iPadis ja Androidis.",
+  "ha038b6f7b8": "Bestli sobib igale ettevõttele, mis müüb aega etteregistreerimisega. Need on 33 kategooriat, mida saad rakenduses valida.",
+  "h350a0ca70e": "Iga ettevõte, mis töötab etteregistreerimisega: ilu ja juuksed, tervis ja füsioteraapia, teraapia, sport ja coaching, järeleaitamine ja keeled, muusika, fotograafia, üritused, puhastus, remont, lapsehoid, lemmikloomade hoid, autoteenused, tehnoloogia ja palju muud — kokku 33 kategooriat. Teenused võivad olla kohapeal, veebis või mõlemat ning ühele ajale võib tulla üks klient või grupp.",
+  "h6e6a6f2086": "Muu",
+  "h1b48d3f014": "Rahandus",
+  "h902c91d94e": "Õigus",
+  "h35b259290e": "Toit",
+  "h19d4919c36": "Reisid ja tuurid"
  }
 }
