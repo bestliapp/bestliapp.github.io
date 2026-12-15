@@ -14,14 +14,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://bestliapp.github.io"
 LANGS = ["en", "hu", "de", "da", "nl", "es"]
 SLUGS = ["hair-salons", "nail-salons", "beauty-salons", "massage", "yoga-pilates", "personal-trainers"]
-IMG = {
-    "hair-salons": "/assets/screenshots/ios/bookings.jpg",
-    "nail-salons": "/assets/screenshots/ios/discover.jpg",
-    "beauty-salons": "/assets/screenshots/ios/booking.jpg",
-    "massage": "/assets/screenshots/ios/dashboard.jpg",
-    "yoga-pilates": "/assets/screenshots/for/class.jpg",
-    "personal-trainers": "/assets/screenshots/for/upcoming.jpg",
-}
 APPSTORE = "https://apps.apple.com/app/id6816223412"
 PLAY = "https://play.google.com/store/apps/details?id=com.bathorizsolt.bookli"
 ICONS = {  # one simple line icon per feature card
@@ -195,7 +187,7 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         lang=lang, title=e(t["title"]), desc=e(t["desc"]), base=BASE, me=me, alts=alts, css=CSS,
         ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), home=home(lang), get=e(T["get"]),
         kicker=e(t["kicker"]), h1=e(t["h1"]), lead=e(t["lead"]), stores=stores, trust=e(T["trust"]),
-        img=IMG[slug], alt=e(t["alt"]), why=e(t["why"]), feats=feats, steps_h=e(T["steps_h"]), steps=steps,
+        img="/assets/screenshots/for/%s/%s.jpg" % (lang, slug), alt=e(t["alt"]), why=e(t["why"]), feats=feats, steps_h=e(T["steps_h"]), steps=steps,
         also_h=e(T["also_h"]), also=also, price_h=e(T["price_h"]), price_free=e(T["price_free"]),
         founding_tag=e(T["founding_tag"]), founding=e(T["founding"]), standard=e(T["standard"]),
         price_note=e(T["price_note"]), faq_h=e(T["faq_h"]), faq=faq, end_h=e(T["end_h"]), end_p=e(T["end_p"]),
