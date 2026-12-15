@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Translated copies of the website, built from the English pages.
 
-The English pages are the source. Edit index.html or delete-account/index.html as usual, then run
+The English pages are the source (the PAGES list below: index.html, features/, pricing/, whats-new/, ideas/, faq/, about/ and
+delete-account/). The header, footer, styles and scripts are copied in each of them, so a change
+there has to be made in every page. Edit them as usual, then run
 
     python3 _i18n/build.py
 
@@ -9,7 +11,7 @@ from the repository root. It
   1. collects every piece of visible text (and alt/aria-label/meta text) of the English pages into
      _i18n/en.json, keyed by a hash of the English text, together with the strings of the small
      pages that are translated in the browser (_i18n/runtime.en.json);
-  2. writes /<lang>/index.html and /delete-account/<lang>/index.html for every language in LANGS,
+  2. writes /<lang>/index.html and /<page>/<lang>/index.html for every page and language in LANGS,
      using _i18n/<lang>.json. Text that has no translation yet stays in English and is listed;
   3. writes assets/i18n-runtime.js (reset-password, billing, get and business-link pages);
   4. refreshes canonical/hreflang links, the language menus and sitemap.xml.
@@ -37,6 +39,12 @@ CODES = [c for c, _ in LANGS]
 PAGES = [
     {"src": "index.html", "url": "/", "lang_url": "/{l}/"},
     {"src": "delete-account/index.html", "url": "/delete-account/", "lang_url": "/delete-account/{l}/"},
+    {"src": "features/index.html", "url": "/features/", "lang_url": "/features/{l}/"},
+    {"src": "pricing/index.html", "url": "/pricing/", "lang_url": "/pricing/{l}/"},
+    {"src": "whats-new/index.html", "url": "/whats-new/", "lang_url": "/whats-new/{l}/"},
+    {"src": "ideas/index.html", "url": "/ideas/", "lang_url": "/ideas/{l}/"},
+    {"src": "faq/index.html", "url": "/faq/", "lang_url": "/faq/{l}/"},
+    {"src": "about/index.html", "url": "/about/", "lang_url": "/about/{l}/"},
 ]
 # Hand-written sections that already exist per language (folder name per language code).
 SECTIONS = {
@@ -227,6 +235,8 @@ def localize_links(s, l):
         s = s.replace('href="/%s/"' % sec, 'href="/%s/%s/"' % (sec, folders[l]))
     s = s.replace('href="/delete-account/"', 'href="/delete-account/%s/"' % l)
     s = s.replace('class="brand" href="/"', 'class="brand" href="/%s/"' % l)
+    # Links between the homepage and its sub-pages (/features/, /faq/, /about/), with or without #anchor.
+    s = re.sub(r'href="/(features/|pricing/|whats-new/|ideas/|faq/|about/|)(#[^"]*)?"', lambda m: 'href="/%s%s/%s"' % (m.group(1), l, m.group(2) or ""), s)
     return s
 
 
