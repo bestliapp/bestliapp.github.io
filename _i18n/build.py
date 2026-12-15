@@ -16,7 +16,7 @@ from the repository root. It
 
 Changing an English sentence changes its key, so the old translation is no longer used and the
 build lists the key as missing for each language until it is translated."""
-import hashlib, html, json, os, re, subprocess, sys
+import glob, hashlib, html, json, os, re, subprocess, sys
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -348,6 +348,10 @@ def sitemap():
         urls.append(("/%s/" % sec, "%s/index.html" % sec))
         for d in sorted(set(SECTIONS[sec].values()) - {"en"}):
             urls.append(("/%s/%s/" % (sec, d), "%s/%s/index.html" % (sec, d)))
+    # Per-profession landing pages written by _seo/build_for.py (/for/<slug>/, /<lang>/for/<slug>/).
+    for f in sorted(glob.glob(os.path.join(ROOT, "for", "*", "index.html")) + glob.glob(os.path.join(ROOT, "*", "for", "*", "index.html"))):
+        rel = os.path.relpath(f, ROOT).replace(os.sep, "/")
+        urls.append(("/" + rel[: -len("index.html")], rel))
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     lines += ["  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (BASE, u, lastmod(f)) for u, f in urls]
     lines.append("</urlset>")

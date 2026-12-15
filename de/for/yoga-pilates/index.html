@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buchungs-App für Yoga- und Pilates-Studios | Bestli</title>
+<meta name="description" content="Bestli ist eine Buchungs-App für Yoga- und Pilates-Studios: Gruppenkurse, Wochenplan, Warteliste, Mindestteilnehmerzahl und Anwesenheit. Kostenlos für Kunden.">
+<link rel="canonical" href="https://bestliapp.github.io/de/for/yoga-pilates/">
+<link rel="alternate" hreflang="en" href="https://bestliapp.github.io/for/yoga-pilates/"><link rel="alternate" hreflang="hu" href="https://bestliapp.github.io/hu/for/yoga-pilates/"><link rel="alternate" hreflang="de" href="https://bestliapp.github.io/de/for/yoga-pilates/"><link rel="alternate" hreflang="da" href="https://bestliapp.github.io/da/for/yoga-pilates/"><link rel="alternate" hreflang="nl" href="https://bestliapp.github.io/nl/for/yoga-pilates/"><link rel="alternate" hreflang="es" href="https://bestliapp.github.io/es/for/yoga-pilates/"><link rel="alternate" hreflang="x-default" href="https://bestliapp.github.io/for/yoga-pilates/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Buchungs-App für Yoga- und Pilates-Studios | Bestli">
+<meta property="og:description" content="Bestli ist eine Buchungs-App für Yoga- und Pilates-Studios: Gruppenkurse, Wochenplan, Warteliste, Mindestteilnehmerzahl und Anwesenheit. Kostenlos für Kunden.">
+<meta property="og:url" content="https://bestliapp.github.io/de/for/yoga-pilates/">
+<meta property="og:image" content="https://bestliapp.github.io/assets/bestli-logo.webp">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800.woff2) format("woff2")}
+:root{--bg:#fffdf9;--bg2:#f7f2ea;--ink:#17120d;--ink2:#3b3229;--muted:#7a6e62;--line:#ece4d8;--orange:#f47b00;--orange-d:#c25f00;--soft:#fff1dc;--max:1100px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+h1,h2,h3{font-weight:800;margin:0;letter-spacing:-.03em}
+.wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.88);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.03em}
+.brand img{width:34px;height:34px;border-radius:10px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px}
+.hero{position:relative;padding:56px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto auto;width:620px;height:620px;background:radial-gradient(closest-side,rgba(244,123,0,.18),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.kicker{display:inline-block;background:var(--soft);color:var(--orange-d);font-size:13px;font-weight:800;letter-spacing:.02em;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(36px,5.4vw,62px);line-height:1.04;margin:20px 0 18px}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--muted);margin:0 0 28px;max-width:560px}
+.stores{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.stores img{height:48px;width:auto}
+.trust{margin-top:18px;color:var(--muted);font-size:14px;font-weight:600}
+.phone{justify-self:center;width:min(300px,78vw);height:auto;border:11px solid #141414;border-radius:46px;overflow:hidden;box-shadow:0 30px 70px rgba(70,35,0,.22),0 0 0 2px #9a9aa0}
+section{padding:56px 0}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin-bottom:28px}
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.feat svg{width:42px;height:42px;padding:9px;border-radius:12px;background:linear-gradient(135deg,#ffb15c,var(--orange));stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{font-size:20px;margin:16px 0 8px}
+.feat p{margin:0;color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;counter-increment:s}
+.step:before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:6px}.step p{margin:0;color:var(--ink2)}
+.also{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 24px;list-style:none;padding:0;margin:0}
+.also li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:var(--ink2)}
+.also li:before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat}
+.price{background:var(--ink);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.price h2{margin-bottom:10px;color:#fff}
+.price p{margin:0;color:#e9dfd3}
+.price .big{font-size:20px;font-weight:700;color:#fff;margin-bottom:10px}
+.price .tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--orange-d);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--ink2)}
+.end{text-align:center}
+.end .stores{justify-content:center;margin-top:20px}
+.others{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.others a{text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;padding:9px 16px;border-radius:999px}
+.others a:hover{border-color:var(--orange);color:var(--orange-d)}
+footer{padding:32px 0 44px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot nav a{text-decoration:none;font-weight:600;color:var(--ink2);margin-left:18px}
+.foot nav a:first-child{margin-left:0}
+@media (max-width:860px){.hero-grid,.price{grid-template-columns:1fr}.phone{margin-top:8px}.steps,.also{grid-template-columns:1fr}}
+@media (max-width:620px){.feats{grid-template-columns:1fr}.cta span{display:none}.price{padding:28px}section{padding:44px 0}}
+@media (prefers-color-scheme:dark){:root{--bg:#14110d;--bg2:#1b1712;--ink:#f6efe6;--ink2:#d9cfc2;--muted:#a89a8a;--line:#2e271f;--soft:#3a2a17}
+ header{background:rgba(20,17,13,.88)}.feat,.step,.faq details,.others a{background:#1f1a14}.cta{background:#f6efe6;color:#17120d}.price{background:#241d15}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "Bestli", "url": "https://bestliapp.github.io/de/for/yoga-pilates/", "description": "Bestli ist eine Buchungs-App für Yoga- und Pilates-Studios: Gruppenkurse, Wochenplan, Warteliste, Mindestteilnehmerzahl und Anwesenheit. Kostenlos für Kunden.", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Können Kunden Plätze für Freunde buchen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Ein Kunde kann mehrere Plätze in einem Kurs buchen, mit einem Namen pro Platz."}}, {"@type": "Question", "name": "Was passiert, wenn eine Kursleitung freinimmt?", "acceptedAnswer": {"@type": "Answer", "text": "Wenn du den freien Tag einträgst, zeigt Bestli ihre Kurse an diesem Tag, und du kannst jeden vor dem Speichern an eine andere Kursleitung übergeben."}}, {"@type": "Question", "name": "Müssen meine Kunden für die App bezahlen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Bestli ist für Kunden kostenlos. Sie laden die App herunter, finden dein Unternehmen und buchen."}}, {"@type": "Question", "name": "Wickelt Bestli Zahlungen ab?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Deine Kunden bezahlen dich direkt, so wie heute: bar, mit Karte oder auf jede andere Art, die du angibst. Bestli behält nichts ein."}}]}]}</script>
+<script src="/assets/consent.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="/de/"><img src="/assets/bestli-logo.webp" alt="" width="34" height="34">Bestli</a><a class="cta" href="/get/">App holen</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<span class="kicker">Für Yoga- &amp; Pilates-Studios</span>
+<h1>Die Buchungs-App für Yoga- und Pilates-Studios</h1>
+<p class="lead">Stell deinen Wochenplan online. Kunden buchen einen Platz im Kurs, bringen Freunde mit und tragen sich in die Warteliste ein, wenn der Kurs voll ist.</p>
+<div class="stores"><a href="https://apps.apple.com/app/id6816223412" aria-label="App Store"><img src="/assets/badges/app-store.svg" alt="App Store" width="144" height="48"></a><a href="https://play.google.com/store/apps/details?id=com.bathorizsolt.bookli" aria-label="Google Play"><img src="/assets/badges/google-play.png" alt="Google Play" width="162" height="48"></a></div>
+<div class="trust">Kostenlos für Kunden · iPhone, iPad und Android · 32 Sprachen</div>
+</div><img class="phone" src="/assets/screenshots/for/class.jpg" alt="Einen Kurstermin in Bestli auswählen" width="700" height="1517"></div></section>
+<section class="alt"><div class="wrap"><h2>Warum Studios Bestli nutzen</h2><div class="feats"><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><h3>Gruppenkurse mit Wochenplan</h3><p>Leg wöchentliche Kurse oder einmalige Workshops mit begrenzter Platzzahl an. Kunden sehen, wie viele Plätze noch frei sind.</p></div><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg><h3>Eine Warteliste, die sich selbst füllt</h3><p>Ist ein Kurs voll, tragen sich Kunden in die Warteliste ein. Wird ein Platz frei, bekommen sie sofort eine Push-Nachricht.</p></div><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><h3>Mindestteilnehmerzahl</h3><p>Leg pro Kurs ein Minimum fest. Haben zu wenige gebucht, bekommen du und die Kursleitung am Vorabend einen Hinweis.</p></div><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><h3>Anwesenheit mit einem Tippen</h3><p>Öffne die Teilnehmerliste und markiere jede Person als erschienen oder nicht erschienen. Wird ein Kurs verschoben oder abgesagt, erfahren es alle, die gebucht haben.</p></div></div></div></section>
+<section><div class="wrap"><h2>An einem Nachmittag startklar</h2><div class="steps"><div class="step"><h3>Leg dein Unternehmen an</h3><p>Lade Bestli herunter und trag deine Leistungen, Preise und Öffnungszeiten ein. Eine kurze Einrichtungshilfe führt dich durch alles.</p></div><div class="step"><h3>Teile deinen Buchungslink</h3><p>Pack ihn in deine Instagram-Bio, schick ihn deinen Kunden oder druck das QR-Code-Plakat für deinen Empfang aus.</p></div><div class="step"><h3>Kunden buchen, du wirst benachrichtigt</h3><p>Deine Kunden buchen in der kostenlosen App. Du bestätigst mit einem Tippen, oder Buchungen bestätigen sich von selbst.</p></div></div></div></section>
+<section class="alt"><div class="wrap"><h2>Alles andere, was du brauchst</h2><ul class="also"><li>Erinnerungen für Kunden am Vorabend</li><li>Kundennotizen und Besuchsverlauf</li><li>Einnahmen, Ausgaben und MwSt.</li><li>Mitarbeiter mit eigenen Zeiten und eigenem Konto</li><li>Sync mit Apple- und Google-Kalender</li><li>In 32 Sprachen</li></ul></div></section>
+<section><div class="wrap"><div class="price"><div><h2>Ein einfacher Preis</h2><p>Kunden buchen immer kostenlos. Unternehmen zahlen ein Monatsabo für alle Funktionen der App.</p></div>
+<div><div data-offer="founding"><span class="tag">Gründungsmitglied</span><p class="big">Steig bis zum 31. Dezember 2026 ein: kostenlos bis zum 1. Februar 2027, danach 4,99 $ im Monat im ersten Jahr.</p></div>
+<div data-offer="standard" hidden><p class="big">Starte mit einem kostenlosen Monat, danach 8,99 $ im Monat.</p></div><p>Keine Provision und keine Gebühr pro Buchung. Jederzeit kündbar.</p></div></div></div></section>
+<section class="alt faq"><div class="wrap"><h2>Fragen</h2><details><summary>Können Kunden Plätze für Freunde buchen?</summary><p>Ja. Ein Kunde kann mehrere Plätze in einem Kurs buchen, mit einem Namen pro Platz.</p></details><details><summary>Was passiert, wenn eine Kursleitung freinimmt?</summary><p>Wenn du den freien Tag einträgst, zeigt Bestli ihre Kurse an diesem Tag, und du kannst jeden vor dem Speichern an eine andere Kursleitung übergeben.</p></details><details><summary>Müssen meine Kunden für die App bezahlen?</summary><p>Nein. Bestli ist für Kunden kostenlos. Sie laden die App herunter, finden dein Unternehmen und buchen.</p></details><details><summary>Wickelt Bestli Zahlungen ab?</summary><p>Nein. Deine Kunden bezahlen dich direkt, so wie heute: bar, mit Karte oder auf jede andere Art, die du angibst. Bestli behält nichts ein.</p></details></div></section>
+<section class="end"><div class="wrap"><h2>Bereit, Bestli auszuprobieren?</h2><p class="lead" style="margin:0 auto">Lade die App herunter und richte dein Unternehmen in wenigen Minuten ein.</p><div class="stores"><a href="https://apps.apple.com/app/id6816223412" aria-label="App Store"><img src="/assets/badges/app-store.svg" alt="App Store" width="144" height="48"></a><a href="https://play.google.com/store/apps/details?id=com.bathorizsolt.bookli" aria-label="Google Play"><img src="/assets/badges/google-play.png" alt="Google Play" width="162" height="48"></a></div>
+<div class="others"><a href="/de/for/hair-salons/">Friseure &amp; Barbiere</a><a href="/de/for/nail-salons/">Nagelstudios</a><a href="/de/for/beauty-salons/">Kosmetikstudios</a><a href="/de/for/massage/">Massage &amp; Spa</a><a href="/de/for/personal-trainers/">Personal Trainer</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div>© Bestli</div><nav><a href="/de/">Startseite</a><a href="/guide/de/">Anleitung</a><a href="/privacy/de/">Datenschutzerklärung</a><a href="/terms/de/">Nutzungsbedingungen</a></nav></div></footer>
+<script>
+// The founding-member offer ends on 1 January 2027; after that only the standard price shows.
+if (new Date() >= new Date("2027-01-01T00:00:00")) {
+  document.querySelector('[data-offer="founding"]').hidden = true;
+  document.querySelector('[data-offer="standard"]').hidden = false;
+}
+</script>
+</body>
+</html>
