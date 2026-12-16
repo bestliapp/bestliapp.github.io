@@ -13,9 +13,23 @@
   <div class="card">
     <h1 data-i18n="reset.title">🔑 Reset your Bestli password</h1>
     <p id="msg" data-i18n="reset.msg">If you already have Bestli installed, this link should have opened the app directly.</p>
+    <a class="btn" id="openapp" href="bookli://reset-password" data-i18n="open" style="display:none">Open Bestli</a>
     <p data-i18n="reset.other">Open this same link on the iPhone that has Bestli installed, then try again.</p>
     <p class="hint" data-i18n="reset.hint">If you keep landing on this page instead of the app, make sure Bestli is
     installed and up to date, then request a new reset link from the app's sign-in screen.</p>
   </div>
-</div></body>
+</div>
+<script>
+// The reset email links here (https://<site>/reset-password#access_token=…&type=recovery). Normally
+// the App Link / Universal Link opens Bestli straight away; when it doesn't (e.g. the link went
+// through a redirect, so the phone could not verify the domain), this button hands the same
+// tokens to the app via its bookli:// scheme, which both apps accept for a password reset.
+(function () {
+  var h = location.hash || "";
+  if (h.indexOf("access_token=") < 0 || h.indexOf("type=recovery") < 0) return;
+  var a = document.getElementById("openapp");
+  a.href = "bookli://reset-password" + h;
+  a.style.display = "";
+})();
+</script></body>
 </html>
