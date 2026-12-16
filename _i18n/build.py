@@ -23,7 +23,7 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I18N = os.path.join(ROOT, "_i18n")
-BASE = "https://bestliapp.github.io"
+BASE = "https://bestli.app"
 
 # Same order and names as the guide's language menu.
 LANGS = [("en", "English"), ("hu", "Magyar"), ("de", "Deutsch"), ("fr", "Français"), ("it", "Italiano"),

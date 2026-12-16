@@ -17,7 +17,7 @@ jobs:
       - name: Submit changed pages
         env:
           KEY: 405446c2fcda26cb5c011e1b9edcd16f
-          HOST: bestliapp.github.io
+          HOST: bestli.app
         run: |
           # Changed .html files -> their public URLs (index.html -> folder URL).
           urls=$(git diff --name-only HEAD~1 HEAD -- '*.html' \

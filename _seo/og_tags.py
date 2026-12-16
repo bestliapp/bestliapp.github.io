@@ -11,7 +11,7 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://bestliapp.github.io"
+BASE = "https://bestli.app"
 SECTIONS = ["guide", "privacy", "terms"]
 
 

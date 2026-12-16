@@ -11,7 +11,7 @@ import html, importlib.util, json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
-BASE = "https://bestliapp.github.io"
+BASE = "https://bestli.app"
 LANGS = ["en", "hu", "de", "da", "nl", "es"]
 SLUGS = ["hair-salons", "nail-salons", "beauty-salons", "massage", "yoga-pilates", "personal-trainers"]
 APPSTORE = "https://apps.apple.com/app/id6816223412"

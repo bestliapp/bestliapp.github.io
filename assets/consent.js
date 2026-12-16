@@ -1,4 +1,4 @@
-/* Cookie consent and Google Analytics for bestliapp.github.io.
+/* Cookie consent and Google Analytics for bestli.app.
  * Google Analytics is only loaded after the visitor allows it in the banner. The choice is kept in
  * localStorage ("bestli-consent": "granted" | "denied") and can be changed from any element with a
  * data-cookie-settings attribute (the footer link this script adds, and the Privacy Policy). */
