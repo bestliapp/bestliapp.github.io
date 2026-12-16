@@ -21,7 +21,7 @@ jobs:
         run: |
           # Changed .html files -> their public URLs (index.html -> folder URL).
           urls=$(git diff --name-only HEAD~1 HEAD -- '*.html' \
-            | grep -v -E '^(_|404\.html|google|billing-|reset-password/|poster/|get/)' \
+            | grep -v -E '^(_|404\.html|google|reset-password/|poster/|get/)' \
             | sed -e 's#index\.html$##' -e "s#^#https://$HOST/#" | head -n 9000)
           if [ -z "$urls" ]; then echo "No page changed."; exit 0; fi
           echo "$urls"

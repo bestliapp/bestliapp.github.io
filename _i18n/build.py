@@ -13,7 +13,7 @@ from the repository root. It
      pages that are translated in the browser (_i18n/runtime.en.json);
   2. writes /<lang>/index.html and /<page>/<lang>/index.html for every page and language in LANGS,
      using _i18n/<lang>.json. Text that has no translation yet stays in English and is listed;
-  3. writes assets/i18n-runtime.js (reset-password, billing, get and business-link pages);
+  3. writes assets/i18n-runtime.js (reset-password, get and business-link pages);
   4. refreshes canonical/hreflang links, the language menus and sitemap.xml.
 
 Changing an English sentence changes its key, so the old translation is no longer used and the
