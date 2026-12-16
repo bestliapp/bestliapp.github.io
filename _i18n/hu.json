@@ -23,7 +23,12 @@
   "reset.other": "Nyisd meg ugyanezt a linket azon az iPhone-on, amelyen a Bestli telepítve van, és próbáld újra.",
   "reset.title": "🔑 Bestli-jelszó visszaállítása",
   "store.android": "Szerezd meg: Google Play",
-  "store.ios": "Letöltés az App Store-ból"
+  "store.ios": "Letöltés az App Store-ból",
+  "confirm.doctitle": "Bestli — E-mail cím megerősítése",
+  "confirm.title": "✉️ Erősítsd meg a Bestli e-mail címed",
+  "confirm.other": "Nyisd meg ugyanezt a linket azon a telefonon, amelyen a Bestlibe regisztráltál.",
+  "confirm.hint": "Ha az app helyett mindig ide jutsz, ellenőrizd, hogy a Bestli telepítve van-e és naprakész-e, majd jelentkezz be az appban az e-mail címeddel és a jelszavaddal: felajánlja, hogy új megerősítő linket küld.",
+  "confirm.expired": "Ez a link lejárt, vagy már felhasználták. Jelentkezz be az appban az e-mail címeddel és a jelszavaddal, és felajánlja, hogy újat küld."
  },
  "text": {
   "h01eae73a14": "Sok foglalási platform minden foglalásból megtart egy százalékot. Itt 5%-kal számolunk: a foglalások száma, szorozva azzal, amennyit egy ügyfél egy alkalomért fizet, szorozva 5%-kal.",

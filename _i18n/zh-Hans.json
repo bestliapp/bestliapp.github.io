@@ -22,7 +22,12 @@
   "reset.other": "请在安装了 Bestli 的 iPhone 上打开同一个链接，然后重试。",
   "reset.title": "🔑 重置你的 Bestli 密码",
   "store.android": "下载应用，请到 Google Play",
-  "store.ios": "从 App Store 下载"
+  "store.ios": "从 App Store 下载",
+  "confirm.doctitle": "Bestli — 确认你的邮箱",
+  "confirm.title": "✉️ 确认你的 Bestli 邮箱",
+  "confirm.other": "请在你注册 Bestli 的那部手机上打开同一个链接。",
+  "confirm.hint": "如果你一直停留在这个页面而没有打开应用，请确认已安装最新版本的 Bestli，然后在应用中用邮箱和密码登录：应用会提示重新发送确认链接。",
+  "confirm.expired": "此链接已过期或已被使用。在应用中用邮箱和密码登录，应用会提示重新发送新链接。"
  },
  "text": {
   "h01eae73a14": "许多预约平台会从每笔预约中抽取一定比例。这里按 5% 计算：预约数量 × 客户每次到访支付的金额 × 5%。",

@@ -23,7 +23,12 @@
   "reset.other": "Avaa sama linkki iPhonella, johon Bestli on asennettu, ja yritä uudelleen.",
   "reset.title": "🔑 Vaihda Bestli-salasanasi",
   "store.android": "Lataa Google Playsta",
-  "store.ios": "Lataa App Storesta"
+  "store.ios": "Lataa App Storesta",
+  "confirm.doctitle": "Bestli — Vahvista sähköpostisi",
+  "confirm.title": "✉️ Vahvista Bestli-sähköpostisi",
+  "confirm.other": "Avaa sama linkki puhelimella, jolla rekisteröidyit Bestliin.",
+  "confirm.hint": "Jos päädyt aina tälle sivulle sovelluksen sijaan, varmista, että Bestli on asennettu ja ajan tasalla, ja kirjaudu sitten sovellukseen sähköpostillasi ja salasanallasi: se tarjoutuu lähettämään uuden vahvistuslinkin.",
+  "confirm.expired": "Tämä linkki on vanhentunut tai jo käytetty. Kirjaudu sovellukseen sähköpostillasi ja salasanallasi, niin se tarjoutuu lähettämään uuden."
  },
  "text": {
   "h01eae73a14": "Monet varausalustat perivät prosenttiosuuden jokaisesta varauksesta. Tässä käytämme 5 %: varausten määrä kertaa se, mitä asiakas maksaa yhdestä käynnistä, kertaa 5 %.",

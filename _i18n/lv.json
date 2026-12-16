@@ -24,7 +24,12 @@
   "reset.other": "Atveriet šo pašu saiti iPhone ierīcē, kurā ir instalēta Bestli, un mēģiniet vēlreiz.",
   "reset.title": "🔑 Atiestatiet savu Bestli paroli",
   "store.android": "Pieejams Google Play",
-  "store.ios": "Lejupielādēt App Store"
+  "store.ios": "Lejupielādēt App Store",
+  "confirm.doctitle": "Bestli — Apstipriniet savu e-pastu",
+  "confirm.title": "✉️ Apstipriniet savu Bestli e-pastu",
+  "confirm.other": "Atveriet to pašu saiti tālrunī, kurā reģistrējāties Bestli.",
+  "confirm.hint": "Ja lietotnes vietā arvien nonākat šajā lapā, pārliecinieties, ka Bestli ir instalēta un atjaunināta, un pēc tam piesakieties lietotnē ar savu e-pastu un paroli: tā piedāvās nosūtīt jaunu apstiprinājuma saiti.",
+  "confirm.expired": "Šīs saites derīgums ir beidzies, vai tā jau ir izmantota. Piesakieties lietotnē ar savu e-pastu un paroli, un tā piedāvās nosūtīt jaunu."
  },
  "text": {
   "h01eae73a14": "Daudzas rezervēšanas platformas patur procentu no katras rezervācijas. Šeit izmantojam 5%: rezervāciju skaits, reizināts ar to, ko klients maksā par vienu apmeklējumu, reizināts ar 5%.",

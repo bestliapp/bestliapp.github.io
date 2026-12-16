@@ -23,7 +23,12 @@
   "reset.other": "Ava sama link iPhone'is, kuhu Bestli on installitud, ja proovi uuesti.",
   "reset.title": "🔑 Lähtesta oma Bestli parool",
   "store.android": "Hangi see Google Playst",
-  "store.ios": "Laadi alla App Store'ist"
+  "store.ios": "Laadi alla App Store'ist",
+  "confirm.doctitle": "Bestli — Kinnita oma e-post",
+  "confirm.title": "✉️ Kinnita oma Bestli e-post",
+  "confirm.other": "Ava sama link telefonis, millega Bestlis registreerusid.",
+  "confirm.hint": "Kui jõuad rakenduse asemel ikka sellele lehele, veendu, et Bestli on installitud ja uuendatud, ning logi siis rakendusse sisse oma e-posti ja parooliga: see pakub uue kinnituslingi saatmist.",
+  "confirm.expired": "See link on aegunud või juba kasutatud. Logi rakendusse sisse oma e-posti ja parooliga ning see pakub uue saatmist."
  },
  "text": {
   "h01eae73a14": "Paljud broneerimisplatvormid jätavad endale protsendi igast broneeringust. Siin kasutame 5%: broneeringute arv, korda see, mida klient ühe külastuse eest maksab, korda 5%.",

@@ -24,7 +24,12 @@
   "reset.other": "Deschide același link pe iPhone-ul pe care e instalat Bestli, apoi încearcă din nou.",
   "reset.title": "🔑 Resetează parola Bestli",
   "store.android": "Descarcă de pe Google Play",
-  "store.ios": "Descarcă din App Store"
+  "store.ios": "Descarcă din App Store",
+  "confirm.doctitle": "Bestli — Confirmă-ți emailul",
+  "confirm.title": "✉️ Confirmă-ți emailul Bestli",
+  "confirm.other": "Deschide același link pe telefonul cu care te-ai înregistrat în Bestli.",
+  "confirm.hint": "Dacă ajungi mereu pe această pagină în loc de aplicație, verifică dacă Bestli e instalat și actualizat, apoi conectează-te în aplicație cu emailul și parola: îți va propune să trimită un nou link de confirmare.",
+  "confirm.expired": "Acest link a expirat sau a fost deja folosit. Conectează-te în aplicație cu emailul și parola și îți va propune să trimită unul nou."
  },
  "text": {
   "h01eae73a14": "Multe platforme de rezervări păstrează un procent din fiecare rezervare. Aici folosim 5%: numărul de rezervări, înmulțit cu cât plătește un client pentru o vizită, înmulțit cu 5%.",

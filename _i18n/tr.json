@@ -23,7 +23,12 @@
   "reset.other": "Aynı bağlantıyı Bestli'nin yüklü olduğu iPhone'da aç ve tekrar dene.",
   "reset.title": "🔑 Bestli şifreni sıfırla",
   "store.android": "Google Play'den alın",
-  "store.ios": "App Store'dan indirin"
+  "store.ios": "App Store'dan indirin",
+  "confirm.doctitle": "Bestli — E-postanı onayla",
+  "confirm.title": "✉️ Bestli e-postanı onayla",
+  "confirm.other": "Aynı bağlantıyı Bestli'ye kaydolduğun telefonda aç.",
+  "confirm.hint": "Uygulama yerine sürekli bu sayfaya geliyorsan Bestli'nin yüklü ve güncel olduğundan emin ol, ardından uygulamada e-posta ve şifrenle giriş yap: yeni bir onay bağlantısı göndermeyi önerecek.",
+  "confirm.expired": "Bu bağlantının süresi doldu ya da zaten kullanıldı. Uygulamada e-posta ve şifrenle giriş yap, yenisini göndermeyi önerecek."
  },
  "text": {
   "h01eae73a14": "Birçok rezervasyon platformu her rezervasyondan belirli bir yüzde alır. Burada %5 ile hesaplıyoruz: rezervasyon sayısı, çarpı bir müşterinin bir ziyaret için ödediği tutar, çarpı %5.",

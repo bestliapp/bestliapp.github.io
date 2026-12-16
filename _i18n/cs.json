@@ -25,7 +25,12 @@
   "reset.other": "Otevřete tento odkaz na iPhonu, kde máte Bestli nainstalované, a zkuste to znovu.",
   "reset.title": "🔑 Obnovte si heslo do Bestli",
   "store.android": "Nyní na Google Play",
-  "store.ios": "Stáhnout z App Storu"
+  "store.ios": "Stáhnout z App Storu",
+  "confirm.doctitle": "Bestli — Potvrďte svůj e-mail",
+  "confirm.title": "✉️ Potvrďte svůj e-mail v Bestli",
+  "confirm.other": "Otevřete tentýž odkaz v telefonu, ve kterém jste se do Bestli registrovali.",
+  "confirm.hint": "Pokud se místo aplikace stále dostáváte na tuto stránku, ujistěte se, že máte Bestli nainstalované a aktuální, a pak se v aplikaci přihlaste e-mailem a heslem: nabídne vám zaslání nového potvrzovacího odkazu.",
+  "confirm.expired": "Platnost tohoto odkazu vypršela nebo už byl použit. Přihlaste se v aplikaci e-mailem a heslem a ta vám nabídne zaslání nového."
  },
  "text": {
   "h01eae73a14": "Mnoho rezervačních platforem si z každé rezervace ponechá procento. Tady počítáme s 5 %: počet rezervací krát to, co klient zaplatí za jednu návštěvu, krát 5 %.",

@@ -24,7 +24,12 @@
   "reset.other": "Otvorite isti link na iPhone-u na kom je instaliran Bestli i pokušajte ponovo.",
   "reset.title": "🔑 Resetujte lozinku za Bestli",
   "store.android": "Preuzmite na Google Play-u",
-  "store.ios": "Preuzmite u App Store-u"
+  "store.ios": "Preuzmite u App Store-u",
+  "confirm.doctitle": "Bestli — Potvrdite svoju e-poštu",
+  "confirm.title": "✉️ Potvrdite svoju e-poštu za Bestli",
+  "confirm.other": "Otvorite isti link na telefonu na kojem ste se registrovali u Bestli.",
+  "confirm.hint": "Ako se i dalje otvara ova stranica umesto aplikacije, proverite da li je Bestli instaliran i ažuriran, a zatim se u aplikaciji prijavite e-poštom i lozinkom: ponudiće slanje novog linka za potvrdu.",
+  "confirm.expired": "Ovaj link je istekao ili je već iskorišćen. Prijavite se u aplikaciji e-poštom i lozinkom i ponudiće slanje novog."
  },
  "text": {
   "h01eae73a14": "Mnoge platforme za rezervacije zadržavaju procenat od svake rezervacije. Ovde računamo sa 5 %: broj rezervacija, puta koliko klijent plati za jednu posetu, puta 5 %.",

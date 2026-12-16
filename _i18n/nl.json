@@ -23,7 +23,12 @@
   "reset.other": "Open deze link op de iPhone waarop Bestli is geïnstalleerd en probeer het opnieuw.",
   "reset.title": "🔑 Stel je Bestli-wachtwoord opnieuw in",
   "store.android": "Ontdek het op Google Play",
-  "store.ios": "Download in de App Store"
+  "store.ios": "Download in de App Store",
+  "confirm.doctitle": "Bestli — Bevestig je e-mailadres",
+  "confirm.title": "✉️ Bevestig je Bestli-e-mailadres",
+  "confirm.other": "Open deze link op de telefoon waarmee je je bij Bestli hebt aangemeld.",
+  "confirm.hint": "Kom je steeds op deze pagina uit in plaats van in de app? Controleer of Bestli is geïnstalleerd en up-to-date is, en log daarna in de app in met je e-mailadres en wachtwoord: die biedt aan een nieuwe bevestigingslink te sturen.",
+  "confirm.expired": "Deze link is verlopen of al gebruikt. Log in de app in met je e-mailadres en wachtwoord, dan biedt die aan een nieuwe te sturen."
  },
  "text": {
   "h01eae73a14": "Veel boekingsplatforms houden van elke boeking een percentage in. Hier rekenen we met 5%: het aantal boekingen, keer wat een klant voor één bezoek betaalt, keer 5%.",

@@ -25,7 +25,12 @@
   "reset.other": "Otwórz ten sam link na iPhonie z zainstalowanym Bestli i spróbuj ponownie.",
   "reset.title": "🔑 Zresetuj hasło do Bestli",
   "store.android": "Pobierz z Google Play",
-  "store.ios": "Pobierz z App Store"
+  "store.ios": "Pobierz z App Store",
+  "confirm.doctitle": "Bestli — Potwierdź swój e-mail",
+  "confirm.title": "✉️ Potwierdź swój e-mail w Bestli",
+  "confirm.other": "Otwórz ten sam link na telefonie, na którym rejestrowałeś się w Bestli.",
+  "confirm.hint": "Jeśli zamiast aplikacji wciąż trafiasz na tę stronę, upewnij się, że Bestli jest zainstalowane i zaktualizowane, a potem zaloguj się w aplikacji e-mailem i hasłem: zaproponuje wysłanie nowego linku potwierdzającego.",
+  "confirm.expired": "Ten link wygasł lub został już użyty. Zaloguj się w aplikacji e-mailem i hasłem, a zaproponuje wysłanie nowego."
  },
  "text": {
   "h01eae73a14": "Wiele platform rezerwacyjnych zatrzymuje procent od każdej rezerwacji. Tu liczymy 5%: liczba rezerwacji razy to, ile klient płaci za jedną wizytę, razy 5%.",

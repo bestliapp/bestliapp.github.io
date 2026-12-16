@@ -25,7 +25,12 @@
   "reset.other": "Atidarykite tą pačią nuorodą iPhone, kuriame įdiegta Bestli, ir bandykite dar kartą.",
   "reset.title": "🔑 Atkurkite Bestli slaptažodį",
   "store.android": "Gaukite Google Play",
-  "store.ios": "Atsisiųskite iš App Store"
+  "store.ios": "Atsisiųskite iš App Store",
+  "confirm.doctitle": "Bestli — Patvirtinkite el. paštą",
+  "confirm.title": "✉️ Patvirtinkite savo Bestli el. paštą",
+  "confirm.other": "Atidarykite tą pačią nuorodą telefone, kuriuo užsiregistravote Bestli.",
+  "confirm.hint": "Jei vietoj programėlės vis patenkate į šį puslapį, įsitikinkite, kad Bestli įdiegta ir atnaujinta, tada prisijunkite programėlėje el. paštu ir slaptažodžiu: ji pasiūlys atsiųsti naują patvirtinimo nuorodą.",
+  "confirm.expired": "Ši nuoroda nebegalioja arba jau buvo panaudota. Prisijunkite programėlėje el. paštu ir slaptažodžiu, ir ji pasiūlys atsiųsti naują."
  },
  "text": {
   "h01eae73a14": "Daugelis rezervavimo platformų pasilieka procentą nuo kiekvienos rezervacijos. Čia skaičiuojame 5 %: rezervacijų skaičius, padaugintas iš to, ką klientas moka už vieną apsilankymą, padaugintas iš 5 %.",

@@ -23,7 +23,12 @@
   "reset.other": "Öffne denselben Link auf dem iPhone, auf dem Bestli installiert ist, und versuche es erneut.",
   "reset.title": "🔑 Bestli-Passwort zurücksetzen",
   "store.android": "Jetzt bei Google Play",
-  "store.ios": "Laden im App Store"
+  "store.ios": "Laden im App Store",
+  "confirm.doctitle": "Bestli — E-Mail bestätigen",
+  "confirm.title": "✉️ Bestätige deine E-Mail für Bestli",
+  "confirm.other": "Öffne denselben Link auf dem Handy, auf dem du dich bei Bestli registriert hast.",
+  "confirm.hint": "Wenn du immer wieder auf dieser Seite statt in der App landest, prüfe, ob Bestli installiert und aktuell ist, und melde dich dann in der App mit E-Mail und Passwort an: Sie bietet an, einen neuen Bestätigungslink zu senden.",
+  "confirm.expired": "Dieser Link ist abgelaufen oder wurde bereits verwendet. Melde dich in der App mit E-Mail und Passwort an, dann bietet sie an, einen neuen zu senden."
  },
  "text": {
   "h01eae73a14": "Viele Buchungsplattformen behalten von jeder Buchung einen Prozentsatz. Hier rechnen wir mit 5 %: Anzahl der Buchungen mal das, was ein Kunde für einen Besuch zahlt, mal 5 %.",

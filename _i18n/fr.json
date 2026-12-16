@@ -24,7 +24,12 @@
   "reset.other": "Ouvrez ce même lien sur l’iPhone où Bestli est installé, puis réessayez.",
   "reset.title": "🔑 Réinitialisez votre mot de passe Bestli",
   "store.android": "Disponible sur Google Play",
-  "store.ios": "Télécharger dans l’App Store"
+  "store.ios": "Télécharger dans l’App Store",
+  "confirm.doctitle": "Bestli — Confirmez votre e-mail",
+  "confirm.title": "✉️ Confirmez votre e-mail Bestli",
+  "confirm.other": "Ouvrez ce même lien sur le téléphone avec lequel vous vous êtes inscrit à Bestli.",
+  "confirm.hint": "Si vous arrivez toujours sur cette page au lieu de l’app, vérifiez que Bestli est installé et à jour, puis connectez-vous dans l’app avec votre e-mail et votre mot de passe : elle vous proposera d’envoyer un nouveau lien de confirmation.",
+  "confirm.expired": "Ce lien a expiré ou a déjà été utilisé. Connectez-vous dans l’app avec votre e-mail et votre mot de passe, elle vous proposera d’en envoyer un nouveau."
  },
  "text": {
   "h01eae73a14": "Beaucoup de plateformes de réservation gardent un pourcentage de chaque réservation. Ici, nous prenons 5 % : le nombre de réservations, multiplié par ce qu’un client paie pour une visite, multiplié par 5 %.",

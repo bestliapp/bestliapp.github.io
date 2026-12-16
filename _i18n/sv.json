@@ -23,7 +23,12 @@
   "reset.other": "Öppna samma länk på den iPhone där Bestli är installerat och försök igen.",
   "reset.title": "🔑 Återställ ditt lösenord för Bestli",
   "store.android": "Ladda ned på Google Play",
-  "store.ios": "Hämta i App Store"
+  "store.ios": "Hämta i App Store",
+  "confirm.doctitle": "Bestli — Bekräfta din e-post",
+  "confirm.title": "✉️ Bekräfta din e-post för Bestli",
+  "confirm.other": "Öppna samma länk på telefonen där du registrerade dig i Bestli.",
+  "confirm.hint": "Om du hela tiden hamnar på den här sidan i stället för i appen, kontrollera att Bestli är installerat och uppdaterat, och logga sedan in i appen med e-post och lösenord: den erbjuder att skicka en ny bekräftelselänk.",
+  "confirm.expired": "Den här länken har gått ut eller redan använts. Logga in i appen med e-post och lösenord, så erbjuder den att skicka en ny."
  },
  "text": {
   "h01eae73a14": "Många bokningsplattformar behåller en procentandel av varje bokning. Här räknar vi med 5 %: antalet bokningar, gånger vad en kund betalar för ett besök, gånger 5 %.",

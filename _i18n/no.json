@@ -23,7 +23,12 @@
   "reset.other": "Åpne den samme lenken på iPhonen som har Bestli installert, og prøv igjen.",
   "reset.title": "🔑 Tilbakestill passordet ditt i Bestli",
   "store.android": "Last ned fra Google Play",
-  "store.ios": "Last ned fra App Store"
+  "store.ios": "Last ned fra App Store",
+  "confirm.doctitle": "Bestli — Bekreft e-posten din",
+  "confirm.title": "✉️ Bekreft e-posten din for Bestli",
+  "confirm.other": "Åpne den samme lenken på telefonen der du registrerte deg i Bestli.",
+  "confirm.hint": "Hvis du stadig havner på denne siden i stedet for i appen, sjekk at Bestli er installert og oppdatert, og logg deretter inn i appen med e-post og passord: den tilbyr å sende en ny bekreftelseslenke.",
+  "confirm.expired": "Denne lenken er utløpt eller allerede brukt. Logg inn i appen med e-post og passord, så tilbyr den å sende en ny."
  },
  "text": {
   "h01eae73a14": "Mange bookingplattformer beholder en prosentandel av hver booking. Her regner vi med 5 %: antall bookinger, ganger det en kunde betaler for ett besøk, ganger 5 %.",

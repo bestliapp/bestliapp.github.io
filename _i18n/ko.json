@@ -22,7 +22,12 @@
   "reset.other": "Bestli가 설치된 iPhone에서 같은 링크를 열고 다시 시도하세요.",
   "reset.title": "🔑 Bestli 비밀번호 재설정",
   "store.android": "Google Play에서 다운로드",
-  "store.ios": "App Store에서 다운로드"
+  "store.ios": "App Store에서 다운로드",
+  "confirm.doctitle": "Bestli — 이메일 확인",
+  "confirm.title": "✉️ Bestli 이메일을 확인하세요",
+  "confirm.other": "Bestli에 가입한 휴대폰에서 같은 링크를 여세요.",
+  "confirm.hint": "앱 대신 계속 이 페이지가 열린다면 Bestli가 설치되어 있고 최신 버전인지 확인한 뒤, 앱에서 이메일과 비밀번호로 로그인하세요. 새 확인 링크를 보내도록 안내합니다.",
+  "confirm.expired": "이 링크는 만료되었거나 이미 사용되었습니다. 앱에서 이메일과 비밀번호로 로그인하면 새 링크를 보내도록 안내합니다."
  },
  "text": {
   "h01eae73a14": "많은 예약 플랫폼은 예약마다 일정 비율을 가져갑니다. 여기서는 5%로 계산합니다: 예약 수 × 고객이 한 번 방문에 내는 금액 × 5%.",

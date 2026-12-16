@@ -23,7 +23,12 @@
   "reset.other": "Apri questo stesso link sull’iPhone su cui è installato Bestli, poi riprova.",
   "reset.title": "🔑 Reimposta la password di Bestli",
   "store.android": "Disponibile su Google Play",
-  "store.ios": "Scarica su App Store"
+  "store.ios": "Scarica su App Store",
+  "confirm.doctitle": "Bestli — Conferma la tua email",
+  "confirm.title": "✉️ Conferma la tua email di Bestli",
+  "confirm.other": "Apri questo stesso link sul telefono con cui ti sei registrato a Bestli.",
+  "confirm.hint": "Se continui ad arrivare su questa pagina invece che nell’app, assicurati che Bestli sia installato e aggiornato, poi accedi all’app con email e password: ti proporrà di inviare un nuovo link di conferma.",
+  "confirm.expired": "Questo link è scaduto o è già stato usato. Accedi all’app con email e password e ti proporrà di inviarne uno nuovo."
  },
  "text": {
   "h01eae73a14": "Molte piattaforme di prenotazione trattengono una percentuale su ogni prenotazione. Qui usiamo il 5%: il numero di prenotazioni, per quanto un cliente paga per una visita, per il 5%.",
