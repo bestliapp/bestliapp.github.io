@@ -1,0 +1,209 @@
+{
+ "_about": "Copy that replaces the founding-offer sentences on 1 January 2027. Used by _i18n/switch_2027.py.",
+ "old": {
+  "launch": "Free to download. Free for clients. Sign up before 1 January 2027: free until 1 February 2027, then $4.99/month for your first year.",
+  "pill": "Join by 31 Dec 2026: free until 1 Feb 2027",
+  "calc": "Join by 31 Dec 2026: free until 1 Feb 2027, then $4.99/month for your first year.",
+  "pricing": "<strong>Sign up before 1 January 2027</strong> and everything is free until then, plus the one-month free trial every business gets, so you pay nothing until 1 February 2027. Then $4.99/month for your first year as a founding member. From 1 January 2027, new businesses get one free month, then $8.99/month."
+ },
+ "new": {
+  "en": {
+   "launch": "Free to download. Free for clients. New businesses start with one free month, then $8.99/month.",
+   "pill": "First month free for new businesses",
+   "calc": "First month free for new businesses",
+   "pricing": "<strong>New businesses get one free month</strong>, then $8.99/month. Businesses created before 1 January 2027 are founding members: free until 1 February 2027, then $4.99/month for their first year."
+  },
+  "bg": {
+   "launch": "Безплатно изтегляне. Безплатно за клиенти. Новите бизнеси започват с един безплатен месец, след това $8.99 на месец.",
+   "pill": "Първи месец безплатно за нови бизнеси",
+   "calc": "Първи месец безплатно за нови бизнеси",
+   "pricing": "<strong>Новите бизнеси получават един безплатен месец</strong>, след това $8.99 на месец. Бизнесите, създадени преди 1 януари 2027 г., са основатели: безплатно до 1 февруари 2027 г., след това $4.99 на месец през първата година."
+  },
+  "cs": {
+   "launch": "Ke stažení zdarma. Pro klienty zdarma. Nové firmy začínají měsícem zdarma, pak $8.99/měsíc.",
+   "pill": "První měsíc zdarma pro nové firmy",
+   "calc": "První měsíc zdarma pro nové firmy",
+   "pricing": "<strong>Nové firmy mají jeden měsíc zdarma</strong>, pak $8.99/měsíc. Firmy vytvořené před 1. lednem 2027 jsou zakládající členové: zdarma do 1. února 2027, pak $4.99/měsíc po celý první rok."
+  },
+  "da": {
+   "launch": "Gratis at hente. Gratis for kunder. Nye virksomheder starter med en gratis måned, derefter $8.99/md.",
+   "pill": "Første måned gratis for nye virksomheder",
+   "calc": "Første måned gratis for nye virksomheder",
+   "pricing": "<strong>Nye virksomheder får en gratis måned</strong>, derefter $8.99/md. Virksomheder oprettet før 1. januar 2027 er stiftende medlemmer: gratis indtil 1. februar 2027, derefter $4.99/md. det første år."
+  },
+  "de": {
+   "launch": "Kostenlos herunterladen. Kostenlos für Kunden. Neue Unternehmen starten mit einem Gratismonat, danach $8.99/Monat.",
+   "pill": "Erster Monat gratis für neue Unternehmen",
+   "calc": "Erster Monat gratis für neue Unternehmen",
+   "pricing": "<strong>Neue Unternehmen bekommen einen Gratismonat</strong>, danach $8.99/Monat. Unternehmen, die vor dem 1. Januar 2027 erstellt wurden, sind Gründungsmitglieder: kostenlos bis zum 1. Februar 2027, dann $4.99/Monat im ersten Jahr."
+  },
+  "el": {
+   "launch": "Δωρεάν λήψη. Δωρεάν για πελάτες. Οι νέες επιχειρήσεις ξεκινούν με έναν δωρεάν μήνα, μετά $8.99/μήνα.",
+   "pill": "Πρώτος μήνας δωρεάν για νέες επιχειρήσεις",
+   "calc": "Πρώτος μήνας δωρεάν για νέες επιχειρήσεις",
+   "pricing": "<strong>Οι νέες επιχειρήσεις έχουν έναν δωρεάν μήνα</strong>, μετά $8.99/μήνα. Οι επιχειρήσεις που δημιουργήθηκαν πριν από την 1η Ιανουαρίου 2027 είναι ιδρυτικά μέλη: δωρεάν έως την 1η Φεβρουαρίου 2027, μετά $4.99/μήνα για τον πρώτο χρόνο."
+  },
+  "es": {
+   "launch": "Descarga gratis. Gratis para clientes. Los negocios nuevos empiezan con un mes gratis y después $8.99/mes.",
+   "pill": "Primer mes gratis para negocios nuevos",
+   "calc": "Primer mes gratis para negocios nuevos",
+   "pricing": "<strong>Los negocios nuevos tienen un mes gratis</strong> y después $8.99/mes. Los negocios creados antes del 1 de enero de 2027 son miembros fundadores: gratis hasta el 1 de febrero de 2027 y después $4.99/mes durante su primer año."
+  },
+  "et": {
+   "launch": "Tasuta allalaadimine. Klientidele tasuta. Uued ettevõtted alustavad tasuta kuuga, seejärel $8.99/kuu.",
+   "pill": "Esimene kuu tasuta uutele ettevõtetele",
+   "calc": "Esimene kuu tasuta uutele ettevõtetele",
+   "pricing": "<strong>Uued ettevõtted saavad ühe tasuta kuu</strong>, seejärel $8.99/kuu. Enne 1. jaanuari 2027 loodud ettevõtted on asutajaliikmed: tasuta kuni 1. veebruarini 2027, seejärel esimesel aastal $4.99/kuu."
+  },
+  "fi": {
+   "launch": "Lataus on ilmainen. Ilmainen asiakkaille. Uudet yritykset aloittavat ilmaisella kuukaudella, sitten $8.99/kk.",
+   "pill": "Ensimmäinen kuukausi ilmainen uusille yrityksille",
+   "calc": "Ensimmäinen kuukausi ilmainen uusille yrityksille",
+   "pricing": "<strong>Uudet yritykset saavat yhden ilmaisen kuukauden</strong>, sitten $8.99/kk. Ennen 1. tammikuuta 2027 luodut yritykset ovat perustajajäseniä: ilmainen 1. helmikuuta 2027 asti, sitten $4.99/kk ensimmäisen vuoden ajan."
+  },
+  "fr": {
+   "launch": "Téléchargement gratuit. Gratuit pour les clients. Les nouvelles entreprises commencent avec un mois gratuit, puis $8.99/mois.",
+   "pill": "Premier mois gratuit pour les nouvelles entreprises",
+   "calc": "Premier mois gratuit pour les nouvelles entreprises",
+   "pricing": "<strong>Les nouvelles entreprises ont un mois gratuit</strong>, puis $8.99/mois. Les entreprises créées avant le 1er janvier 2027 sont membres fondateurs : gratuit jusqu’au 1er février 2027, puis $4.99/mois pendant leur première année."
+  },
+  "hi": {
+   "launch": "डाउनलोड मुफ़्त। ग्राहकों के लिए मुफ़्त। नए बिज़नेस एक मुफ़्त महीने से शुरू करते हैं, फिर $8.99/महीना।",
+   "pill": "नए बिज़नेस के लिए पहला महीना मुफ़्त",
+   "calc": "नए बिज़नेस के लिए पहला महीना मुफ़्त",
+   "pricing": "<strong>नए बिज़नेस को एक महीना मुफ़्त मिलता है</strong>, फिर $8.99/महीना। 1 जनवरी 2027 से पहले बने बिज़नेस फ़ाउंडिंग मेंबर हैं: 1 फ़रवरी 2027 तक मुफ़्त, फिर पहले साल $4.99/महीना।"
+  },
+  "hr": {
+   "launch": "Besplatno preuzimanje. Besplatno za klijente. Nove tvrtke počinju s besplatnim mjesecom, zatim $8.99 mjesečno.",
+   "pill": "Prvi mjesec besplatno za nove tvrtke",
+   "calc": "Prvi mjesec besplatno za nove tvrtke",
+   "pricing": "<strong>Nove tvrtke dobivaju jedan besplatan mjesec</strong>, zatim $8.99 mjesečno. Tvrtke stvorene prije 1. siječnja 2027. su članovi osnivači: besplatno do 1. veljače 2027., zatim $4.99 mjesečno prvu godinu."
+  },
+  "hu": {
+   "launch": "Ingyenesen letölthető. Ügyfeleknek ingyenes. Új vállalkozásoknak az első hónap ingyenes, utána $8.99/hó.",
+   "pill": "Új vállalkozásoknak az első hónap ingyenes",
+   "calc": "Új vállalkozásoknak az első hónap ingyenes",
+   "pricing": "<strong>Új vállalkozásoknak egy hónap ingyenes</strong>, utána $8.99/hó. A 2027. január 1. előtt létrehozott vállalkozások alapító tagok: 2027. február 1-ig ingyenes, utána az első évben $4.99/hó."
+  },
+  "it": {
+   "launch": "Download gratuito. Gratis per i clienti. Le nuove attività iniziano con un mese gratis, poi $8.99/mese.",
+   "pill": "Primo mese gratis per le nuove attività",
+   "calc": "Primo mese gratis per le nuove attività",
+   "pricing": "<strong>Le nuove attività hanno un mese gratis</strong>, poi $8.99/mese. Le attività create prima del 1° gennaio 2027 sono membri fondatori: gratis fino al 1° febbraio 2027, poi $4.99/mese per il primo anno."
+  },
+  "ja": {
+   "launch": "ダウンロード無料。お客様は無料。新しい事業者は最初の1か月無料、その後 $8.99/月。",
+   "pill": "新しい事業者は最初の1か月無料",
+   "calc": "新しい事業者は最初の1か月無料",
+   "pricing": "<strong>新しい事業者は1か月無料</strong>、その後 $8.99/月。2027年1月1日より前に作成された事業者は創設メンバーで、2027年2月1日まで無料、その後の最初の1年は $4.99/月。"
+  },
+  "ko": {
+   "launch": "무료 다운로드. 고객은 무료. 새 비즈니스는 한 달 무료로 시작하고 이후 월 $8.99.",
+   "pill": "새 비즈니스는 첫 달 무료",
+   "calc": "새 비즈니스는 첫 달 무료",
+   "pricing": "<strong>새 비즈니스는 한 달 무료</strong>, 이후 월 $8.99. 2027년 1월 1일 전에 만든 비즈니스는 창립 회원으로 2027년 2월 1일까지 무료, 이후 첫 1년은 월 $4.99."
+  },
+  "lt": {
+   "launch": "Atsisiųsti nemokamai. Klientams nemokama. Nauji verslai pradeda nuo vieno nemokamo mėnesio, tada $8.99 per mėnesį.",
+   "pill": "Pirmas mėnuo nemokamai naujiems verslams",
+   "calc": "Pirmas mėnuo nemokamai naujiems verslams",
+   "pricing": "<strong>Nauji verslai gauna vieną nemokamą mėnesį</strong>, tada $8.99 per mėnesį. Verslai, sukurti iki 2027 m. sausio 1 d., yra steigėjai nariai: nemokamai iki 2027 m. vasario 1 d., tada $4.99 per mėnesį pirmuosius metus."
+  },
+  "lv": {
+   "launch": "Lejupielāde bez maksas. Klientiem bez maksas. Jauni uzņēmumi sāk ar vienu bezmaksas mēnesi, tad $8.99 mēnesī.",
+   "pill": "Pirmais mēnesis bez maksas jauniem uzņēmumiem",
+   "calc": "Pirmais mēnesis bez maksas jauniem uzņēmumiem",
+   "pricing": "<strong>Jauni uzņēmumi saņem vienu bezmaksas mēnesi</strong>, tad $8.99 mēnesī. Uzņēmumi, kas izveidoti pirms 2027. gada 1. janvāra, ir dibinātājbiedri: bez maksas līdz 2027. gada 1. februārim, tad $4.99 mēnesī pirmajā gadā."
+  },
+  "nl": {
+   "launch": "Gratis te downloaden. Gratis voor klanten. Nieuwe bedrijven beginnen met een gratis maand, daarna $8.99/maand.",
+   "pill": "Eerste maand gratis voor nieuwe bedrijven",
+   "calc": "Eerste maand gratis voor nieuwe bedrijven",
+   "pricing": "<strong>Nieuwe bedrijven krijgen een gratis maand</strong>, daarna $8.99/maand. Bedrijven die vóór 1 januari 2027 zijn aangemaakt, zijn founding members: gratis tot 1 februari 2027, daarna $4.99/maand in hun eerste jaar."
+  },
+  "no": {
+   "launch": "Gratis å laste ned. Gratis for kunder. Nye bedrifter starter med en gratis måned, deretter $8.99/mnd.",
+   "pill": "Første måned gratis for nye bedrifter",
+   "calc": "Første måned gratis for nye bedrifter",
+   "pricing": "<strong>Nye bedrifter får en gratis måned</strong>, deretter $8.99/mnd. Bedrifter opprettet før 1. januar 2027 er grunnleggende medlemmer: gratis til 1. februar 2027, deretter $4.99/mnd det første året."
+  },
+  "pl": {
+   "launch": "Pobieranie bezpłatne. Bezpłatnie dla klientów. Nowe firmy zaczynają od darmowego miesiąca, potem $8.99/mies.",
+   "pill": "Pierwszy miesiąc za darmo dla nowych firm",
+   "calc": "Pierwszy miesiąc za darmo dla nowych firm",
+   "pricing": "<strong>Nowe firmy dostają jeden darmowy miesiąc</strong>, potem $8.99/mies. Firmy utworzone przed 1 stycznia 2027 są członkami założycielami: bezpłatnie do 1 lutego 2027, potem $4.99/mies. przez pierwszy rok."
+  },
+  "pt": {
+   "launch": "Grátis para descarregar. Grátis para clientes. Os novos negócios começam com um mês grátis e depois $8.99/mês.",
+   "pill": "Primeiro mês grátis para novos negócios",
+   "calc": "Primeiro mês grátis para novos negócios",
+   "pricing": "<strong>Os novos negócios têm um mês grátis</strong> e depois $8.99/mês. Os negócios criados antes de 1 de janeiro de 2027 são membros fundadores: grátis até 1 de fevereiro de 2027 e depois $4.99/mês no primeiro ano."
+  },
+  "ro": {
+   "launch": "Descărcare gratuită. Gratuit pentru clienți. Afacerile noi încep cu o lună gratuită, apoi $8.99/lună.",
+   "pill": "Prima lună gratuită pentru afacerile noi",
+   "calc": "Prima lună gratuită pentru afacerile noi",
+   "pricing": "<strong>Afacerile noi primesc o lună gratuită</strong>, apoi $8.99/lună. Afacerile create înainte de 1 ianuarie 2027 sunt membri fondatori: gratuit până la 1 februarie 2027, apoi $4.99/lună în primul an."
+  },
+  "ru": {
+   "launch": "Скачать бесплатно. Для клиентов бесплатно. Новые бизнесы начинают с бесплатного месяца, затем $8.99 в месяц.",
+   "pill": "Первый месяц бесплатно для новых бизнесов",
+   "calc": "Первый месяц бесплатно для новых бизнесов",
+   "pricing": "<strong>Новые бизнесы получают один бесплатный месяц</strong>, затем $8.99 в месяц. Бизнесы, созданные до 1 января 2027 г., — участники-основатели: бесплатно до 1 февраля 2027 г., затем $4.99 в месяц в первый год."
+  },
+  "sk": {
+   "launch": "Na stiahnutie zadarmo. Pre klientov zadarmo. Nové firmy začínajú mesiacom zadarmo, potom $8.99/mesiac.",
+   "pill": "Prvý mesiac zadarmo pre nové firmy",
+   "calc": "Prvý mesiac zadarmo pre nové firmy",
+   "pricing": "<strong>Nové firmy majú jeden mesiac zadarmo</strong>, potom $8.99/mesiac. Firmy vytvorené pred 1. januárom 2027 sú zakladajúci členovia: zadarmo do 1. februára 2027, potom $4.99/mesiac počas celého prvého roka."
+  },
+  "sl": {
+   "launch": "Brezplačen prenos. Brezplačno za stranke. Nova podjetja začnejo z brezplačnim mesecem, nato $8.99/mesec.",
+   "pill": "Prvi mesec brezplačno za nova podjetja",
+   "calc": "Prvi mesec brezplačno za nova podjetja",
+   "pricing": "<strong>Nova podjetja dobijo en brezplačen mesec</strong>, nato $8.99/mesec. Podjetja, ustvarjena pred 1. januarjem 2027, so ustanovni člani: brezplačno do 1. februarja 2027, nato $4.99/mesec vse prvo leto."
+  },
+  "sr": {
+   "launch": "Бесплатно преузимање. Бесплатно за клијенте. Нове фирме почињу са бесплатним месецом, затим $8.99 месечно.",
+   "pill": "Први месец бесплатно за нове фирме",
+   "calc": "Први месец бесплатно за нове фирме",
+   "pricing": "<strong>Нове фирме добијају један бесплатан месец</strong>, затим $8.99 месечно. Фирме направљене пре 1. јануара 2027. су чланови оснивачи: бесплатно до 1. фебруара 2027., затим $4.99 месечно прву годину."
+  },
+  "sr-Latn": {
+   "launch": "Besplatno preuzimanje. Besplatno za klijente. Nove firme počinju sa besplatnim mesecom, zatim $8.99 mesečno.",
+   "pill": "Prvi mesec besplatno za nove firme",
+   "calc": "Prvi mesec besplatno za nove firme",
+   "pricing": "<strong>Nove firme dobijaju jedan besplatan mesec</strong>, zatim $8.99 mesečno. Firme napravljene pre 1. januara 2027. su članovi osnivači: besplatno do 1. februara 2027., zatim $4.99 mesečno prvu godinu."
+  },
+  "sv": {
+   "launch": "Gratis att ladda ner. Gratis för kunder. Nya företag börjar med en gratis månad, sedan $8.99/mån.",
+   "pill": "Första månaden gratis för nya företag",
+   "calc": "Första månaden gratis för nya företag",
+   "pricing": "<strong>Nya företag får en gratis månad</strong>, sedan $8.99/mån. Företag som skapades före 1 januari 2027 är grundarmedlemmar: gratis till 1 februari 2027, sedan $4.99/mån under sitt första år."
+  },
+  "th": {
+   "launch": "ดาวน์โหลดฟรี ลูกค้าใช้ฟรี ธุรกิจใหม่เริ่มด้วยการใช้ฟรีหนึ่งเดือน จากนั้น $8.99/เดือน",
+   "pill": "ธุรกิจใหม่ใช้ฟรีเดือนแรก",
+   "calc": "ธุรกิจใหม่ใช้ฟรีเดือนแรก",
+   "pricing": "<strong>ธุรกิจใหม่ใช้ฟรีหนึ่งเดือน</strong> จากนั้น $8.99/เดือน ธุรกิจที่สร้างก่อน 1 มกราคม 2027 เป็นสมาชิกผู้ก่อตั้ง: ฟรีถึง 1 กุมภาพันธ์ 2027 จากนั้น $4.99/เดือน ตลอดปีแรก"
+  },
+  "tr": {
+   "launch": "İndirmesi ücretsiz. Müşterilere ücretsiz. Yeni işletmeler bir ücretsiz ayla başlar, ardından aylık $8.99.",
+   "pill": "Yeni işletmelere ilk ay ücretsiz",
+   "calc": "Yeni işletmelere ilk ay ücretsiz",
+   "pricing": "<strong>Yeni işletmeler bir ay ücretsiz kullanır</strong>, ardından aylık $8.99. 1 Ocak 2027'den önce oluşturulan işletmeler kurucu üyedir: 1 Şubat 2027'ye kadar ücretsiz, ardından ilk yıl boyunca aylık $4.99."
+  },
+  "uk": {
+   "launch": "Завантаження безкоштовне. Для клієнтів безкоштовно. Нові бізнеси починають з безкоштовного місяця, потім $8.99 на місяць.",
+   "pill": "Перший місяць безкоштовно для нових бізнесів",
+   "calc": "Перший місяць безкоштовно для нових бізнесів",
+   "pricing": "<strong>Нові бізнеси отримують один безкоштовний місяць</strong>, потім $8.99 на місяць. Бізнеси, створені до 1 січня 2027 р., — учасники-засновники: безкоштовно до 1 лютого 2027 р., потім $4.99 на місяць у перший рік."
+  },
+  "zh-Hans": {
+   "launch": "免费下载，客户免费。新商家先免费使用一个月，之后 $8.99/月。",
+   "pill": "新商家首月免费",
+   "calc": "新商家首月免费",
+   "pricing": "<strong>新商家可免费使用一个月</strong>，之后 $8.99/月。2027年1月1日前创建的商家是创始会员：2027年2月1日前免费，之后第一年 $4.99/月。"
+  }
+ }
+}

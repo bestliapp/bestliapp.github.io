@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App de reservas para profesores particulares y academias | Bestli</title>
+<meta name="description" content="Bestli es una app de reservas para profesores particulares: clases semanales, clases en línea con enlace de reunión, grupos reducidos, recordatorios e historial de clases. Gratis para alumnos.">
+<link rel="canonical" href="https://bestli.app/es/for/tutors/">
+<link rel="alternate" hreflang="en" href="https://bestli.app/for/tutors/"><link rel="alternate" hreflang="hu" href="https://bestli.app/hu/for/tutors/"><link rel="alternate" hreflang="de" href="https://bestli.app/de/for/tutors/"><link rel="alternate" hreflang="da" href="https://bestli.app/da/for/tutors/"><link rel="alternate" hreflang="nl" href="https://bestli.app/nl/for/tutors/"><link rel="alternate" hreflang="es" href="https://bestli.app/es/for/tutors/"><link rel="alternate" hreflang="x-default" href="https://bestli.app/for/tutors/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="App de reservas para profesores particulares y academias | Bestli">
+<meta property="og:description" content="Bestli es una app de reservas para profesores particulares: clases semanales, clases en línea con enlace de reunión, grupos reducidos, recordatorios e historial de clases. Gratis para alumnos.">
+<meta property="og:url" content="https://bestli.app/es/for/tutors/">
+<meta property="og:image" content="https://bestli.app/assets/og/es.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800.woff2) format("woff2")}
+:root{--bg:#fffdf9;--bg2:#f7f2ea;--ink:#17120d;--ink2:#3b3229;--muted:#7a6e62;--line:#ece4d8;--orange:#f47b00;--orange-d:#c25f00;--soft:#fff1dc;--max:1100px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+h1,h2,h3{font-weight:800;margin:0;letter-spacing:-.03em}
+.wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.88);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.03em}
+.brand img{width:34px;height:34px;border-radius:10px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px}
+.hero{position:relative;padding:56px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto auto;width:620px;height:620px;background:radial-gradient(closest-side,rgba(244,123,0,.18),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.kicker{display:inline-block;background:var(--soft);color:var(--orange-d);font-size:13px;font-weight:800;letter-spacing:.02em;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(36px,5.4vw,62px);line-height:1.04;margin:20px 0 18px}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--muted);margin:0 0 28px;max-width:560px}
+.stores{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.stores img{height:48px;width:auto}
+.trust{margin-top:18px;color:var(--muted);font-size:14px;font-weight:600}
+.phone{justify-self:center;width:min(300px,78vw);height:auto;border:11px solid #141414;border-radius:46px;overflow:hidden;box-shadow:0 30px 70px rgba(70,35,0,.22),0 0 0 2px #9a9aa0}
+section{padding:56px 0}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin-bottom:28px}
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.feat svg{width:42px;height:42px;padding:9px;border-radius:12px;background:linear-gradient(135deg,#ffb15c,var(--orange));stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{font-size:20px;margin:16px 0 8px}
+.feat p{margin:0;color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;counter-increment:s}
+.step:before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:6px}.step p{margin:0;color:var(--ink2)}
+.also{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 24px;list-style:none;padding:0;margin:0}
+.also li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:var(--ink2)}
+.also li:before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat}
+.price{background:var(--ink);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.price h2{margin-bottom:10px;color:#fff}
+.price p{margin:0;color:#e9dfd3}
+.price .big{font-size:20px;font-weight:700;color:#fff;margin-bottom:10px}
+.price .tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--orange-d);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--ink2)}
+.end{text-align:center}
+.end .stores{justify-content:center;margin-top:20px}
+.others{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.others a{text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;padding:9px 16px;border-radius:999px}
+.others a:hover{border-color:var(--orange);color:var(--orange-d)}
+footer{padding:32px 0 44px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot nav a{text-decoration:none;font-weight:600;color:var(--ink2);margin-left:18px}
+.foot nav a:first-child{margin-left:0}
+@media (max-width:860px){.hero-grid,.price{grid-template-columns:1fr}.phone{margin-top:8px}.steps,.also{grid-template-columns:1fr}}
+@media (max-width:620px){.feats{grid-template-columns:1fr}.cta span{display:none}.price{padding:28px}section{padding:44px 0}}
+@media (prefers-color-scheme:dark){:root{--bg:#14110d;--bg2:#1b1712;--ink:#f6efe6;--ink2:#d9cfc2;--muted:#a89a8a;--line:#2e271f;--soft:#3a2a17}
+ header{background:rgba(20,17,13,.88)}.feat,.step,.faq details,.others a{background:#1f1a14}.cta{background:#f6efe6;color:#17120d}.price{background:#241d15}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "Bestli", "url": "https://bestli.app/es/for/tutors/", "description": "Bestli es una app de reservas para profesores particulares: clases semanales, clases en línea con enlace de reunión, grupos reducidos, recordatorios e historial de clases. Gratis para alumnos.", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puede un padre reservar para su hijo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El padre o la madre reserva en su propia app y escribe el nombre del alumno en la reserva."}}, {"@type": "Question", "name": "¿Y si un alumno cancela en el último momento?", "acceptedAnswer": {"@type": "Answer", "text": "Elige hasta cuántas horas antes de la clase pueden cancelar en la app y una tarifa por cancelación tardía que ven antes de reservar."}}, {"@type": "Question", "name": "¿Mis clientes tienen que pagar por la app?", "acceptedAnswer": {"@type": "Answer", "text": "No. Bestli es gratis para los clientes. La descargan, encuentran tu negocio y reservan."}}, {"@type": "Question", "name": "¿Bestli gestiona los pagos?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tus clientes te pagan directamente, como ahora: en efectivo, con tarjeta o con cualquier otro método que indiques. Bestli no se lleva ninguna comisión."}}]}]}</script>
+<script src="/assets/consent.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="/es/"><img src="/assets/bestli-logo-120.webp" alt="" width="34" height="34">Bestli</a><a class="cta" href="/get/">Descarga la app</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<span class="kicker">Para profesores particulares</span>
+<h1>La app de reservas para profesores particulares</h1>
+<p class="lead">Alumnos y padres reservan clases ellos mismos cuando tienes hueco. Las clases semanales se repiten solas, presenciales o en línea.</p>
+<div class="stores"><a href="https://apps.apple.com/app/id6816223412" aria-label="App Store"><img src="/assets/badges/app-store.svg" alt="App Store" width="144" height="48"></a><a href="https://play.google.com/store/apps/details?id=com.bathorizsolt.bookli" aria-label="Google Play"><img src="/assets/badges/google-play.png" alt="Google Play" width="162" height="48"></a></div>
+<div class="trust">Gratis para clientes · iPhone, iPad y Android · 32 idiomas</div>
+</div><img class="phone" src="/assets/screenshots/for/es/tutors.jpg" alt="Próximas clases, un grupo reducido y una clase en línea en Bestli" width="700" height="1517"></div></section>
+<section class="alt"><div class="wrap"><h2>Por qué los profesores usan Bestli</h2><div class="feats"><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><h3>Clases semanales, reservadas una vez</h3><p>El alumno reserva su clase semanal una vez y se repite. Sin mensajes de ida y vuelta cada semana.</p></div><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg><h3>Clases en línea</h3><p>Da clase en línea, presencial o de las dos formas. Añade tu enlace de reunión y los alumnos lo reciben con su reserva.</p></div><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><h3>Grupos reducidos y preparación de exámenes</h3><p>Organiza clases en grupo con plazas limitadas y un horario. Cuando un grupo se llena, los alumnos se apuntan a la lista de espera.</p></div><div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><h3>El historial de cada alumno</h3><p>Consulta las clases anteriores, las ausencias y tus notas privadas, como lo que visteis la última vez y lo que toca practicar.</p></div></div></div></section>
+<section><div class="wrap"><h2>Listo en una tarde</h2><div class="steps"><div class="step"><h3>Crea tu negocio</h3><p>Descarga Bestli y añade tus servicios, precios y horario. Una breve guía de configuración te acompaña paso a paso.</p></div><div class="step"><h3>Comparte tu enlace de reservas</h3><p>Ponlo en tu bio de Instagram, envíalo a tus clientes o imprime el cartel con el código QR para tu recepción.</p></div><div class="step"><h3>Tus clientes reservan y tú recibes un aviso</h3><p>Los clientes reservan en la app gratuita. Confirma con un toque o deja que las reservas se confirmen solas.</p></div></div></div></section>
+<section class="alt"><div class="wrap"><h2>Todo lo demás que necesitas</h2><ul class="also"><li>Recordatorios para los clientes la tarde anterior</li><li>Notas de clientes e historial de visitas</li><li>Ingresos, gastos e IVA</li><li>Personal con su propio horario y cuenta</li><li>Sincronización con Apple Calendar y Google Calendar</li><li>Disponible en 32 idiomas</li></ul></div></section>
+<section><div class="wrap"><div class="price"><div><h2>Un precio sencillo</h2><p>Los clientes siempre reservan gratis. Los negocios pagan una suscripción mensual por todas las herramientas de la app.</p></div>
+<div><div data-offer="founding"><span class="tag">Miembro fundador</span><p class="big">Únete hasta el 31 de diciembre de 2026: gratis hasta el 1 de febrero de 2027 y luego 4.99 US$ al mes durante tu primer año.</p></div>
+<div data-offer="standard" hidden><p class="big">Empieza con un mes gratis y luego 8.99 US$ al mes.</p></div><p>Sin comisiones ni tarifas por reserva. Cancela cuando quieras.</p></div></div></div></section>
+<section class="alt faq"><div class="wrap"><h2>Preguntas</h2><details><summary>¿Puede un padre reservar para su hijo?</summary><p>Sí. El padre o la madre reserva en su propia app y escribe el nombre del alumno en la reserva.</p></details><details><summary>¿Y si un alumno cancela en el último momento?</summary><p>Elige hasta cuántas horas antes de la clase pueden cancelar en la app y una tarifa por cancelación tardía que ven antes de reservar.</p></details><details><summary>¿Mis clientes tienen que pagar por la app?</summary><p>No. Bestli es gratis para los clientes. La descargan, encuentran tu negocio y reservan.</p></details><details><summary>¿Bestli gestiona los pagos?</summary><p>No. Tus clientes te pagan directamente, como ahora: en efectivo, con tarjeta o con cualquier otro método que indiques. Bestli no se lleva ninguna comisión.</p></details></div></section>
+<section class="end"><div class="wrap"><h2>¿Listo para probar Bestli?</h2><p class="lead" style="margin:0 auto">Descarga la app y configura tu negocio en pocos minutos.</p><div class="stores"><a href="https://apps.apple.com/app/id6816223412" aria-label="App Store"><img src="/assets/badges/app-store.svg" alt="App Store" width="144" height="48"></a><a href="https://play.google.com/store/apps/details?id=com.bathorizsolt.bookli" aria-label="Google Play"><img src="/assets/badges/google-play.png" alt="Google Play" width="162" height="48"></a></div>
+<div class="others"><a href="/es/for/hair-salons/">Peluquerías y barberías</a><a href="/es/for/nail-salons/">Salones de uñas</a><a href="/es/for/beauty-salons/">Centros de estética</a><a href="/es/for/massage/">Masajes y spa</a><a href="/es/for/yoga-pilates/">Yoga y pilates</a><a href="/es/for/personal-trainers/">Entrenadores personales</a><a href="/es/for/photographers/">Fotógrafos</a><a href="/es/for/cleaning/">Empresas de limpieza</a><a href="/es/for/small-business/">Cualquier pequeño negocio</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div>© Bestli</div><nav><a href="/es/">Inicio</a><a href="/features/es/">Funciones</a><a href="/pricing/es/">Precios</a><a href="/guide/es/">Guía</a><a href="/privacy/es/">Política de privacidad</a><a href="/terms/es/">Condiciones de uso</a></nav></div></footer>
+<script>
+// The founding-member offer ends on 1 January 2027; after that only the standard price shows.
+if (new Date() >= new Date("2027-01-01T00:00:00")) {
+  document.querySelector('[data-offer="founding"]').hidden = true;
+  document.querySelector('[data-offer="standard"]').hidden = false;
+}
+</script>
+</body>
+</html>

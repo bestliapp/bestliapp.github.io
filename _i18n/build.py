@@ -58,7 +58,7 @@ INLINE = {"a", "strong", "em", "b", "i", "br", "small", "span", "code", "sup", "
 OPAQUE = {"script", "style", "svg", "noscript", "select"}
 ATTRS = ["alt", "aria-label", "title", "placeholder", "data-alt", "data-caption", "data-ios", "data-android", "data-label"]
 META = {("name", "description"), ("property", "og:title"), ("property", "og:description")}
-KEEP = {"Bestli", "Instagram", "@bestliapp", "App Store", "Google Play", "Bestli - Book Appointments"}
+KEEP = {"Bestli", "Instagram", "@bestliapp", "bestli.app", "App Store", "Google Play", "Bestli - Book Appointments"}
 
 
 def key_of(text):
@@ -228,6 +228,9 @@ def menu_options(page, l):
                    for c, name in LANGS)
 
 
+FOR_LANGS = ("hu", "de", "da", "nl", "es")
+
+
 def localize_links(s, l):
     if l == "en":
         return s
@@ -237,7 +240,41 @@ def localize_links(s, l):
     s = s.replace('class="brand" href="/"', 'class="brand" href="/%s/"' % l)
     # Links between the homepage and its sub-pages (/features/, /faq/, /about/), with or without #anchor.
     s = re.sub(r'href="/(features/|pricing/|whats-new/|ideas/|faq/|about/|)(#[^"]*)?"', lambda m: 'href="/%s%s/%s"' % (m.group(1), l, m.group(2) or ""), s)
+    # The footer's "Booking app for" row: /for/ pages exist in a few languages (_seo/build_for.py).
+    if l in FOR_LANGS:
+        s = re.sub(r'href="/for/([a-z-]+/)"', r'href="/%s/for/\1"' % l, s)
     return s
+
+
+AUTO_LD = re.compile(r'<script type="application/ld\+json" id="ld-auto">.*?</script>', re.S)
+
+
+def structured_data(page, s, l):
+    """FAQPage on the FAQ page and the app's offers on Pricing, built from the page's own
+    (translated) text, so the markup always matches what the page shows."""
+    s = AUTO_LD.sub("", s)
+    url = BASE + lang_url(page, l)
+    ld = None
+    if page["src"] == "faq/index.html":
+        qa = re.findall(r'<details class="qa"><summary><span>(.*?)</span>.*?<div class="ans">(.*?)</div></details>', s, re.S)
+        if qa:
+            ld = {"@context": "https://schema.org", "@type": "FAQPage", "url": url, "inLanguage": l, "mainEntity": [
+                {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in qa]}
+    elif page["src"] == "pricing/index.html":
+        month = {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "billingDuration": "P1M", "unitCode": "MON"}
+        ld = {"@context": "https://schema.org", "@type": "MobileApplication", "name": "Bestli", "url": url, "inLanguage": l,
+              "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android",
+              "offers": [
+                  {"@type": "Offer", "price": "0", "priceCurrency": "USD", "category": "clients"},
+                  {"@type": "Offer", "price": "8.99", "priceCurrency": "USD", "category": "business subscription",
+                   "priceSpecification": dict(month, price="8.99")},
+                  {"@type": "Offer", "price": "4.99", "priceCurrency": "USD", "category": "founding member, first year",
+                   "priceValidUntil": "2026-12-31", "priceSpecification": dict(month, price="4.99")},
+              ]}
+    if ld is None:
+        return s
+    tag = '<script type="application/ld+json" id="ld-auto">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    return s.replace("</head>", tag + "</head>", 1)
 
 
 def finish(page, s, l):
@@ -250,7 +287,7 @@ def finish(page, s, l):
     s = re.sub(r'(<select[^>]*data-lang-menu[^>]*>).*?(</select>)', lambda m: m.group(1) + menu_options(page, l) + m.group(2), s, count=1, flags=re.S)
     if l != "en":
         s = re.sub(r'<script id="lang-redirect">.*?</script>', "", s, count=1, flags=re.S)
-    return localize_links(s, l)
+    return localize_links(structured_data(page, s, l), l)
 
 
 def redirect_script(pattern, avail):

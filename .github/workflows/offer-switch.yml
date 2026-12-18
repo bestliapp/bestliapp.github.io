@@ -1,0 +1,30 @@
+# On 1 January 2027 the founding-member offer ends for new sign-ups. This swaps the site's
+# "Sign up before 1 January 2027 ..." sentences for the standard offer (_i18n/switch_2027.py)
+# and pushes the result. Later runs find nothing to change and do nothing.
+name: Offer switch
+
+on:
+  schedule:
+    - cron: "5 0 1 1 *"   # 00:05 UTC on 1 January
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Swap the offer copy
+        run: python -I _i18n/switch_2027.py
+      - name: Commit and push
+        run: |
+          if git diff --quiet; then echo "Nothing to change."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Offer copy: founding offer ended, standard offer from 1 January 2027"
+          git push

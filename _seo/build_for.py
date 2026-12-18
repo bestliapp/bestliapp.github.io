@@ -7,13 +7,17 @@ LANGS, with canonical + hreflang links between the language versions. The text l
 _seo/text_<lang>.py (one dict per language, same keys as text_en.py). _i18n/build.py adds these
 pages to sitemap.xml.
 """
-import html, importlib.util, json, os
+import datetime, html, importlib.util, json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://bestli.app"
 LANGS = ["en", "hu", "de", "da", "nl", "es"]
-SLUGS = ["hair-salons", "nail-salons", "beauty-salons", "massage", "yoga-pilates", "personal-trainers"]
+# After the founding offer ends, the static HTML shows the standard price too (the script
+# below only fixes pages built before that date).
+OFFER_OVER = datetime.date.today() >= datetime.date(2027, 1, 1)
+SLUGS = ["hair-salons", "nail-salons", "beauty-salons", "massage", "yoga-pilates", "personal-trainers",
+         "tutors", "photographers", "cleaning", "small-business"]
 APPSTORE = "https://apps.apple.com/app/id6816223412"
 PLAY = "https://play.google.com/store/apps/details?id=com.bathorizsolt.bookli"
 ICONS = {  # one simple line icon per feature card
@@ -154,7 +158,7 @@ def page(lang, slug, T, P):
 <script src="/assets/consent.js" defer></script>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="%(home)s"><img src="/assets/bestli-logo.webp" alt="" width="34" height="34">Bestli</a><a class="cta" href="/get/">%(get)s</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="%(home)s"><img src="/assets/bestli-logo-120.webp" alt="" width="34" height="34">Bestli</a><a class="cta" href="/get/">%(get)s</a></div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div>
 <span class="kicker">%(kicker)s</span>
@@ -167,13 +171,13 @@ def page(lang, slug, T, P):
 <section><div class="wrap"><h2>%(steps_h)s</h2><div class="steps">%(steps)s</div></div></section>
 <section class="alt"><div class="wrap"><h2>%(also_h)s</h2><ul class="also">%(also)s</ul></div></section>
 <section><div class="wrap"><div class="price"><div><h2>%(price_h)s</h2><p>%(price_free)s</p></div>
-<div><div data-offer="founding"><span class="tag">%(founding_tag)s</span><p class="big">%(founding)s</p></div>
-<div data-offer="standard" hidden><p class="big">%(standard)s</p></div><p>%(price_note)s</p></div></div></div></section>
+<div><div data-offer="founding"%(f_hidden)s><span class="tag">%(founding_tag)s</span><p class="big">%(founding)s</p></div>
+<div data-offer="standard"%(s_hidden)s><p class="big">%(standard)s</p></div><p>%(price_note)s</p></div></div></div></section>
 <section class="alt faq"><div class="wrap"><h2>%(faq_h)s</h2>%(faq)s</div></section>
 <section class="end"><div class="wrap"><h2>%(end_h)s</h2><p class="lead" style="margin:0 auto">%(end_p)s</p>%(stores)s
 <div class="others">%(others)s</div></div></section>
 </main>
-<footer><div class="wrap foot"><div>© Bestli</div><nav><a href="%(home)s">%(home_l)s</a><a href="%(guide)s">%(guide_l)s</a><a href="%(privacy)s">%(privacy_l)s</a><a href="%(terms)s">%(terms_l)s</a></nav></div></footer>
+<footer><div class="wrap foot"><div>© Bestli</div><nav><a href="%(home)s">%(home_l)s</a><a href="%(features)s">%(features_l)s</a><a href="%(pricing)s">%(pricing_l)s</a><a href="%(guide)s">%(guide_l)s</a><a href="%(privacy)s">%(privacy_l)s</a><a href="%(terms)s">%(terms_l)s</a></nav></div></footer>
 <script>
 // The founding-member offer ends on 1 January 2027; after that only the standard price shows.
 if (new Date() >= new Date("2027-01-01T00:00:00")) {
@@ -192,8 +196,10 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         founding_tag=e(T["founding_tag"]), founding=e(T["founding"]), standard=e(T["standard"]),
         price_note=e(T["price_note"]), faq_h=e(T["faq_h"]), faq=faq, end_h=e(T["end_h"]), end_p=e(T["end_p"]),
         others=others, home_l=e(T["home"]), guide=("/guide/" if lang == "en" else "/guide/%s/" % lang),
-        guide_l=e(T["guide"]), privacy=legal(lang, "privacy"), privacy_l=e(T["privacy"]),
-        terms=legal(lang, "terms"), terms_l=e(T["terms"]))
+        guide_l=e(T["guide"]), features=("/features/" if lang == "en" else "/features/%s/" % lang), features_l=e(T["features_l"]),
+        pricing=("/pricing/" if lang == "en" else "/pricing/%s/" % lang), pricing_l=e(T["pricing_l"]), privacy=legal(lang, "privacy"), privacy_l=e(T["privacy"]),
+        terms=legal(lang, "terms"), terms_l=e(T["terms"]),
+        f_hidden=(" hidden" if OFFER_OVER else ""), s_hidden=("" if OFFER_OVER else " hidden"))
 
 
 def main():

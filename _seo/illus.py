@@ -1,6 +1,6 @@
 # Draws one app-style phone screen per profession and language for the /for/ pages.
 # Output: assets/screenshots/for/<lang>/<slug>.jpg (700x1517, like the real screenshots).
-# Usage: python _seo/illus.py   (needs Microsoft Edge; serves the site on a local port)
+# Usage: python _seo/illus.py [slug ...]   (needs Microsoft Edge; serves the site on a local port)
 import http.server, os, socketserver, subprocess, sys, threading, json, html
 from PIL import Image
 
@@ -8,7 +8,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STR = os.path.join(os.path.dirname(ROOT), "Bookli_Android", "app", "src", "main", "assets", "strings")
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 LANGS = ["en", "hu", "de", "da", "nl", "es"]
-SLUGS = ["hair-salons", "nail-salons", "beauty-salons", "massage", "yoga-pilates", "personal-trainers"]
+SLUGS = ["hair-salons", "nail-salons", "beauty-salons", "massage", "yoga-pilates", "personal-trainers",
+         "tutors", "photographers", "cleaning", "small-business"]
 e = html.escape
 
 UI_KEYS = ["Book Appointment", "Cancel", "Staff", "No preference", "Available times", "Date", "Close",
@@ -16,7 +17,7 @@ UI_KEYS = ["Book Appointment", "Cancel", "Staff", "No preference", "Available ti
            "Today", "This month", "Rating", "Upcoming", "Next 14 days", "Next:", "Average", "All staff",
            "Confirmed", "Pending", "Completed", "Online", "Reviews", "Services", "Book", "per person",
            "Join waitlist", "min", "Open now", "Packages", "Dashboard", "Bookings", "Clients", "Revenue",
-           "Settings", "reviews", "Service"]
+           "Settings", "reviews", "Service", "Notes"]
 
 
 def ui(lang):
@@ -112,6 +113,161 @@ C = {
             yoga="Yoga vinyasa matutino",
             pt=["Entrenamiento personal 1:1", "Entrenamiento en grupo reducido", "Coaching en línea"]),
 }
+
+# The newer pages' names and services, per language.
+for _l, _d in {
+ "en": {
+  "tut": [
+   "Maths 1:1",
+   "English conversation",
+   "Exam prep group"
+  ],
+  "photo_biz": "Lens & Light Studio",
+  "photo_cat": "Photo & video",
+  "photo": [
+   "Portrait session",
+   "Family photoshoot",
+   "Business headshots",
+   "Product photos",
+   "Online consultation"
+  ],
+  "clean": "Home cleaning (2–3 rooms)",
+  "note": "Baker Street 12, 3rd floor. Door code 2580. Please bring eco products.",
+  "small_biz": "Nova Studio",
+  "small": [
+   "Consultation",
+   "First appointment",
+   "Follow-up session",
+   "Consultation"
+  ]
+ },
+ "hu": {
+  "tut": [
+   "Matek 1:1",
+   "Angol társalgás",
+   "Érettségi-felkészítő csoport"
+  ],
+  "photo_biz": "Fény Fotóstúdió",
+  "photo_cat": "Fotó és videó",
+  "photo": [
+   "Portréfotózás",
+   "Családi fotózás",
+   "Üzleti portré",
+   "Termékfotózás",
+   "Online konzultáció"
+  ],
+  "clean": "Lakástakarítás (2–3 szoba)",
+  "note": "Fő utca 12., 3. emelet. Kapukód: 2580. Környezetbarát szereket kérek.",
+  "small_biz": "Nova Stúdió",
+  "small": [
+   "Konzultáció",
+   "Első alkalom",
+   "Követő alkalom",
+   "Konzultáció"
+  ]
+ },
+ "de": {
+  "tut": [
+   "Mathe 1:1",
+   "Englisch Konversation",
+   "Abi-Vorbereitung Gruppe"
+  ],
+  "photo_biz": "Lichtblick Fotostudio",
+  "photo_cat": "Foto & Video",
+  "photo": [
+   "Porträtshooting",
+   "Familienshooting",
+   "Business-Porträts",
+   "Produktfotos",
+   "Online-Beratung"
+  ],
+  "clean": "Wohnungsreinigung (2–3 Zimmer)",
+  "note": "Hauptstraße 12, 3. OG. Türcode 2580. Bitte Öko-Reiniger mitbringen.",
+  "small_biz": "Nova Studio",
+  "small": [
+   "Beratung",
+   "Ersttermin",
+   "Folgetermin",
+   "Beratung"
+  ]
+ },
+ "da": {
+  "tut": [
+   "Matematik 1:1",
+   "Engelsk samtale",
+   "Eksamenshold"
+  ],
+  "photo_biz": "Lys & Linse Studio",
+  "photo_cat": "Foto & video",
+  "photo": [
+   "Portrætsession",
+   "Familiefotografering",
+   "Erhvervsportrætter",
+   "Produktfotos",
+   "Onlinekonsultation"
+  ],
+  "clean": "Hjemmerengøring (2–3 værelser)",
+  "note": "Nørregade 12, 3. sal. Dørkode 2580. Brug gerne miljøvenlige midler.",
+  "small_biz": "Nova Studio",
+  "small": [
+   "Konsultation",
+   "Første aftale",
+   "Opfølgning",
+   "Konsultation"
+  ]
+ },
+ "nl": {
+  "tut": [
+   "Wiskunde 1-op-1",
+   "Engelse conversatie",
+   "Examentraining groep"
+  ],
+  "photo_biz": "Licht & Lens Studio",
+  "photo_cat": "Foto & video",
+  "photo": [
+   "Portretshoot",
+   "Familieshoot",
+   "Zakelijke portretten",
+   "Productfoto's",
+   "Online adviesgesprek"
+  ],
+  "clean": "Schoonmaak aan huis (2–3 kamers)",
+  "note": "Kerkstraat 12, 3e verdieping. Deurcode 2580. Graag milieuvriendelijke middelen.",
+  "small_biz": "Nova Studio",
+  "small": [
+   "Adviesgesprek",
+   "Eerste afspraak",
+   "Vervolgafspraak",
+   "Adviesgesprek"
+  ]
+ },
+ "es": {
+  "tut": [
+   "Matemáticas 1:1",
+   "Conversación en inglés",
+   "Grupo de preparación de exámenes"
+  ],
+  "photo_biz": "Luz y Lente Estudio",
+  "photo_cat": "Foto y vídeo",
+  "photo": [
+   "Sesión de retrato",
+   "Sesión familiar",
+   "Retratos corporativos",
+   "Fotos de producto",
+   "Consulta en línea"
+  ],
+  "clean": "Limpieza a domicilio (2–3 habitaciones)",
+  "note": "Calle Mayor 12, 3.º piso. Código de la puerta 2580. Productos ecológicos, por favor.",
+  "small_biz": "Estudio Nova",
+  "small": [
+   "Consulta",
+   "Primera cita",
+   "Sesión de seguimiento",
+   "Consulta"
+  ]
+ }
+}.items():
+    C[_l].update(_d)
 
 CSS = """
 @font-face{font-family:M;font-weight:500;src:url(/assets/fonts/manrope-500.woff2)}
@@ -215,11 +371,11 @@ def scr_trainers(L, U):
     return bookings_list(L, U, rows, "book", seg_today=False, chips=False)
 
 
-def scr_massage(L, U):
-    c = C[L]; m = c["mass"]; cl = c["clients"]
+def scr_massage(L, U, biz=None, m=None, rev=4280):
+    c = C[L]; m = m or c["mass"]; cl = c["clients"]; biz = biz or c["spa"]
     stat = lambda a, b, d: '<div class="card" style="padding:11px 13px"><div style="font-size:10px;font-weight:800;letter-spacing:.6px;color:#9a8460;text-transform:uppercase">%s</div><div style="font-size:21px;font-weight:800;margin:3px 0 1px">%s</div><div style="font-size:11px;color:#8a7a60">%s</div></div>' % (e(a), b, e(d))
     stats = '<div style="display:grid;grid-template-columns:1fr 1fr;gap:9px">%s%s%s%s</div>' % (
-        stat(U["Today"], "4", U["Next:"] + " 10:00"), stat(U["This month"], e(money(L, 4280)), U["Revenue"]),
+        stat(U["Today"], "4", U["Next:"] + " 10:00"), stat(U["This month"], e(money(L, rev)), U["Revenue"]),
         stat(U["Rating"], "★ 4.9", U["Average"]), stat(U["Upcoming"], "23", U["Next 14 days"]))
     blocks = [("10:00", m[0], cl[1], 60), ("11:15", m[3], cl[4], 30), ("13:00", m[1], cl[0], 90), ("14:45", m[2], cl[3], 45)]
     sched = ""
@@ -232,7 +388,7 @@ def scr_massage(L, U):
     body = ('<div class="pad"><div style="font-size:11px;font-weight:800;letter-spacing:.8px;color:#c9772a;text-transform:uppercase;margin-top:6px">%s</div>'
             '<div style="font-size:14px;color:#6b5d48;margin-top:10px">%s,</div><div style="font-size:23px;font-weight:800;margin:1px 0 14px">%s</div>%s'
             '<div class="card" style="margin-top:10px;padding:10px 12px"><div style="font-size:10px;font-weight:800;letter-spacing:.6px;color:#c9772a;text-transform:uppercase;margin-bottom:4px">%s</div>%s</div></div>') % (
-        e(U["Dashboard"]), e(U["Good morning"]), e(c["spa"]), stats, e(U["Today"]), sched)
+        e(U["Dashboard"]), e(U["Good morning"]), e(biz), stats, e(U["Today"]), sched)
     return SB + body + tabbar(U, "dash")
 
 
@@ -286,8 +442,63 @@ def scr_yoga(L, U):
     return '<div style="position:absolute;inset:0;background:#cdc7b8"></div>' + SB + body
 
 
+def scr_tutors(L, U):
+    c = C[L]; p = c["tut"]; cl = c["clients"]
+    def grp(d, items):
+        return '<div class="lbl">%s</div>%s' % (e(day(L, d)), "".join(
+            '<div class="card row"><div class="t"><b>%s</b><i>%d %s</i></div><div class="who"><b>%s</b><i>%s</i></div>%s</div>'
+            % (t, m, e(U["min"]), e(a), e(b), x) for t, m, a, b, x in items))
+    online = '<span class="pill" style="background:#e8f0ff;color:#3563c9">%s</span>' % e(U["Online"])
+    rows = grp(11, [("15:00", 60, cl[2], p[0], status(U, "ok")),
+                    ("16:30", 90, p[2], U["Group class"], '<span class="pill ok">3/5</span>'),
+                    ("18:30", 45, cl[5], p[1], online)]) + \
+           grp(12, [("15:00", 60, cl[0], p[0], status(U, "ok")),
+                    ("17:00", 45, cl[3], p[1], online)])
+    return bookings_list(L, U, rows, "book", seg_today=False, chips=False)
+
+
+def scr_photo(L, U):
+    c = C[L]; n = c["photo"]
+    svc = [(n[0], 60, 150), (n[1], 90, 220), (n[2], 30, 90), (n[3], 120, 260), (n[4], 30, 0)]
+    rows = "".join('<div class="card row" style="padding:12px 14px"><div class="who"><b>%s</b><i>%d %s</i></div>'
+                   '<div style="font-weight:800;font-size:14px;margin-right:4px">%s</div><span class="pill" style="background:#d07a2a;color:#fff;padding:6px 11px;font-size:11.5px">%s</span></div>'
+                   % (e(a), m, e(U["min"]), e(money(L, p)) if p else "", e(U["Book"])) for a, m, p in svc)
+    head = ('<div style="height:178px;background:linear-gradient(135deg,#a9c6e8,#7fa3d1 45%%,#5d7fb5);position:relative">%s'
+            '<div style="position:absolute;left:18px;bottom:-30px;width:68px;height:68px;border-radius:20px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;font-size:30px">📸</div></div>') % SB
+    info = ('<div class="pad" style="padding-top:38px"><div style="font-size:25px;font-weight:800">%s</div>'
+            '<div style="font-size:13px;color:#8a7a60;margin:3px 0 8px">%s · <b style="color:#1d1812">★ 5.0</b> (64 %s) · <span style="color:#2f8a45;font-weight:700">%s</span></div>'
+            '<div class="seg" style="margin:12px 0 4px"><span class="on">%s</span><span>%s</span><span>%s</span></div>%s</div>') % (
+        e(c["photo_biz"]), e(c["photo_cat"]), e(U["reviews"]), e(U["Open now"]), e(U["Services"]), e(U["Reviews"]), e(U["Packages"]), rows)
+    return head + info
+
+
+def scr_clean(L, U):
+    c = C[L]
+    times = ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00"]
+    off = {"09:00", "13:00"}
+    grid = "".join('<span class="%s">%s</span>' % ("off" if t in off else ("sel" if t == "10:00" else ""), t) for t in times)
+    chips = "".join('<span class="chip %s">%s</span>' % ("on" if i == 0 else "", e(x)) for i, x in enumerate([U["No preference"]] + c["staff"][:2]))
+    sec = lambda t: '<div style="font-size:14px;color:#8a8478;margin:14px 4px 7px">%s</div>' % e(t)
+    box = lambda h: '<div style="background:#fff;border-radius:18px;padding:14px">%s</div>' % h
+    body = ('<div class="sheet" style="background:#f2f1f5"><div style="display:flex;align-items:center;justify-content:space-between;padding:16px 16px 10px;background:#fff;border-radius:28px 28px 0 0">'
+            '<span class="btn">%s</span><b style="font-size:16px;font-weight:800">%s</b><span class="btn" style="color:#c9772a">%s</span></div><div class="pad">%s%s%s%s%s%s%s%s%s%s</div></div>') % (
+        e(U["Cancel"]), e(U["Book Appointment"]), e(U["Book"]),
+        sec(U["Service"]), box('<div style="font-weight:800;font-size:15px">%s</div><div style="font-size:12.5px;color:#8a7a60;margin-top:2px">180 %s · %s</div>' % (e(c["clean"]), e(U["min"]), e(money(L, 95)))),
+        sec(U["Staff"]), box(chips),
+        sec(U["Date"]), box('<div style="display:flex;justify-content:space-between;align-items:center;font-size:15px"><span>%s</span><span style="background:#efeff2;border-radius:99px;padding:6px 12px">%s</span></div>' % (e(U["Date"]), e(day(L, 14)))),
+        sec(U["Available times"]), box('<div class="grid">%s</div>' % grid),
+        sec(U["Notes"]), box('<div style="font-size:14px;line-height:1.45;color:#3b3229">%s</div>' % e(c["note"])))
+    return SB + body
+
+
+def scr_small(L, U):
+    c = C[L]
+    return scr_massage(L, U, biz=c["small_biz"], m=c["small"], rev=3150)
+
+
 SCREENS = {"hair-salons": scr_hair, "nail-salons": scr_nails, "beauty-salons": scr_beauty,
-           "massage": scr_massage, "yoga-pilates": scr_yoga, "personal-trainers": scr_trainers}
+           "massage": scr_massage, "yoga-pilates": scr_yoga, "personal-trainers": scr_trainers,
+           "tutors": scr_tutors, "photographers": scr_photo, "cleaning": scr_clean, "small-business": scr_small}
 
 
 def main():
@@ -302,7 +513,7 @@ def main():
             U = ui(L)
             out_dir = os.path.join(ROOT, "assets", "screenshots", "for", L)
             os.makedirs(out_dir, exist_ok=True)
-            for slug in SLUGS:
+            for slug in (sys.argv[1:] or SLUGS):
                 page = '<!doctype html><html lang="%s"><meta charset="utf-8"><style>%s</style><body>%s</body></html>' % (L, CSS, SCREENS[slug](L, U))
                 hp = os.path.join(tmp, "%s-%s.html" % (L, slug))
                 open(hp, "w", encoding="utf-8").write(page)
