@@ -50,9 +50,9 @@ def legal(lang, sec):
 e = html.escape
 
 CSS = """
-@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500.woff2) format("woff2");unicode-range:U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2011,U+2013-2014,U+2018-201A,U+201C-2022,U+2026,U+2030,U+2039-203A,U+2044,U+2060,U+2070,U+2074-2079,U+2080-2089,U+20A3,U+20A9-20AC,U+20AE,U+20B1,U+20B4,U+20B9-20BA,U+20BD,U+20BF,U+2122,U+2190-2193,U+21B5,U+2202,U+2205,U+220F,U+2211-2212,U+2215,U+221A,U+221E,U+222B,U+2248,U+2260,U+2264-2265,U+25CA,U+E001-E003,U+E007-E009,U+FB01-FB02}@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500-ext.woff2) format("woff2");unicode-range:U+100-113,U+116-12B,U+12E-130,U+134-137,U+139-13E,U+141-148,U+14A-14D,U+150-151,U+154-17E,U+192,U+1A0-1A1,U+1AF-1B0,U+218-21B,U+259,U+2C7,U+2D8-2D9,U+2DB,U+2DD,U+1E80-1E85,U+1E9E,U+1EA0-1EF9}@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500-cyrgr.woff2) format("woff2");unicode-range:U+374-375,U+37E,U+384-38A,U+38C,U+38E-3A1,U+3A3-3CE,U+400-45F,U+490-491,U+4AE-4AF,U+4BA-4BB,U+4E8-4E9,U+2116}
-@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700.woff2) format("woff2");unicode-range:U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2011,U+2013-2014,U+2018-201A,U+201C-2022,U+2026,U+2030,U+2039-203A,U+2044,U+2060,U+2070,U+2074-2079,U+2080-2089,U+20A3,U+20A9-20AC,U+20AE,U+20B1,U+20B4,U+20B9-20BA,U+20BD,U+20BF,U+2122,U+2190-2193,U+21B5,U+2202,U+2205,U+220F,U+2211-2212,U+2215,U+221A,U+221E,U+222B,U+2248,U+2260,U+2264-2265,U+25CA,U+E001-E003,U+E007-E009,U+FB01-FB02}@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700-ext.woff2) format("woff2");unicode-range:U+100-113,U+116-12B,U+12E-130,U+134-137,U+139-13E,U+141-148,U+14A-14D,U+150-151,U+154-17E,U+192,U+1A0-1A1,U+1AF-1B0,U+218-21B,U+259,U+2C7,U+2D8-2D9,U+2DB,U+2DD,U+1E80-1E85,U+1E9E,U+1EA0-1EF9}@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700-cyrgr.woff2) format("woff2");unicode-range:U+374-375,U+37E,U+384-38A,U+38C,U+38E-3A1,U+3A3-3CE,U+400-45F,U+490-491,U+4AE-4AF,U+4BA-4BB,U+4E8-4E9,U+2116}
-@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800.woff2) format("woff2");unicode-range:U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2011,U+2013-2014,U+2018-201A,U+201C-2022,U+2026,U+2030,U+2039-203A,U+2044,U+2060,U+2070,U+2074-2079,U+2080-2089,U+20A3,U+20A9-20AC,U+20AE,U+20B1,U+20B4,U+20B9-20BA,U+20BD,U+20BF,U+2122,U+2190-2193,U+21B5,U+2202,U+2205,U+220F,U+2211-2212,U+2215,U+221A,U+221E,U+222B,U+2248,U+2260,U+2264-2265,U+25CA,U+E001-E003,U+E007-E009,U+FB01-FB02}@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800-ext.woff2) format("woff2");unicode-range:U+100-113,U+116-12B,U+12E-130,U+134-137,U+139-13E,U+141-148,U+14A-14D,U+150-151,U+154-17E,U+192,U+1A0-1A1,U+1AF-1B0,U+218-21B,U+259,U+2C7,U+2D8-2D9,U+2DB,U+2DD,U+1E80-1E85,U+1E9E,U+1EA0-1EF9}@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800-cyrgr.woff2) format("woff2");unicode-range:U+374-375,U+37E,U+384-38A,U+38C,U+38E-3A1,U+3A3-3CE,U+400-45F,U+490-491,U+4AE-4AF,U+4BA-4BB,U+4E8-4E9,U+2116}
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+1F00-2115,U+2117-FFFF}@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB,U+02DD-036F,U+1E00-1EFF}@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500-cyrgr.woff2) format("woff2");unicode-range:U+0370-052F,U+2116}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+1F00-2115,U+2117-FFFF}@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB,U+02DD-036F,U+1E00-1EFF}@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700-cyrgr.woff2) format("woff2");unicode-range:U+0370-052F,U+2116}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+1F00-2115,U+2117-FFFF}@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB,U+02DD-036F,U+1E00-1EFF}@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800-cyrgr.woff2) format("woff2");unicode-range:U+0370-052F,U+2116}
 :root{--bg:#fffdf9;--bg2:#f7f2ea;--ink:#17120d;--ink2:#3b3229;--muted:#7a6e62;--line:#ece4d8;--orange:#f47b00;--orange-d:#c25f00;--soft:#fff1dc;--max:1100px}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -169,7 +169,7 @@ def page(lang, slug, T, P):
 <p class="lead">%(lead)s</p>
 %(stores)s
 <div class="trust">%(trust)s</div>
-</div><img class="phone" src="%(img)s" srcset="%(img_small)s 480w, %(img)s 700w" sizes="278px" alt="%(alt)s" width="700" height="1517" fetchpriority="high"></div></section>
+</div><img class="phone" src="%(img)s" srcset="%(img_400)s 400w, %(img_560)s 560w, %(img)s 700w" sizes="278px" alt="%(alt)s" width="700" height="1517" fetchpriority="high"></div></section>
 <section class="alt"><div class="wrap"><h2>%(why)s</h2><div class="feats">%(feats)s</div></div></section>
 <section><div class="wrap"><h2>%(steps_h)s</h2><div class="steps">%(steps)s</div></div></section>
 <section class="alt"><div class="wrap"><h2>%(also_h)s</h2><ul class="also">%(also)s</ul></div></section>
@@ -194,7 +194,7 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         lang=lang, title=e(t["title"]), desc=e(t["desc"]), base=BASE, me=me, alts=alts, css=CSS,
         ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), home=home(lang), get=e(T["get"]),
         kicker=e(t["kicker"]), h1=e(t["h1"]), lead=e(t["lead"]), stores=stores, trust=e(T["trust"]),
-        img="/assets/screenshots/for/%s/%s.jpg" % (lang, slug), img_small="/assets/screenshots/for/%s/%s-480.jpg" % (lang, slug), alt=e(t["alt"]), why=e(t["why"]), feats=feats, steps_h=e(T["steps_h"]), steps=steps,
+        img="/assets/screenshots/for/%s/%s.jpg" % (lang, slug), img_400="/assets/screenshots/for/%s/%s-400.webp" % (lang, slug), img_560="/assets/screenshots/for/%s/%s-560.webp" % (lang, slug), alt=e(t["alt"]), why=e(t["why"]), feats=feats, steps_h=e(T["steps_h"]), steps=steps,
         also_h=e(T["also_h"]), also=also, price_h=e(T["price_h"]), price_free=e(T["price_free"]),
         founding_tag=e(T["founding_tag"]), founding=e(T["founding"]), standard=e(T["standard"]),
         price_note=e(T["price_note"]), faq_h=e(T["faq_h"]), faq=faq, end_h=e(T["end_h"]), end_p=e(T["end_p"]),
@@ -206,14 +206,15 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         f_hidden=(" hidden" if OFFER_OVER else ""), s_hidden=("" if OFFER_OVER else " hidden"))
 
 
-def small_image(path, width=480):
-    """A smaller copy of a hero screenshot (page shows it about 278 px wide); remade when the original changes."""
-    small = path[:-4] + "-%d.jpg" % width
-    if os.path.exists(small) and os.path.getmtime(small) >= os.path.getmtime(path):
-        return
-    from PIL import Image
-    im = Image.open(path).convert("RGB")
-    im.resize((width, round(im.height * width / im.width)), Image.LANCZOS).save(small, "JPEG", quality=82, optimize=True, progressive=True)
+def small_image(path, widths=(400, 560)):
+    """Smaller WebP copies of a hero screenshot (shown about 278 px wide); remade when the original changes."""
+    for width in widths:
+        small = path[:-4] + "-%d.webp" % width
+        if os.path.exists(small) and os.path.getmtime(small) >= os.path.getmtime(path):
+            continue
+        from PIL import Image
+        im = Image.open(path).convert("RGB")
+        im.resize((width, round(im.height * width / im.width)), Image.LANCZOS).save(small, "WEBP", quality=80, method=6)
 
 
 def main():

@@ -78,7 +78,7 @@
   }
 
   var css = ".bc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fffdf9;color:#19130e;border:1px solid #eadfcd;border-radius:22px;box-shadow:0 18px 48px rgba(98,61,16,.18);padding:18px 20px;font:15px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}" +
-    ".bc-banner p{margin:0 0 14px}.bc-banner a{color:#c26100;font-weight:700}" +
+    ".bc-banner p{margin:0 0 14px}.bc-banner a{color:#b35600;font-weight:700}" +
     ".bc-actions{display:flex;gap:10px;flex-wrap:wrap}" +
     ".bc-actions button{flex:1 1 140px;border:0;border-radius:999px;padding:11px 18px;font:700 15px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;cursor:pointer}" +
     ".bc-allow{background:linear-gradient(135deg,#f47b00,#ff9a18);color:#fff}.bc-decline{background:#fff0d5;color:#19130e}" +
