@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Géllakkos manikűr",
   "h1125537891": "Teljes kozmetika",
   "h1365f2d051": "Hűségjutalmak",
-  "h15b7492324": "Kétirányú Google Naptár-szinkron",
   "h17aea02d52": "Ugyanannyi marad",
   "h1b4785331d": "Ebben a hónapban",
   "h24345a1437": "Ma",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Jógaóra",
   "h5f6fe39bc5": "Minden frissítés, egyszerűen elmondva. Sok közülük egy felhasználó üzenetéből indult.",
   "h609507c0fa": "Díj minden foglalás után",
-  "h60a0acc11e": "Kérj előleget vagy a teljes árat már foglaláskor, hogy kevesebb legyen a meg nem jelenés.",
   "h6349fb6ddf": "Masszázs & spa",
   "h64f8729141": "Szavazok",
   "h6650bead86": "Vizsgafelkészítés",
-  "h6858bad1db": "Árulj ajándékutalványokat, amelyeket az ügyfelek a barátaiknak és a családjuknak adhatnak.",
   "h695ad04c6a": "A 2027. január 1. előtt csatlakozó vállalkozások alapító tagok: 2027. február 1-ig ingyenes, utána az első évben $4.99/hó.",
   "h6a176af0e3": "Ötletek",
   "h6a6ab0cb0d": "A Bestli megjelent az App Store-ban és a Google Playen.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Tartsd meg, amit megkeresel.",
   "h84de92842b": "Szavazz, mi jöjjön ezután",
   "h8e830a17a4": "Rendelj oktatót minden órához, és add át az órát másnak, ha az oktató szabadnapos.",
-  "h928bdb5ebc": "Szavazz a következő Bestli-funkciókra: előleg, SMS-emlékeztetők, naptárszinkron, ajándékutalványok, hűségjutalmak és még sok más.",
   "h9518ddee58": "Munkatársak, csoportos órák, bevétel és ÁFA",
   "h958115f04d": "Szavaztam",
   "h95d3f0adce": "Jutalmazd a törzsügyfeleidet, például úgy, hogy minden tizedik alkalom ingyenes.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Új foglalás",
   "hb080f9fedf": "Szavazz az ötletekre",
   "hb4a25d6363": "Mutasd meg a havi szolgáltatásaidat, például a bérleteket, a havi árukkal együtt a vállalkozásod oldalán.",
-  "hb65882d35e": "Ajándékutalványok",
-  "hb6b93eec4d": "Előleg és online fizetés",
   "hb6c935d4f3": "perc",
   "hba53e6b650": "Jelölj mindenkit megjelentnek vagy meg nem jelentnek a résztvevőlistán.",
   "hbd566b2bca": "Első felmérés",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "Segítség az induláshoz",
   "hdc9e0e7799": "Fülbelövés",
   "hdf4f424a8e": "2026. december",
-  "he220a018bf": "Amikor a Google Naptáradban foglalt vagy, a Bestli automatikusan lezárja azokat az időpontokat.",
   "he3ba4ef34d": "Rólam",
   "hf0896c1db5": "Lefoglalva!",
   "hf0d3a301bc": "Az ügyfelek magukra és a barátaikra is foglalhatnak helyet, és ha betelt az óra, feliratkozhatnak a várólistára.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "A Bestliről: ki készíti és miért",
   "h6cf4f6a8ee": "Bestli — Foglalási app kisvállalkozásoknak, ügyfeleknek ingyen",
   "h89f19ece75": "Bestli útmutató ügyfeleknek és vállalkozásoknak",
-  "hcfea1fc941": "Online foglalás, naptár, ügyfelek, munkatársak és bevétel egy appban, időpontra dolgozó vállalkozásoknak. Nincs jutalék. Ügyfeleknek ingyenes."
+  "hcfea1fc941": "Online foglalás, naptár, ügyfelek, munkatársak és bevétel egy appban, időpontra dolgozó vállalkozásoknak. Nincs jutalék. Ügyfeleknek ingyenes.",
+  "hd5ceefb7cf": "Szavazz a következő Bestli-funkciókra: SMS-emlékeztetők, hűségjutalmak, webes változat, több telephely, számlák és még sok más."
  }
 }

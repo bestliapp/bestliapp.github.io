@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Manikyr med gellack",
   "h1125537891": "Helklippning",
   "h1365f2d051": "Lojalitetsbelöningar",
-  "h15b7492324": "Tvåvägssynk med Google Kalender",
   "h17aea02d52": "Densamma",
   "h1b4785331d": "Den här månaden",
   "h24345a1437": "Idag",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Yogaklass",
   "h5f6fe39bc5": "Varje uppdatering med enkla ord. Många av dem började med ett meddelande från någon som använder appen.",
   "h609507c0fa": "Avgift på varje bokning",
-  "h60a0acc11e": "Ta en handpenning eller hela priset när en kund bokar, så att färre uteblir.",
   "h6349fb6ddf": "Massage och spa",
   "h64f8729141": "Rösta",
   "h6650bead86": "Provförberedelse",
-  "h6858bad1db": "Sälj presentkort som kunderna kan ge till vänner och familj.",
   "h695ad04c6a": "Företag som går med före 1 januari 2027 blir grundande medlemmar: gratis till 1 februari 2027, sedan $4.99/månad första året.",
   "h6a176af0e3": "Idéer",
   "h6a6ab0cb0d": "Bestli finns nu på App Store och Google Play.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Behåll det du tjänar.",
   "h84de92842b": "Rösta på vad som kommer härnäst",
   "h8e830a17a4": "Ge varje klass en instruktör, och lämna över den när instruktören är ledig.",
-  "h928bdb5ebc": "Rösta på nästa funktioner i Bestli: handpenning, SMS-påminnelser, kalendersynk, presentkort, lojalitetsbelöningar och mer.",
   "h9518ddee58": "Personal, gruppklasser, intäkter och moms",
   "h958115f04d": "Röstat",
   "h95d3f0adce": "Belöna stamkunder, till exempel med vart tionde besök gratis.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Ny bokning",
   "hb080f9fedf": "Rösta på idéer",
   "hb4a25d6363": "Visa månadstjänster, till exempel medlemskap, med sitt månadspris på din företagssida.",
-  "hb65882d35e": "Presentkort",
-  "hb6b93eec4d": "Handpenning och onlinebetalning",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Markera alla som klara eller uteblivna från deltagarlistan.",
   "hbd566b2bca": "Första bedömning",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "En guidad start",
   "hdc9e0e7799": "Håltagning i öronen",
   "hdf4f424a8e": "December 2026",
-  "he220a018bf": "Blockera tider i Bestli automatiskt när du är upptagen i Google Kalender.",
   "he3ba4ef34d": "Om mig",
   "hf0896c1db5": "Du är bokad!",
   "hf0d3a301bc": "Kunderna bokar platser åt sig själva och sina vänner och ställer sig på väntelistan när en klass är full.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "Om Bestli: vem som bygger det och varför",
   "h6cf4f6a8ee": "Bestli — Bokningsapp för småföretag, gratis för kunder",
   "h89f19ece75": "Bestli-guide för kunder och företag",
-  "hcfea1fc941": "Onlinebokning, kalender, kunder, personal och intäkter i en app för företag som jobbar med bokade tider. Ingen provision. Gratis för kunder."
+  "hcfea1fc941": "Onlinebokning, kalender, kunder, personal och intäkter i en app för företag som jobbar med bokade tider. Ingen provision. Gratis för kunder.",
+  "hd5ceefb7cf": "Rösta på nästa funktioner i Bestli: SMS-påminnelser, lojalitetsbelöningar, en webbversion, flera platser, fakturor och mer."
  }
 }

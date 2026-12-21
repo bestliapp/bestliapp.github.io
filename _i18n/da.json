@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Manicure med gellak",
   "h1125537891": "Fuld trimning",
   "h1365f2d051": "Loyalitetsbelønninger",
-  "h15b7492324": "Tovejssynkronisering med Google Kalender",
   "h17aea02d52": "Forbliver den samme",
   "h1b4785331d": "Denne måned",
   "h24345a1437": "I dag",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Yogahold",
   "h5f6fe39bc5": "Hver opdatering forklaret i almindelige ord. Mange af dem startede med en besked fra en, der bruger appen.",
   "h609507c0fa": "Gebyr på hver booking",
-  "h60a0acc11e": "Tag et depositum eller hele prisen, når en kunde booker, så færre udebliver.",
   "h6349fb6ddf": "Massage og spa",
   "h64f8729141": "Stem",
   "h6650bead86": "Eksamensforberedelse",
-  "h6858bad1db": "Sælg gavekort, som kunderne kan give til venner og familie.",
   "h695ad04c6a": "Virksomheder, der tilmelder sig før 1. januar 2027, er stiftende medlemmer: gratis til 1. februar 2027, derefter $4.99/md. det første år.",
   "h6a176af0e3": "Idéer",
   "h6a6ab0cb0d": "Bestli er ude i App Store og Google Play.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Behold det, du tjener.",
   "h84de92842b": "Stem om, hvad der skal komme som det næste",
   "h8e830a17a4": "Giv hvert hold en instruktør, og giv det videre, når instruktøren har fri.",
-  "h928bdb5ebc": "Stem om de næste funktioner i Bestli: depositum, SMS-påmindelser, kalendersynkronisering, gavekort, loyalitetsbelønninger og meget mere.",
   "h9518ddee58": "Personale, hold, omsætning og moms",
   "h958115f04d": "Stemt",
   "h95d3f0adce": "Beløn faste kunder, fx med hvert tiende besøg gratis.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Ny booking",
   "hb080f9fedf": "Stem om idéer",
   "hb4a25d6363": "Vis månedlige ydelser, fx medlemskaber, med deres månedspris på din virksomhedsside.",
-  "hb65882d35e": "Gavekort",
-  "hb6b93eec4d": "Depositum og onlinebetaling",
   "hb6c935d4f3": "min.",
   "hba53e6b650": "Markér alle som færdige eller udeblevne fra deltagerlisten.",
   "hbd566b2bca": "Førstegangsundersøgelse",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "En guidet start",
   "hdc9e0e7799": "Hul i ørerne",
   "hdf4f424a8e": "December 2026",
-  "he220a018bf": "Bloker automatisk tider i Bestli, når du er optaget i Google Kalender.",
   "he3ba4ef34d": "Om mig",
   "hf0896c1db5": "Du er booket!",
   "hf0d3a301bc": "Kunderne booker pladser til sig selv og deres venner og kommer på venteliste, når et hold er fuldt.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "Om Bestli: hvem der laver det og hvorfor",
   "h6cf4f6a8ee": "Bestli — Booking-app til små virksomheder, gratis for kunder",
   "h89f19ece75": "Bestli-guide til kunder og virksomheder",
-  "hcfea1fc941": "Onlinebooking, kalender, kunder, medarbejdere og omsætning i én app til virksomheder med tidsbestilling. Ingen kommission. Gratis for kunder."
+  "hcfea1fc941": "Onlinebooking, kalender, kunder, medarbejdere og omsætning i én app til virksomheder med tidsbestilling. Ingen kommission. Gratis for kunder.",
+  "hd5ceefb7cf": "Stem om de næste funktioner i Bestli: SMS-påmindelser, loyalitetsbelønninger, en webversion, flere afdelinger, fakturaer og meget mere."
  }
 }

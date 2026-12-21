@@ -558,7 +558,6 @@
   "h0fdf37bbc2": "Manicure hybrydowy",
   "h1125537891": "Kompleksowa pielęgnacja",
   "h1365f2d051": "Program lojalnościowy",
-  "h15b7492324": "Dwustronna synchronizacja z Kalendarzem Google",
   "h17aea02d52": "Bez zmian",
   "h1b4785331d": "Ten miesiąc",
   "h24345a1437": "Dziś",
@@ -580,11 +579,9 @@
   "h5ab8c4c473": "Zajęcia jogi",
   "h5f6fe39bc5": "Każda aktualizacja opisana prostymi słowami. Wiele z nich zaczęło się od wiadomości od kogoś, kto korzysta z aplikacji.",
   "h609507c0fa": "Opłata od każdej rezerwacji",
-  "h60a0acc11e": "Pobieraj zaliczkę lub pełną kwotę przy rezerwacji, żeby było mniej nieobecności.",
   "h6349fb6ddf": "Masaż i spa",
   "h64f8729141": "Głosuj",
   "h6650bead86": "Przygotowanie do egzaminu",
-  "h6858bad1db": "Sprzedawaj karty podarunkowe, które klienci mogą wręczyć znajomym i rodzinie.",
   "h695ad04c6a": "Firmy, które dołączą przed 1 stycznia 2027, zostają członkami założycielami: bezpłatnie do 1 lutego 2027, potem $4.99/mies. przez pierwszy rok.",
   "h6a176af0e3": "Pomysły",
   "h6a6ab0cb0d": "Bestli jest już dostępne w App Store i Google Play.",
@@ -600,7 +597,6 @@
   "h7fe8124b94": "Zatrzymaj to, co zarobisz.",
   "h84de92842b": "Zagłosuj na to, co będzie dalej",
   "h8e830a17a4": "Przypisz do każdych zajęć instruktora, a gdy ma dzień wolny, przekaż je komuś innemu.",
-  "h928bdb5ebc": "Zagłosuj na kolejne funkcje Bestli: zaliczki, przypomnienia SMS, synchronizację kalendarza, karty podarunkowe, program lojalnościowy i nie tylko.",
   "h9518ddee58": "Personel, zajęcia grupowe, przychody i VAT",
   "h958115f04d": "Zagłosowano",
   "h95d3f0adce": "Nagradzaj stałych klientów, na przykład co dziesiątą wizytą gratis.",
@@ -614,8 +610,6 @@
   "haf7763e2a9": "Nowa rezerwacja",
   "hb080f9fedf": "Głosuj na pomysły",
   "hb4a25d6363": "Pokazuj na stronie swojej firmy usługi miesięczne, np. karnety, razem z ceną miesięczną.",
-  "hb65882d35e": "Karty podarunkowe",
-  "hb6b93eec4d": "Zaliczki i płatności online",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Oznaczaj wszystkich jako obecnych lub nieobecnych na liście uczestników.",
   "hbd566b2bca": "Konsultacja wstępna",
@@ -637,7 +631,6 @@
   "hdc80b8b8f6": "Start z przewodnikiem",
   "hdc9e0e7799": "Przekłucie uszu",
   "hdf4f424a8e": "Grudzień 2026",
-  "he220a018bf": "Automatycznie blokuj terminy w Bestli, gdy w Kalendarzu Google masz zajęty czas.",
   "he3ba4ef34d": "O mnie",
   "hf0896c1db5": "Zarezerwowane!",
   "hf0d3a301bc": "Klienci rezerwują miejsca dla siebie i znajomych, a gdy zajęcia są pełne, zapisują się na listę oczekujących.",
@@ -779,6 +772,7 @@
   "h40da2953b0": "O Bestli: kto go tworzy i dlaczego",
   "h6cf4f6a8ee": "Bestli — Aplikacja do rezerwacji dla małych firm, darmowa dla klientów",
   "h89f19ece75": "Poradnik Bestli dla klientów i firm",
-  "hcfea1fc941": "Rezerwacje online, kalendarz, klienci, zespół i przychody w jednej aplikacji dla firm pracujących na wizyty. Bez prowizji. Bezpłatnie dla klientów."
+  "hcfea1fc941": "Rezerwacje online, kalendarz, klienci, zespół i przychody w jednej aplikacji dla firm pracujących na wizyty. Bez prowizji. Bezpłatnie dla klientów.",
+  "hd5ceefb7cf": "Zagłosuj na kolejne funkcje Bestli: przypomnienia SMS, program lojalnościowy, wersję webową, kilka lokalizacji, faktury i nie tylko."
  }
 }

@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Manicura semipermanente",
   "h1125537891": "Peluquería canina completa",
   "h1365f2d051": "Programa de fidelidad",
-  "h15b7492324": "Sincronización bidireccional con Google Calendar",
   "h17aea02d52": "No cambia",
   "h1b4785331d": "Este mes",
   "h24345a1437": "Hoy",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Clase de yoga",
   "h5f6fe39bc5": "Cada actualización contada con palabras sencillas. Muchas empezaron con un mensaje de alguien que usa la app.",
   "h609507c0fa": "Tarifa por cada reserva",
-  "h60a0acc11e": "Cobra un depósito o el precio completo cuando un cliente reserva, para reducir las ausencias.",
   "h6349fb6ddf": "Masajes y spa",
   "h64f8729141": "Votar",
   "h6650bead86": "Preparación de exámenes",
-  "h6858bad1db": "Vende tarjetas regalo que tus clientes puedan regalar a amigos y familia.",
   "h695ad04c6a": "Los negocios que se unan antes del 1 de enero de 2027 son miembros fundadores: gratis hasta el 1 de febrero de 2027 y después $4.99/mes el primer año.",
   "h6a176af0e3": "Ideas",
   "h6a6ab0cb0d": "Bestli ya está en App Store y Google Play.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Quédate con lo que ganas.",
   "h84de92842b": "Vota lo que viene después",
   "h8e830a17a4": "Asigna un instructor a cada clase y pásala a otro cuando tenga el día libre.",
-  "h928bdb5ebc": "Vota las próximas funciones de Bestli: depósitos, recordatorios por SMS, sincronización de calendario, tarjetas regalo, programa de fidelidad y más.",
   "h9518ddee58": "Personal, clases grupales, ingresos e IVA",
   "h958115f04d": "Votado",
   "h95d3f0adce": "Premia a tus clientes habituales, por ejemplo con una de cada diez visitas gratis.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Nueva reserva",
   "hb080f9fedf": "Votar ideas",
   "hb4a25d6363": "Muestra en la página de tu negocio los servicios mensuales, como las cuotas de socio, con su precio mensual.",
-  "hb65882d35e": "Tarjetas regalo",
-  "hb6b93eec4d": "Depósitos y pagos online",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Marca a todos como atendidos o «no se presentó» desde la lista de asistentes.",
   "hbd566b2bca": "Primera valoración",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "Un comienzo guiado",
   "hdc9e0e7799": "Piercing de oreja",
   "hdf4f424a8e": "Diciembre de 2026",
-  "he220a018bf": "Bloquea horas en Bestli automáticamente cuando tu Google Calendar esté ocupado.",
   "he3ba4ef34d": "Sobre mí",
   "hf0896c1db5": "¡Reserva hecha!",
   "hf0d3a301bc": "Los clientes reservan plazas para ellos y sus amigos, y se apuntan a la lista de espera cuando una clase está llena.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "Sobre Bestli: quién lo crea y por qué",
   "h6cf4f6a8ee": "Bestli — App de reservas para pequeños negocios, gratis para clientes",
   "h89f19ece75": "Guía de Bestli para clientes y negocios",
-  "hcfea1fc941": "Reservas en línea, calendario, clientes, equipo e ingresos en una app para negocios con cita. Sin comisión por reserva. Gratis para clientes."
+  "hcfea1fc941": "Reservas en línea, calendario, clientes, equipo e ingresos en una app para negocios con cita. Sin comisión por reserva. Gratis para clientes.",
+  "hd5ceefb7cf": "Vota las próximas funciones de Bestli: recordatorios por SMS, programa de fidelidad, versión web, varios locales, facturas y más."
  }
 }

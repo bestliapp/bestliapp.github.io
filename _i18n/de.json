@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Gel-Maniküre",
   "h1125537891": "Komplettpflege",
   "h1365f2d051": "Treueprämien",
-  "h15b7492324": "Zwei-Wege-Sync mit Google Kalender",
   "h17aea02d52": "Bleibt gleich",
   "h1b4785331d": "Diesen Monat",
   "h24345a1437": "Heute",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Yogakurs",
   "h5f6fe39bc5": "Jedes Update in einfachen Worten. Viele davon gehen auf eine Nachricht von jemandem zurück, der die App nutzt.",
   "h609507c0fa": "Gebühr pro Buchung",
-  "h60a0acc11e": "Nimm bei der Buchung eine Anzahlung oder den vollen Preis, damit weniger Kunden einfach nicht erscheinen.",
   "h6349fb6ddf": "Massage & Spa",
   "h64f8729141": "Abstimmen",
   "h6650bead86": "Prüfungsvorbereitung",
-  "h6858bad1db": "Verkaufe Gutscheine, die deine Kunden an Freunde und Familie verschenken können.",
   "h695ad04c6a": "Unternehmen, die vor dem 1. Januar 2027 mitmachen, sind Gründungsmitglieder: kostenlos bis zum 1. Februar 2027, danach $4.99/Monat im ersten Jahr.",
   "h6a176af0e3": "Ideen",
   "h6a6ab0cb0d": "Bestli ist jetzt im App Store und bei Google Play.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Behalte, was du verdienst.",
   "h84de92842b": "Stimm ab, was als Nächstes kommt",
   "h8e830a17a4": "Weise jedem Kurs eine Kursleitung zu und gib ihn an eine Vertretung ab, wenn sie frei hat.",
-  "h928bdb5ebc": "Stimm über die nächsten Bestli-Funktionen ab: Anzahlungen, SMS-Erinnerungen, Kalender-Sync, Gutscheine, Treueprämien und mehr.",
   "h9518ddee58": "Mitarbeiter, Gruppenkurse, Einnahmen und MwSt.",
   "h958115f04d": "Abgestimmt",
   "h95d3f0adce": "Belohne Stammkunden, zum Beispiel mit jedem zehnten Besuch gratis.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Neue Buchung",
   "hb080f9fedf": "Über Ideen abstimmen",
   "hb4a25d6363": "Zeig monatliche Leistungen wie Mitgliedschaften mit ihrem Monatspreis auf deiner Unternehmensseite.",
-  "hb65882d35e": "Gutscheine",
-  "hb6b93eec4d": "Anzahlungen und Online-Zahlungen",
   "hb6c935d4f3": "Min.",
   "hba53e6b650": "Markiere in der Teilnehmerliste alle als abgeschlossen oder nicht erschienen.",
   "hbd566b2bca": "Erstbefund",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "Geführter Einstieg",
   "hdc9e0e7799": "Ohrlochstechen",
   "hdf4f424a8e": "Dezember 2026",
-  "he220a018bf": "Zeiten in Bestli automatisch blockieren, wenn dein Google Kalender belegt ist.",
   "he3ba4ef34d": "Über mich",
   "hf0896c1db5": "Gebucht!",
   "hf0d3a301bc": "Kunden buchen Plätze für sich und ihre Freunde und kommen auf die Warteliste, wenn ein Kurs voll ist.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "Über Bestli: wer es entwickelt und warum",
   "h6cf4f6a8ee": "Bestli — Buchungs-App für kleine Unternehmen, gratis für Kunden",
   "h89f19ece75": "Bestli-Anleitung für Kunden und Unternehmen",
-  "hcfea1fc941": "Online-Buchung, Kalender, Kunden, Team und Umsatz in einer App für Terminunternehmen. Keine Provision pro Buchung. Kostenlos für Kunden."
+  "hcfea1fc941": "Online-Buchung, Kalender, Kunden, Team und Umsatz in einer App für Terminunternehmen. Keine Provision pro Buchung. Kostenlos für Kunden.",
+  "hd5ceefb7cf": "Stimm über die nächsten Bestli-Funktionen ab: SMS-Erinnerungen, Treueprämien, eine Web-Version, mehrere Standorte, Rechnungen und mehr."
  }
 }

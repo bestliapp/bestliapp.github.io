@@ -557,7 +557,6 @@
   "h0fdf37bbc2": "Gēla manikīrs",
   "h1125537891": "Pilna kopšana",
   "h1365f2d051": "Lojalitātes atlīdzības",
-  "h15b7492324": "Divvirzienu sinhronizācija ar Google Calendar",
   "h17aea02d52": "Paliek nemainīga",
   "h1b4785331d": "Šomēnes",
   "h24345a1437": "Šodien",
@@ -579,11 +578,9 @@
   "h5ab8c4c473": "Jogas nodarbība",
   "h5f6fe39bc5": "Katrs atjauninājums vienkāršiem vārdiem. Daudzi sākās ar ziņu no kāda, kurš lieto lietotni.",
   "h609507c0fa": "Maksa par katru rezervāciju",
-  "h60a0acc11e": "Ņemiet avansu vai pilnu cenu, kad klients rezervē, lai mazinātu neierašanos.",
   "h6349fb6ddf": "Masāža un spa",
   "h64f8729141": "Balsot",
   "h6650bead86": "Gatavošanās eksāmeniem",
-  "h6858bad1db": "Pārdodiet dāvanu kartes, ko klienti var uzdāvināt draugiem un ģimenei.",
   "h695ad04c6a": "Uzņēmumi, kas pievienojas pirms 2027. gada 1. janvāra, ir dibinātājbiedri: bez maksas līdz 2027. gada 1. februārim, pēc tam pirmo gadu $4.99/mēnesī.",
   "h6a176af0e3": "Idejas",
   "h6a6ab0cb0d": "Bestli tagad ir App Store un Google Play.",
@@ -599,7 +596,6 @@
   "h7fe8124b94": "Paturiet to, ko nopelnāt.",
   "h84de92842b": "Balsojiet par to, kas būs tālāk",
   "h8e830a17a4": "Piešķiriet katrai nodarbībai instruktoru un nododiet to citam, kad viņam ir brīvdiena.",
-  "h928bdb5ebc": "Balsojiet par nākamajām Bestli funkcijām: avansi, SMS atgādinājumi, kalendāra sinhronizācija, dāvanu kartes, lojalitātes atlīdzības un vēl citas.",
   "h9518ddee58": "Darbinieki, grupu nodarbības, ieņēmumi un PVN",
   "h958115f04d": "Nobalsots",
   "h95d3f0adce": "Atalgojiet pastāvīgos klientus, piemēram, ar katru desmito apmeklējumu bez maksas.",
@@ -613,8 +609,6 @@
   "haf7763e2a9": "Jauna rezervācija",
   "hb080f9fedf": "Balsot par idejām",
   "hb4a25d6363": "Rādiet ikmēneša pakalpojumus, piemēram, abonementus, sava uzņēmuma lapā ar to mēneša cenu.",
-  "hb65882d35e": "Dāvanu kartes",
-  "hb6b93eec4d": "Avansi un tiešsaistes maksājumi",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Atzīmējiet visus kā ieradušos vai neieradušos dalībnieku sarakstā.",
   "hbd566b2bca": "Pirmreizējā konsultācija",
@@ -636,7 +630,6 @@
   "hdc80b8b8f6": "Sākums ar ceļvedi",
   "hdc9e0e7799": "Ausu caurduršana",
   "hdf4f424a8e": "2026. gada decembris",
-  "he220a018bf": "Automātiski bloķējiet laikus Bestli, kad jūsu Google Calendar ir aizņemts.",
   "he3ba4ef34d": "Par mani",
   "hf0896c1db5": "Rezervēts!",
   "hf0d3a301bc": "Klienti rezervē vietas sev un draugiem un pievienojas gaidīšanas sarakstam, kad nodarbība ir pilna.",
@@ -778,6 +771,7 @@
   "h40da2953b0": "Par Bestli: kas to veido un kāpēc",
   "h6cf4f6a8ee": "Bestli — Rezervēšanas lietotne mazajiem uzņēmumiem, klientiem bez maksas",
   "h89f19ece75": "Bestli ceļvedis klientiem un uzņēmumiem",
-  "hcfea1fc941": "Tiešsaistes rezervācijas, kalendārs, klienti, komanda un ieņēmumi vienā lietotnē uzņēmumiem, kas strādā pēc pieraksta. Bez komisijas. Klientiem bez maksas."
+  "hcfea1fc941": "Tiešsaistes rezervācijas, kalendārs, klienti, komanda un ieņēmumi vienā lietotnē uzņēmumiem, kas strādā pēc pieraksta. Bez komisijas. Klientiem bez maksas.",
+  "hd5ceefb7cf": "Balsojiet par nākamajām Bestli funkcijām: SMS atgādinājumi, lojalitātes atlīdzības, tīmekļa versija, vairākas filiāles, rēķini un vēl citas."
  }
 }

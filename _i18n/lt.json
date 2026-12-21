@@ -558,7 +558,6 @@
   "h0fdf37bbc2": "Gelinis manikiūras",
   "h1125537891": "Pilna kailio priežiūra",
   "h1365f2d051": "Lojalumo programa",
-  "h15b7492324": "Dvipusis sinchronizavimas su Google Calendar",
   "h17aea02d52": "Nesikeičia",
   "h1b4785331d": "Šį mėnesį",
   "h24345a1437": "Šiandien",
@@ -580,11 +579,9 @@
   "h5ab8c4c473": "Jogos užsiėmimas",
   "h5f6fe39bc5": "Kiekvienas atnaujinimas paprastais žodžiais. Daugelis jų prasidėjo nuo programėlės naudotojo žinutės.",
   "h609507c0fa": "Mokestis už kiekvieną rezervaciją",
-  "h60a0acc11e": "Imkite avansą arba visą kainą rezervuojant, kad būtų mažiau neatvykimų.",
   "h6349fb6ddf": "Masažas ir SPA",
   "h64f8729141": "Balsuoti",
   "h6650bead86": "Pasiruošimas egzaminui",
-  "h6858bad1db": "Parduokite dovanų kuponus, kuriuos klientai galės padovanoti draugams ir artimiesiems.",
   "h695ad04c6a": "Verslai, prisijungę iki 2027 m. sausio 1 d., tampa nariais steigėjais: nemokamai iki 2027 m. vasario 1 d., tada $4.99 per mėnesį pirmuosius metus.",
   "h6a176af0e3": "Idėjos",
   "h6a6ab0cb0d": "Bestli jau pasiekiama App Store ir Google Play.",
@@ -600,7 +597,6 @@
   "h7fe8124b94": "Uždarbis lieka jums.",
   "h84de92842b": "Balsuokite, kas bus toliau",
   "h8e830a17a4": "Kiekvienam užsiėmimui priskirkite instruktorių, o jam turint laisvą dieną perduokite užsiėmimą kitam.",
-  "h928bdb5ebc": "Balsuokite už kitas Bestli funkcijas: avansai, SMS priminimai, kalendoriaus sinchronizavimas, dovanų kuponai, lojalumo programa ir dar daugiau.",
   "h9518ddee58": "Darbuotojai, grupiniai užsiėmimai, pajamos ir PVM",
   "h958115f04d": "Balsuota",
   "h95d3f0adce": "Apdovanokite nuolatinius klientus, pavyzdžiui, kas dešimtas vizitas nemokamai.",
@@ -614,8 +610,6 @@
   "haf7763e2a9": "Nauja rezervacija",
   "hb080f9fedf": "Balsuoti už idėjas",
   "hb4a25d6363": "Rodykite mėnesines paslaugas, pavyzdžiui, abonementus, savo verslo puslapyje su mėnesio kaina.",
-  "hb65882d35e": "Dovanų kuponai",
-  "hb6b93eec4d": "Avansai ir mokėjimai internetu",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Dalyvių sąraše visus iš karto pažymėkite kaip atvykusius arba neatvykusius.",
   "hbd566b2bca": "Pirminis įvertinimas",
@@ -637,7 +631,6 @@
   "hdc80b8b8f6": "Pradžia su vedliu",
   "hdc9e0e7799": "Ausų vėrimas",
   "hdf4f424a8e": "2026 m. gruodis",
-  "he220a018bf": "Automatiškai blokuokite laiką Bestli, kai jūsų Google Calendar užimtas.",
   "he3ba4ef34d": "Apie mane",
   "hf0896c1db5": "Rezervacija atlikta!",
   "hf0d3a301bc": "Klientai rezervuoja vietas sau ir draugams, o kai užsiėmimas pilnas, įsirašo į laukimo sąrašą.",
@@ -779,6 +772,7 @@
   "h40da2953b0": "Apie Bestli: kas jį kuria ir kodėl",
   "h6cf4f6a8ee": "Bestli — Rezervacijų programėlė mažoms įmonėms, klientams nemokama",
   "h89f19ece75": "Bestli vadovas klientams ir verslui",
-  "hcfea1fc941": "Rezervacijos internetu, kalendorius, klientai, komanda ir pajamos vienoje programėlėje verslui, dirbančiam pagal laiką. Be komisinių. Klientams nemokama."
+  "hcfea1fc941": "Rezervacijos internetu, kalendorius, klientai, komanda ir pajamos vienoje programėlėje verslui, dirbančiam pagal laiką. Be komisinių. Klientams nemokama.",
+  "hd5ceefb7cf": "Balsuokite už kitas Bestli funkcijas: SMS priminimai, lojalumo programa, interneto versija, kelios vietos, sąskaitos faktūros ir dar daugiau."
  }
 }

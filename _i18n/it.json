@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Manicure semipermanente",
   "h1125537891": "Toelettatura completa",
   "h1365f2d051": "Premi fedeltà",
-  "h15b7492324": "Sincronizzazione bidirezionale con Google Calendar",
   "h17aea02d52": "Resta uguale",
   "h1b4785331d": "Questo mese",
   "h24345a1437": "Oggi",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Lezione di yoga",
   "h5f6fe39bc5": "Ogni aggiornamento spiegato in modo semplice. Molti sono nati da un messaggio di chi usa l’app.",
   "h609507c0fa": "Costo su ogni prenotazione",
-  "h60a0acc11e": "Incassa un acconto o l’intero prezzo al momento della prenotazione, per ridurre le assenze.",
   "h6349fb6ddf": "Massaggi e spa",
   "h64f8729141": "Vota",
   "h6650bead86": "Preparazione esami",
-  "h6858bad1db": "Vendi buoni regalo che i clienti possono regalare ad amici e parenti.",
   "h695ad04c6a": "Le attività che si iscrivono prima del 1° gennaio 2027 sono membri fondatori: gratis fino al 1° febbraio 2027, poi $4.99/mese per il primo anno.",
   "h6a176af0e3": "Idee",
   "h6a6ab0cb0d": "Bestli è disponibile su App Store e Google Play.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Tieni ciò che guadagni.",
   "h84de92842b": "Vota le prossime novità",
   "h8e830a17a4": "Assegna un istruttore a ogni lezione e passala a un altro quando ha un giorno libero.",
-  "h928bdb5ebc": "Vota le prossime funzionalità di Bestli: acconti, promemoria via SMS, sincronizzazione del calendario, buoni regalo, premi fedeltà e altro ancora.",
   "h9518ddee58": "Personale, lezioni di gruppo, ricavi e IVA",
   "h958115f04d": "Votato",
   "h95d3f0adce": "Premia i clienti abituali, per esempio con una visita gratis ogni dieci.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Nuova prenotazione",
   "hb080f9fedf": "Vota le idee",
   "hb4a25d6363": "Mostra i servizi mensili, come gli abbonamenti, nella pagina della tua attività con il loro prezzo mensile.",
-  "hb65882d35e": "Buoni regalo",
-  "hb6b93eec4d": "Acconti e pagamenti online",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Segna tutti come completati o assenti dall’elenco partecipanti.",
   "hbd566b2bca": "Prima valutazione",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "Un avvio guidato",
   "hdc9e0e7799": "Piercing al lobo",
   "hdf4f424a8e": "Dicembre 2026",
-  "he220a018bf": "Blocca automaticamente gli orari in Bestli quando il tuo Google Calendar è occupato.",
   "he3ba4ef34d": "Chi sono",
   "hf0896c1db5": "Prenotazione fatta!",
   "hf0d3a301bc": "I clienti prenotano posti per sé e per gli amici, e si mettono in lista d’attesa quando una lezione è al completo.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "Chi siamo: chi sviluppa Bestli e perché",
   "h6cf4f6a8ee": "Bestli — App di prenotazione per piccole attività, gratis per i clienti",
   "h89f19ece75": "Guida di Bestli per clienti e attività",
-  "hcfea1fc941": "Prenotazioni online, calendario, clienti, staff e incassi in un’app per attività su appuntamento. Nessuna commissione. Gratis per i clienti."
+  "hcfea1fc941": "Prenotazioni online, calendario, clienti, staff e incassi in un’app per attività su appuntamento. Nessuna commissione. Gratis per i clienti.",
+  "hd5ceefb7cf": "Vota le prossime funzionalità di Bestli: promemoria via SMS, premi fedeltà, versione web, più sedi, fatture e altro ancora."
  }
 }

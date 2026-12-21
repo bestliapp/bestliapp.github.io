@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Geelilakkaus",
   "h1125537891": "Kokotrimmaus",
   "h1365f2d051": "Kanta-asiakasedut",
-  "h15b7492324": "Kaksisuuntainen Google-kalenterin synkronointi",
   "h17aea02d52": "Pysyy samana",
   "h1b4785331d": "Tässä kuussa",
   "h24345a1437": "Tänään",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Joogatunti",
   "h5f6fe39bc5": "Jokainen päivitys selkokielellä. Moni niistä sai alkunsa sovelluksen käyttäjän viestistä.",
   "h609507c0fa": "Maksu jokaisesta varauksesta",
-  "h60a0acc11e": "Ota varauksen yhteydessä ennakkomaksu tai koko hinta, niin saapumatta jättämisiä on vähemmän.",
   "h6349fb6ddf": "Hieronta ja spa",
   "h64f8729141": "Äänestä",
   "h6650bead86": "Koevalmennus",
-  "h6858bad1db": "Myy lahjakortteja, joita asiakkaat voivat antaa ystäville ja perheelle.",
   "h695ad04c6a": "Ennen 1. tammikuuta 2027 liittyvät yritykset ovat perustajajäseniä: ilmainen 1. helmikuuta 2027 asti, sitten $4.99/kk ensimmäisen vuoden ajan.",
   "h6a176af0e3": "Ideat",
   "h6a6ab0cb0d": "Bestli on nyt saatavilla App Storesta ja Google Playsta.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Pidä ansaitsemasi.",
   "h84de92842b": "Äänestä, mitä tulee seuraavaksi",
   "h8e830a17a4": "Anna jokaiselle tunnille ohjaaja, ja siirrä tunti toiselle, kun ohjaajalla on vapaapäivä.",
-  "h928bdb5ebc": "Äänestä Bestlin seuraavista ominaisuuksista: ennakkomaksut, tekstiviestimuistutukset, kalenterisynkronointi, lahjakortit, kanta-asiakasedut ja paljon muuta.",
   "h9518ddee58": "Henkilökunta, ryhmätunnit, tulot ja ALV",
   "h958115f04d": "Äänestetty",
   "h95d3f0adce": "Palkitse vakioasiakkaita, esimerkiksi niin, että joka kymmenes käynti on ilmainen.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Uusi varaus",
   "hb080f9fedf": "Äänestä ideoista",
   "hb4a25d6363": "Näytä kuukausipalvelut, kuten jäsenyydet, kuukausihintoineen yrityssivullasi.",
-  "hb65882d35e": "Lahjakortit",
-  "hb6b93eec4d": "Ennakkomaksut ja verkkomaksut",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Merkitse osallistujalistalta kaikki saapuneiksi tai saapumatta jääneiksi.",
   "hbd566b2bca": "Ensikäynti",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "Opastettu alku",
   "hdc9e0e7799": "Korvien lävistys",
   "hdf4f424a8e": "Joulukuu 2026",
-  "he220a018bf": "Estä ajat Bestlissä automaattisesti, kun Google-kalenterissasi on varattua aikaa.",
   "he3ba4ef34d": "Tietoa minusta",
   "hf0896c1db5": "Varaus tehty!",
   "hf0d3a301bc": "Asiakkaat varaavat paikkoja itselleen ja ystävilleen ja liittyvät odotuslistalle, kun tunti on täynnä.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "Tietoa Bestlistä: kuka sitä tekee ja miksi",
   "h6cf4f6a8ee": "Bestli — Ajanvarausappi pienyrityksille, ilmainen asiakkaille",
   "h89f19ece75": "Bestlin opas asiakkaille ja yrityksille",
-  "hcfea1fc941": "Ajanvaraus verkossa, kalenteri, asiakkaat, henkilökunta ja tulot yhdessä sovelluksessa ajanvarauksella toimiville yrityksille. Ei provisiota. Ilmainen asiakkaille."
+  "hcfea1fc941": "Ajanvaraus verkossa, kalenteri, asiakkaat, henkilökunta ja tulot yhdessä sovelluksessa ajanvarauksella toimiville yrityksille. Ei provisiota. Ilmainen asiakkaille.",
+  "hd5ceefb7cf": "Äänestä Bestlin seuraavista ominaisuuksista: tekstiviestimuistutukset, kanta-asiakasedut, verkkoversio, useampi toimipiste, laskut ja paljon muuta."
  }
 }

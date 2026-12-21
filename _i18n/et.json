@@ -556,7 +556,6 @@
   "h0fdf37bbc2": "Geelmaniküür",
   "h1125537891": "Täielik karvahooldus",
   "h1365f2d051": "Püsikliendi boonused",
-  "h15b7492324": "Kahesuunaline Google'i kalendri sünkroonimine",
   "h17aea02d52": "Jääb samaks",
   "h1b4785331d": "Sel kuul",
   "h24345a1437": "Täna",
@@ -578,11 +577,9 @@
   "h5ab8c4c473": "Joogatund",
   "h5f6fe39bc5": "Iga uuendus lihtsate sõnadega. Paljud neist said alguse kellegi sõnumist, kes rakendust kasutab.",
   "h609507c0fa": "Tasu iga broneeringu pealt",
-  "h60a0acc11e": "Võta broneerimisel ettemaks või kogu hind, et mitteilmumisi oleks vähem.",
   "h6349fb6ddf": "Massaaž ja spaa",
   "h64f8729141": "Hääleta",
   "h6650bead86": "Eksamiks ettevalmistus",
-  "h6858bad1db": "Müü kinkekaarte, mida kliendid saavad sõpradele ja perele kinkida.",
   "h695ad04c6a": "Enne 1. jaanuari 2027 liituvad ettevõtted on asutajaliikmed: tasuta kuni 1. veebruarini 2027, seejärel esimesel aastal $4.99/kuu.",
   "h6a176af0e3": "Ideed",
   "h6a6ab0cb0d": "Bestli on nüüd App Store'is ja Google Plays.",
@@ -598,7 +595,6 @@
   "h7fe8124b94": "Hoia teenitu endale.",
   "h84de92842b": "Hääleta, mis tuleb järgmisena",
   "h8e830a17a4": "Määra igale tunnile juhendaja ja anna tund üle, kui tal on vaba päev.",
-  "h928bdb5ebc": "Hääleta Bestli järgmiste funktsioonide üle: ettemaksud, SMS-meeldetuletused, kalendri sünkroonimine, kinkekaardid, püsikliendi boonused ja palju muud.",
   "h9518ddee58": "Personal, rühmatunnid, tulud ja käibemaks",
   "h958115f04d": "Hääletatud",
   "h95d3f0adce": "Premeeri püsikliente, näiteks nii, et iga kümnes külastus on tasuta.",
@@ -612,8 +608,6 @@
   "haf7763e2a9": "Uus broneering",
   "hb080f9fedf": "Hääleta ideede üle",
   "hb4a25d6363": "Näita oma ettevõtte lehel igakuiseid teenuseid, näiteks liikmesusi, koos kuuhinnaga.",
-  "hb65882d35e": "Kinkekaardid",
-  "hb6b93eec4d": "Ettemaksud ja veebimaksed",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Märgi osalejate nimekirjas kõik osalenuks või mitteilmunuks.",
   "hbd566b2bca": "Esmane vastuvõtt",
@@ -635,7 +629,6 @@
   "hdc80b8b8f6": "Juhendatud algus",
   "hdc9e0e7799": "Kõrvaaukude tegemine",
   "hdf4f424a8e": "Detsember 2026",
-  "he220a018bf": "Bestli blokeerib ajad automaatselt, kui su Google'i kalendris on hõivatud aeg.",
   "he3ba4ef34d": "Minust",
   "hf0896c1db5": "Broneeritud!",
   "hf0d3a301bc": "Kliendid broneerivad kohti endale ja sõpradele ning liituvad ootenimekirjaga, kui tund on täis.",
@@ -777,6 +770,7 @@
   "h40da2953b0": "Bestlist: kes seda teeb ja miks",
   "h6cf4f6a8ee": "Bestli — Broneerimisrakendus väikeettevõtetele, klientidele tasuta",
   "h89f19ece75": "Bestli juhend klientidele ja ettevõtetele",
-  "hcfea1fc941": "Veebibroneerimine, kalender, kliendid, töötajad ja tulu ühes rakenduses aja peale töötavatele ettevõtetele. Vahendustasuta. Klientidele tasuta."
+  "hcfea1fc941": "Veebibroneerimine, kalender, kliendid, töötajad ja tulu ühes rakenduses aja peale töötavatele ettevõtetele. Vahendustasuta. Klientidele tasuta.",
+  "hd5ceefb7cf": "Hääleta Bestli järgmiste funktsioonide üle: SMS-meeldetuletused, püsikliendi boonused, veebiversioon, mitu asukohta, arved ja palju muud."
  }
 }

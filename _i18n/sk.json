@@ -558,7 +558,6 @@
   "h0fdf37bbc2": "Gélová manikúra",
   "h1125537891": "Kompletná úprava",
   "h1365f2d051": "Vernostné odmeny",
-  "h15b7492324": "Obojsmerná synchronizácia s Kalendárom Google",
   "h17aea02d52": "Zostáva rovnaká",
   "h1b4785331d": "Tento mesiac",
   "h24345a1437": "Dnes",
@@ -580,11 +579,9 @@
   "h5ab8c4c473": "Lekcia jogy",
   "h5f6fe39bc5": "Každá aktualizácia zrozumiteľne. Mnohé z nich sa začali správou od niekoho, kto aplikáciu používa.",
   "h609507c0fa": "Poplatok z každej rezervácie",
-  "h60a0acc11e": "Vyberte zálohu alebo celú cenu už pri rezervácii a obmedzte tak počet klientov, ktorí neprídu.",
   "h6349fb6ddf": "Masáže a spa",
   "h64f8729141": "Hlasovať",
   "h6650bead86": "Príprava na skúšky",
-  "h6858bad1db": "Predávajte darčekové poukážky, ktoré môžu klienti darovať priateľom a rodine.",
   "h695ad04c6a": "Podniky, ktoré sa pridajú pred 1. januárom 2027, sú zakladajúci členovia: zadarmo do 1. februára 2027, potom prvý rok $4.99/mesiac.",
   "h6a176af0e3": "Nápady",
   "h6a6ab0cb0d": "Bestli je k dispozícii v App Store a Google Play.",
@@ -600,7 +597,6 @@
   "h7fe8124b94": "Nechajte si, čo zarobíte.",
   "h84de92842b": "Hlasujte o tom, čo príde ďalej",
   "h8e830a17a4": "Priraďte každej lekcii lektora, a keď má voľno, odovzdajte ju inému.",
-  "h928bdb5ebc": "Hlasujte o ďalších funkciách Bestli: zálohy, SMS pripomienky, synchronizácia kalendára, darčekové poukážky, vernostné odmeny a ďalšie.",
   "h9518ddee58": "Personál, skupinové lekcie, príjmy a DPH",
   "h958115f04d": "Zahlasované",
   "h95d3f0adce": "Odmeňte stálych klientov, napríklad každou desiatou návštevou zadarmo.",
@@ -614,8 +610,6 @@
   "haf7763e2a9": "Nová rezervácia",
   "hb080f9fedf": "Hlasovať o nápadoch",
   "hb4a25d6363": "Ukážte na stránke svojho podniku mesačné služby, napríklad permanentky, s ich mesačnou cenou.",
-  "hb65882d35e": "Darčekové poukážky",
-  "hb6b93eec4d": "Zálohy a online platby",
   "hb6c935d4f3": "min",
   "hba53e6b650": "V zozname účastníkov označte u všetkých účasť alebo nedostavenie sa.",
   "hbd566b2bca": "Vstupné vyšetrenie",
@@ -637,7 +631,6 @@
   "hdc80b8b8f6": "Štart so sprievodcom",
   "hdc9e0e7799": "Prepichnutie uší",
   "hdf4f424a8e": "December 2026",
-  "he220a018bf": "Automaticky blokujte časy v Bestli, keď máte obsadené v Kalendári Google.",
   "he3ba4ef34d": "O mne",
   "hf0896c1db5": "Máte rezervované!",
   "hf0d3a301bc": "Klienti rezervujú miesta pre seba aj priateľov, a keď je lekcia plná, zapíšu sa na čakaciu listinu.",
@@ -779,6 +772,7 @@
   "h40da2953b0": "O Bestli: kto ho vytvára a prečo",
   "h6cf4f6a8ee": "Bestli — Rezervačná aplikácia pre malé firmy, zadarmo pre klientov",
   "h89f19ece75": "Sprievodca Bestli pre klientov a firmy",
-  "hcfea1fc941": "Online rezervácie, kalendár, klienti, tím a tržby v jednej aplikácii pre firmy, ktoré pracujú na objednávky. Bez provízie. Pre klientov zadarmo."
+  "hcfea1fc941": "Online rezervácie, kalendár, klienti, tím a tržby v jednej aplikácii pre firmy, ktoré pracujú na objednávky. Bez provízie. Pre klientov zadarmo.",
+  "hd5ceefb7cf": "Hlasujte o ďalších funkciách Bestli: SMS pripomienky, vernostné odmeny, webová verzia, viac prevádzok, faktúry a ďalšie."
  }
 }

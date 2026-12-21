@@ -557,7 +557,6 @@
   "h0fdf37bbc2": "Gel manikir",
   "h1125537891": "Kompletno šišanje i nega",
   "h1365f2d051": "Nagrade za vernost",
-  "h15b7492324": "Dvosmerna sinhronizacija sa Google Calendar-om",
   "h17aea02d52": "Ostaje ista",
   "h1b4785331d": "Ovog meseca",
   "h24345a1437": "Danas",
@@ -579,11 +578,9 @@
   "h5ab8c4c473": "Čas joge",
   "h5f6fe39bc5": "Svako ažuriranje jednostavnim rečima. Mnoga su počela porukom nekoga ko koristi aplikaciju.",
   "h609507c0fa": "Naknada za svaku rezervaciju",
-  "h60a0acc11e": "Naplatite depozit ili punu cenu pri rezervaciji, da biste smanjili nedolaske.",
   "h6349fb6ddf": "Masaža i spa",
   "h64f8729141": "Glasaj",
   "h6650bead86": "Priprema za ispit",
-  "h6858bad1db": "Prodajte poklon-vaučere koje klijenti mogu da poklone prijateljima i porodici.",
   "h695ad04c6a": "Poslovanja koja se pridruže pre 1. januara 2027. postaju članovi osnivači: besplatno do 1. februara 2027., zatim prve godine $4.99 mesečno.",
   "h6a176af0e3": "Ideje",
   "h6a6ab0cb0d": "Bestli je dostupan na App Store i Google Play.",
@@ -599,7 +596,6 @@
   "h7fe8124b94": "Zadržite ono što zaradite.",
   "h84de92842b": "Glasajte o tome šta sledi",
   "h8e830a17a4": "Svakom času dodelite instruktora i predajte ga drugom kad ima slobodan dan.",
-  "h928bdb5ebc": "Glasajte za sledeće funkcije Bestli-ja: depoziti, SMS podsetnici, sinhronizacija kalendara, poklon-vaučeri, nagrade za vernost i još toga.",
   "h9518ddee58": "Osoblje, grupni časovi, prihodi i PDV",
   "h958115f04d": "Glasano",
   "h95d3f0adce": "Nagradite stalne klijente, na primer svakom desetom posetom besplatno.",
@@ -613,8 +609,6 @@
   "haf7763e2a9": "Nova rezervacija",
   "hb080f9fedf": "Glasajte za ideje",
   "hb4a25d6363": "Prikažite mesečne usluge, poput članarina, na stranici svog poslovanja sa njihovom mesečnom cenom.",
-  "hb65882d35e": "Poklon-vaučeri",
-  "hb6b93eec4d": "Depoziti i onlajn plaćanje",
   "hb6c935d4f3": "min",
   "hba53e6b650": "Na spisku učesnika svima označite dolazak ili nedolazak.",
   "hbd566b2bca": "Prvi pregled",
@@ -636,7 +630,6 @@
   "hdc80b8b8f6": "Vođeni početak",
   "hdc9e0e7799": "Bušenje ušiju",
   "hdf4f424a8e": "Decembar 2026.",
-  "he220a018bf": "Automatski blokirajte termine u Bestli-ju kad ste zauzeti u Google Calendar-u.",
   "he3ba4ef34d": "O meni",
   "hf0896c1db5": "Rezervisano!",
   "hf0d3a301bc": "Klijenti rezervišu mesta za sebe i prijatelje, a kad je čas popunjen, upisuju se na listu čekanja.",
@@ -778,6 +771,7 @@
   "h40da2953b0": "O Bestli-ju: ko ga pravi i zašto",
   "h6cf4f6a8ee": "Bestli — Aplikacija za zakazivanje za male firme, besplatna za klijente",
   "h89f19ece75": "Bestli vodič za klijente i firme",
-  "hcfea1fc941": "Onlajn zakazivanje, kalendar, klijenti, tim i prihodi u jednoj aplikaciji za firme koje rade po zakazivanju. Bez provizije. Besplatno za klijente."
+  "hcfea1fc941": "Onlajn zakazivanje, kalendar, klijenti, tim i prihodi u jednoj aplikaciji za firme koje rade po zakazivanju. Bez provizije. Besplatno za klijente.",
+  "hd5ceefb7cf": "Glasajte za sledeće funkcije Bestli-ja: SMS podsetnici, nagrade za vernost, veb verzija, više lokacija, računi i još toga."
  }
 }
