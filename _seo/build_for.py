@@ -100,6 +100,7 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin-bottom:28px}
 .faq summary:after{content:"+";color:var(--orange-d);font-size:22px;line-height:1}
 .faq details[open] summary:after{content:"–"}
 .faq p{margin:10px 0 0;color:var(--ink2)}
+.read{margin:26px 0 0;font-weight:700}.read a{color:#b35600;text-decoration:none}.read a:after{content:" \\2192"}.read a:hover{text-decoration:underline}
 .end{text-align:center}
 .end .stores{justify-content:center;margin-top:20px}
 .others{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
@@ -170,7 +171,7 @@ def page(lang, slug, T, P):
 %(stores)s
 <div class="trust">%(trust)s</div>
 </div><img class="phone" src="%(img)s" srcset="%(img_400)s 400w, %(img_560)s 560w, %(img)s 700w" sizes="278px" alt="%(alt)s" width="700" height="1517" fetchpriority="high"></div></section>
-<section class="alt"><div class="wrap"><h2>%(why)s</h2><div class="feats">%(feats)s</div></div></section>
+<section class="alt"><div class="wrap"><h2>%(why)s</h2><div class="feats">%(feats)s</div>%(read)s</div></section>
 <section><div class="wrap"><h2>%(steps_h)s</h2><div class="steps">%(steps)s</div></div></section>
 <section class="alt"><div class="wrap"><h2>%(also_h)s</h2><ul class="also">%(also)s</ul></div></section>
 <section><div class="wrap"><div class="price"><div><h2>%(price_h)s</h2><p>%(price_free)s</p></div>
@@ -203,6 +204,7 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         pricing=("/pricing/" if lang == "en" else "/pricing/%s/" % lang), pricing_l=e(T["pricing_l"]), privacy=legal(lang, "privacy"), privacy_l=e(T["privacy"]),
         terms=legal(lang, "terms"), terms_l=e(T["terms"]),
         locale={"en": "en_US", "hu": "hu_HU", "de": "de_DE", "da": "da_DK", "nl": "nl_NL", "es": "es_ES"}[lang],
+        read=('<p class="read"><a href="/guides/booking-without-website/">How to take bookings without a website</a></p>' if lang == "en" and slug in ("small-business", "cleaning", "tutors", "photographers", "personal-trainers") else ""),
         f_hidden=(" hidden" if OFFER_OVER else ""), s_hidden=("" if OFFER_OVER else " hidden"))
 
 

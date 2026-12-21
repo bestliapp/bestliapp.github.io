@@ -424,6 +424,11 @@ def sitemap():
     for f in sorted(glob.glob(os.path.join(ROOT, "for", "*", "index.html")) + glob.glob(os.path.join(ROOT, "*", "for", "*", "index.html"))):
         rel = os.path.relpath(f, ROOT).replace(os.sep, "/")
         urls.append(("/" + rel[: -len("index.html")], rel))
+    # Guide articles written by _seo/build_guides.py; drafts carry noindex and stay out.
+    for f in sorted(glob.glob(os.path.join(ROOT, "guides", "*", "index.html"))):
+        if 'name="robots" content="noindex"' not in open(f, encoding="utf-8").read():
+            rel = os.path.relpath(f, ROOT).replace(os.sep, "/")
+            urls.append(("/" + rel[: -len("index.html")], rel))
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     lines += ["  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (BASE, u, lastmod(f)) for u, f in urls]
     lines.append("</urlset>")
