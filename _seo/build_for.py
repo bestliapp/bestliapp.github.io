@@ -136,6 +136,9 @@ def page(lang, slug, T, P):
          "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android",
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Bestli", "item": BASE + home(lang)},
+            {"@type": "ListItem", "position": 2, "name": t["name"], "item": BASE + me}]},
     ]}
     return """<!doctype html>
 <html lang="%(lang)s">
@@ -146,7 +149,7 @@ def page(lang, slug, T, P):
 <meta name="description" content="%(desc)s">
 <link rel="canonical" href="%(base)s%(me)s">
 %(alts)s
-<meta property="og:type" content="website">
+<meta property="og:type" content="website"><meta property="og:locale" content="%(locale)s">
 <meta property="og:title" content="%(title)s">
 <meta property="og:description" content="%(desc)s">
 <meta property="og:url" content="%(base)s%(me)s">
@@ -166,7 +169,7 @@ def page(lang, slug, T, P):
 <p class="lead">%(lead)s</p>
 %(stores)s
 <div class="trust">%(trust)s</div>
-</div><img class="phone" src="%(img)s" alt="%(alt)s" width="700" height="1517"></div></section>
+</div><img class="phone" src="%(img)s" alt="%(alt)s" width="700" height="1517" fetchpriority="high"></div></section>
 <section class="alt"><div class="wrap"><h2>%(why)s</h2><div class="feats">%(feats)s</div></div></section>
 <section><div class="wrap"><h2>%(steps_h)s</h2><div class="steps">%(steps)s</div></div></section>
 <section class="alt"><div class="wrap"><h2>%(also_h)s</h2><ul class="also">%(also)s</ul></div></section>
@@ -199,6 +202,7 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         guide_l=e(T["guide"]), features=("/features/" if lang == "en" else "/features/%s/" % lang), features_l=e(T["features_l"]),
         pricing=("/pricing/" if lang == "en" else "/pricing/%s/" % lang), pricing_l=e(T["pricing_l"]), privacy=legal(lang, "privacy"), privacy_l=e(T["privacy"]),
         terms=legal(lang, "terms"), terms_l=e(T["terms"]),
+        locale={"en": "en_US", "hu": "hu_HU", "de": "de_DE", "da": "da_DK", "nl": "nl_NL", "es": "es_ES"}[lang],
         f_hidden=(" hidden" if OFFER_OVER else ""), s_hidden=("" if OFFER_OVER else " hidden"))
 
 

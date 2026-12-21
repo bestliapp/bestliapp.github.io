@@ -271,10 +271,32 @@ def structured_data(page, s, l):
                   {"@type": "Offer", "price": "4.99", "priceCurrency": "USD", "category": "founding member, first year",
                    "priceValidUntil": "2026-12-31", "priceSpecification": dict(month, price="4.99")},
               ]}
-    if ld is None:
+    blocks = [ld] if ld else []
+    if page["url"] != "/":
+        # Home › this page, named as the page's own navigation link reads in this language.
+        m = re.search(r'<a [^>]*href="%s"[^>]*>([^<]+)</a>' % re.escape(page["url"]), s)
+        name = plain(m.group(1)) if m else plain(re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S).group(1))
+        blocks.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Bestli", "item": BASE + lang_url(PAGES[0], l)},
+            {"@type": "ListItem", "position": 2, "name": name, "item": url}]})
+    for b in blocks:
+        tag = '<script type="application/ld+json" id="ld-auto">%s</script>' % json.dumps(b, ensure_ascii=False).replace("</", "<\\/")
+        s = s.replace("</head>", tag + "</head>", 1)
+    return s
+
+
+OG_LOCALE = {"en": "en_US", "hu": "hu_HU", "de": "de_DE", "fr": "fr_FR", "it": "it_IT", "es": "es_ES", "nl": "nl_NL",
+             "pt": "pt_PT", "da": "da_DK", "sv": "sv_SE", "no": "nb_NO", "fi": "fi_FI", "pl": "pl_PL", "cs": "cs_CZ",
+             "sk": "sk_SK", "sl": "sl_SI", "hr": "hr_HR", "sr": "sr_RS", "sr-Latn": "sr_RS", "bg": "bg_BG", "ro": "ro_RO",
+             "el": "el_GR", "et": "et_EE", "lv": "lv_LV", "lt": "lt_LT", "ru": "ru_RU", "uk": "uk_UA", "tr": "tr_TR",
+             "hi": "hi_IN", "th": "th_TH", "ja": "ja_JP", "ko": "ko_KR", "zh-Hans": "zh_CN"}
+
+
+def og_locale(s, l):
+    s = re.sub(r'<meta property="og:locale" content="[^"]*">', "", s)
+    if 'property="og:type"' not in s:
         return s
-    tag = '<script type="application/ld+json" id="ld-auto">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
-    return s.replace("</head>", tag + "</head>", 1)
+    return re.sub(r'(<meta property="og:type"[^>]*>)', r'\1<meta property="og:locale" content="%s">' % OG_LOCALE[l], s, count=1)
 
 
 def finish(page, s, l):
@@ -287,7 +309,7 @@ def finish(page, s, l):
     s = re.sub(r'(<select[^>]*data-lang-menu[^>]*>).*?(</select>)', lambda m: m.group(1) + menu_options(page, l) + m.group(2), s, count=1, flags=re.S)
     if l != "en":
         s = re.sub(r'<script id="lang-redirect">.*?</script>', "", s, count=1, flags=re.S)
-    return localize_links(structured_data(page, s, l), l)
+    return localize_links(og_locale(structured_data(page, s, l), l), l)
 
 
 def redirect_script(pattern, avail):

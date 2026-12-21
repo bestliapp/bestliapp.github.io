@@ -1,15 +1,23 @@
-# On 1 January 2027 the founding-member offer ends for new sign-ups. This swaps the site's
-# "Sign up before 1 January 2027 ..." sentences for the standard offer (_i18n/switch_2027.py)
-# and pushes the result. Later runs find nothing to change and do nothing.
+# On 1 January 2027 the founding-member offer ends for new sign-ups (00:00 UTC, the same moment the
+# server stops giving the founding trial). This swaps the site's "Sign up before 1 January 2027 ..."
+# sentences for the standard offer (_i18n/switch_2027.py) and pushes the result.
+# The two later runs are a safety net in case GitHub delays or drops a scheduled run; once the copy
+# is switched, a run finds nothing to change and does nothing.
+# A manual run (Actions → Offer switch → Run workflow) before 1 January changes nothing, but checks
+# that the job is allowed to push (git push --dry-run).
 name: Offer switch
 
 on:
   schedule:
-    - cron: "5 0 1 1 *"   # 00:05 UTC on 1 January
+    - cron: "5 0 1 1 *"    # 00:05 UTC on 1 January
+    - cron: "35 0 1 1 *"   # safety net
+    - cron: "5 3 1 1 *"    # safety net
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  actions: write
 
 jobs:
   switch:
@@ -21,10 +29,23 @@ jobs:
           python-version: "3.12"
       - name: Swap the offer copy
         run: python -I _i18n/switch_2027.py
+      - name: Check the job may push (manual runs only)
+        if: github.event_name == 'workflow_dispatch'
+        run: git push --dry-run origin HEAD:main
       - name: Commit and push
+        id: push
         run: |
           if git diff --quiet; then echo "Nothing to change."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -qam "Offer copy: founding offer ended, standard offer from 1 January 2027"
           git push
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+      - name: Rebuild the site and tell IndexNow
+        # A push made with GITHUB_TOKEN doesn't start other workflows on its own.
+        if: steps.push.outputs.pushed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the push may still trigger it."
+          gh workflow run indexnow.yml --ref main || echo "IndexNow dispatch failed."
