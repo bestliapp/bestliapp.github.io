@@ -13,7 +13,7 @@ T = {
         "Klantnotities en bezoekgeschiedenis",
         "Omzet, uitgaven en btw",
         "Medewerkers met eigen rooster en account",
-        "Synchronisatie met Apple en Google Agenda",
+        "Boekingen in je Apple- of Google-agenda",
         "Werkt in 32 talen",
     ],
     "price_h": "Eén eenvoudige prijs",
@@ -233,7 +233,7 @@ T = {
             ],
             "faq": [
                 ("Welke bedrijven gebruiken Bestli?", "Elk bedrijf dat op afspraak werkt: beauty en wellness, gezondheid, coaching, lessen, creatief werk, diensten aan huis, dieren, auto's en meer. Je kiest uit meer dan 30 categorieën."),
-                ("Heb ik een website nodig?", "Nee. Je Bestli-pagina met je diensten, prijzen, foto's en reviews werkt als boekingspagina, en je kunt er overal naar linken."),
+                ("Heb ik een website nodig?", "Nee. Je Bestli-pagina toont je diensten, prijzen, foto's en reviews, en je kunt er overal naar linken. Klanten boeken in de gratis Bestli-app."),
             ],
         },
     },

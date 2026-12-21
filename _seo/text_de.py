@@ -13,7 +13,7 @@ T = {
         "Kundennotizen und Besuchsverlauf",
         "Einnahmen, Ausgaben und MwSt.",
         "Mitarbeiter mit eigenen Zeiten und eigenem Konto",
-        "Sync mit Apple- und Google-Kalender",
+        "Buchungen in deinem Apple- oder Google-Kalender",
         "In 32 Sprachen",
     ],
     "price_h": "Ein einfacher Preis",
@@ -233,7 +233,7 @@ T = {
             ],
             "faq": [
                 ("Welche Unternehmen nutzen Bestli?", "Jedes Unternehmen, das mit Terminen arbeitet: Beauty und Wellness, Gesundheit, Coaching, Unterricht, kreative Arbeit, Dienste im Haushalt, Tiere, Autos und mehr. Du wählst aus über 30 Kategorien."),
-                ("Brauche ich eine Website?", "Nein. Deine Bestli-Seite mit Leistungen, Preisen, Fotos und Bewertungen funktioniert als Buchungsseite, und du kannst sie überall verlinken."),
+                ("Brauche ich eine Website?", "Nein. Deine Bestli-Seite zeigt deine Leistungen, Preise, Fotos und Bewertungen, und du kannst sie überall verlinken. Gebucht wird in der kostenlosen Bestli-App."),
             ],
         },
     },

@@ -13,7 +13,7 @@ T = {
         "Notas de clientes e historial de visitas",
         "Ingresos, gastos e IVA",
         "Personal con su propio horario y cuenta",
-        "Sincronización con Apple Calendar y Google Calendar",
+        "Reservas en tu Apple Calendar o Google Calendar",
         "Disponible en 32 idiomas",
     ],
     "price_h": "Un precio sencillo",
@@ -34,7 +34,7 @@ T = {
     "features_l": "Funciones",
     "pricing_l": "Precios",
     "privacy": "Política de privacidad",
-    "terms": "Condiciones de uso",
+    "terms": "Condiciones del servicio",
     "profs": {
         "hair-salons": {
             "name": "Peluquerías y barberías",
@@ -233,7 +233,7 @@ T = {
             ],
             "faq": [
                 ("¿Qué negocios usan Bestli?", "Cualquier negocio que trabaje con cita: belleza y bienestar, salud, coaching, clases, trabajo creativo, servicios a domicilio, mascotas, coches y más. Eliges entre más de 30 categorías."),
-                ("¿Necesito una web?", "No. Tu página de Bestli con tus servicios, precios, fotos y reseñas funciona como página de reservas, y puedes enlazarla desde cualquier sitio."),
+                ("¿Necesito una web?", "No. Tu página de Bestli muestra tus servicios, precios, fotos y reseñas, y puedes enlazarla desde cualquier sitio. Tus clientes reservan en la app gratuita de Bestli."),
             ],
         },
     },

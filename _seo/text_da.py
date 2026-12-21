@@ -13,7 +13,7 @@ T = {
         "Kundenoter og besøgshistorik",
         "Omsætning, udgifter og moms",
         "Personale med egne arbejdstider og konti",
-        "Synkronisering med Apple og Google Kalender",
+        "Bookinger i din Apple- eller Google-kalender",
         "Fungerer på 32 sprog",
     ],
     "price_h": "Én enkel pris",
@@ -233,7 +233,7 @@ T = {
             ],
             "faq": [
                 ("Hvilke virksomheder bruger Bestli?", "Alle virksomheder, der arbejder med tidsbestilling: skønhed og velvære, sundhed, coaching, undervisning, kreativt arbejde, hjemmeservice, dyr, biler og meget mere. Du vælger blandt over 30 kategorier."),
-                ("Skal jeg have en hjemmeside?", "Nej. Din Bestli-side med ydelser, priser, fotos og anmeldelser fungerer som din bookingside, og du kan linke til den alle steder."),
+                ("Skal jeg have en hjemmeside?", "Nej. Din Bestli-side viser dine ydelser, priser, fotos og anmeldelser, og du kan linke til den alle steder. Kunderne booker i den gratis Bestli-app."),
             ],
         },
     },

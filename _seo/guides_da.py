@@ -1,7 +1,7 @@
 UI = {
     "kicker": "Guide",
     "cta_h": "Prøv Bestli",
-    "cta_p": "Gratis for dine kunder. Virksomheder betaler én fast månedspris, uden kommission pr. booking.",
+    "cta_p": "Gratis for dine kunder. Virksomheder betaler én fast månedspris, uden provision pr. booking.",
     "pricing": "Se priser",
     "features": "Alle funktioner",
     "guide": "Brugervejledning",
@@ -50,7 +50,7 @@ Det bliver sværere, jo travlere du får det:</p>
 link, kunderne ser din side og booker. Når du sammenligner apps, så tjek:</p>
 <ul>
 <li>Er den <strong>gratis for dine kunder</strong>?</li>
-<li>Er der et <strong>gebyr eller en kommission pr. booking</strong>, eller én fast pris?</li>
+<li>Er der et <strong>gebyr eller en provision pr. booking</strong>, eller én fast pris?</li>
 <li>Får kunderne en <strong>påmindelse</strong> før besøget?</li>
 <li>Kører den på den telefon, du allerede har med dig?</li>
 <li>Kan du selv <strong>tilføje bookinger fra telefon og walk-ins</strong>, så alt ligger i én kalender?</li>

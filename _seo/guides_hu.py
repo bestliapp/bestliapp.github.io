@@ -73,7 +73,7 @@ egyenesen a szolgáltatásaidhoz jusson.</li>
 vagy hogy online dolgozol.</li>
 <li>Add hozzá a szolgáltatásaidat az időtartamukkal és az árukkal.</li>
 <li>Állítsd be a nyitvatartásodat, a szüneteidet és a szabadnapjaidat. Az <strong>Eltérő nyitvatartás</strong> egyetlen napot módosít.</li>
-<li>Válaszd ki a foglalási szabályaidat: minden kérést te erősítesz meg, vagy a foglalások automatikusan megerősítődnek,
+<li>Válaszd ki a foglalási szabályaidat: minden kérést te erősítesz meg, vagy a foglalások automatikusan megerősítést kapnak,
 és állítsd be, meddig mondhatnak le az ügyfelek ingyen.</li>
 <li>Másokkal dolgozol? Hívd meg a munkatársaidat; mindenkinek saját beosztása lesz.</li>
 <li>Koppints az <strong>Üzleted megosztása</strong> vagy a <strong>QR-kód megjelenítése</strong> gombra, és nyomtass plakátot vagy kártyákat a pultodra.</li>

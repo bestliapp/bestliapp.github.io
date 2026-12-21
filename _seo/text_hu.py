@@ -11,9 +11,9 @@ T = {
     "also": [
         "Emlékeztető az ügyfeleknek előző este",
         "Ügyféljegyzetek és korábbi látogatások",
-        "Bevétel, kiadások és ÁFA",
+        "Bevétel, kiadások és áfa",
         "Munkatársak saját beosztással és fiókkal",
-        "Szinkron az Apple és a Google Naptárral",
+        "Foglalások az Apple vagy a Google Naptáradban",
         "32 nyelven működik",
     ],
     "price_h": "Egyetlen, egyszerű ár",
@@ -33,7 +33,7 @@ T = {
     "guide": "Útmutató",
     "features_l": "Funkciók",
     "pricing_l": "Árak",
-    "privacy": "Adatkezelési tájékoztató",
+    "privacy": "Adatvédelmi tájékoztató",
     "terms": "Felhasználási feltételek",
     "profs": {
         "hair-salons": {
@@ -69,7 +69,7 @@ T = {
                 ("A munkáid előtérben", "Minden szolgáltatáshoz adhatsz fotót és leírást. Az ügyfelek fotóval írnak véleményt, így az új ügyfelek valódi eredményeket látnak."),
                 ("Töltési emlékeztető", "Állíts be visszahívó emlékeztetőt, például 3 hetente a töltéshez, és a Bestli szól az ügyfélnek, hogy foglaljon újra."),
                 ("Töltsd be az utolsó pillanatos lyukakat", "Egy lemondás miatt felszabadult egy időpont? Hirdesd meg, és azok az ügyfelek, akik elmentették a szalonodat, értesítést kapnak."),
-                ("Kombinációk egyszerűen", "Kínálj csomagokat, például géllakk manikűrt pedikűrrel, és a Bestli kiszámolja a teljes időt."),
+                ("Kombinációk egyszerűen", "Kínálj csomagokat, például géllakkos manikűrt pedikűrrel, és a Bestli kiszámolja a teljes időt."),
             ],
             "faq": [
                 ("Hagyhatok szünetet két ügyfél között a takarításra?", "Igen. Állíts be szünetet minden szolgáltatás után, és a Bestli ezt az időt szabadon hagyja."),
@@ -79,7 +79,7 @@ T = {
         "beauty-salons": {
             "name": "Kozmetikusok",
             "title": "Időpontfoglaló app kozmetikusoknak és szépségszalonoknak | Bestli",
-            "desc": "A Bestli időpontfoglaló app kozmetikusoknak és szépségszalonoknak: online foglalás, kezelések listája, ügyféljegyzetek, házirend, bevétel és ÁFA. Ügyfeleknek ingyenes.",
+            "desc": "A Bestli időpontfoglaló app kozmetikusoknak és szépségszalonoknak: online foglalás, kezelések listája, ügyféljegyzetek, házirend, bevétel és áfa. Ügyfeleknek ingyenes.",
             "kicker": "Kozmetikusoknak",
             "h1": "Időpontfoglaló app kozmetikusoknak és szépségszalonoknak",
             "lead": "A teljes kezeléslistád egy appban. Az ügyfelek maguk foglalnak arckezelést, szemöldököt és szempillát, te pedig tudod, ki jön és mire van szüksége.",
@@ -89,7 +89,7 @@ T = {
                 ("Átlátható kezeléslista", "Add meg a kezeléseidet leírással, fotóval, árral és időtartammal. Az ügyfelek egy alkalomra többet is foglalhatnak."),
                 ("Jegyzetek minden ügyfélről", "Írj privát jegyzetet a bőrtípusról, allergiáról vagy kérésekről, a korábbi látogatások mellé."),
                 ("Házirend, előre elfogadva", "Írd meg egyszer a szabályaidat. Az új ügyfelek az első foglalásuk előtt elfogadják."),
-                ("Bevétel és ÁFA táblázat nélkül", "A lezárt foglalások automatikusan bekerülnek a bevételbe, mellettük az ÁFA és a kiadások."),
+                ("Bevétel és áfa táblázat nélkül", "A lezárt foglalások automatikusan bekerülnek a bevételbe, mellettük az áfa és a kiadások."),
             ],
             "faq": [
                 ("Átnézhetem a foglalásokat, mielőtt véglegesek?", "Igen. Munkatársanként eldöntheted, hogy a foglalás jóváhagyásra vár, vagy magától visszaigazolódik."),
@@ -139,7 +139,7 @@ T = {
         "personal-trainers": {
             "name": "Személyi edzők",
             "title": "Időpontfoglaló app személyi edzőknek és coachoknak | Bestli",
-            "desc": "A Bestli időpontfoglaló app személyi edzőknek és coachoknak: ismétlődő edzések, online alkalmak meeting linkkel, kiscsoportos órák és ügyféltörténet. Ügyfeleknek ingyenes.",
+            "desc": "A Bestli időpontfoglaló app személyi edzőknek és coachoknak: ismétlődő edzések, online alkalmak meeting-linkkel, kiscsoportos órák és ügyféltörténet. Ügyfeleknek ingyenes.",
             "kicker": "Személyi edzőknek",
             "h1": "Időpontfoglaló app személyi edzőknek és coachoknak",
             "lead": "Az idődet edzésre fordítsd, ne egyeztetésre. Egyéni, kiscsoportos vagy online edzés, mind egy appban foglalva.",
@@ -147,7 +147,7 @@ T = {
             "why": "Miért használják a Bestlit az edzők",
             "features": [
                 ("Ismétlődő edzések", "Az ügyfél egyszer lefoglalja a heti edzését, és az ismétlődik. Nincs hétről hétre egyeztetés."),
-                ("Online edzések is", "Kínáld online is a szolgáltatásaidat, és add meg a meeting linkedet. Az ügyfél a foglalással együtt megkapja."),
+                ("Online edzések is", "Kínáld online is a szolgáltatásaidat, és add meg a meeting-linkedet. Az ügyfél a foglalással együtt megkapja."),
                 ("Kiscsoportos órák", "Tarts bootcampet vagy kiscsoportos edzést megadott számú hellyel, órarenddel és várólistával."),
                 ("Ismerd minden ügyfeledet", "Minden edzés előtt látod az ügyfél korábbi alkalmait, a kihagyásait és a privát jegyzeteidet."),
             ],
@@ -159,7 +159,7 @@ T = {
         "tutors": {
             "name": "Korrepetálók és tanárok",
             "title": "Foglalási app korrepetálóknak és magántanároknak | Bestli",
-            "desc": "A Bestli foglalási app korrepetálóknak és magántanároknak: heti órák, online órák meetinglinkkel, kiscsoportok, emlékeztetők és óratörténet. A diákoknak ingyenes.",
+            "desc": "A Bestli foglalási app korrepetálóknak és magántanároknak: heti órák, online órák meeting-linkkel, kiscsoportok, emlékeztetők és óratörténet. A diákoknak ingyenes.",
             "kicker": "Korrepetálóknak és tanároknak",
             "h1": "Foglalási app korrepetálóknak és magántanároknak",
             "lead": "A diákok és a szülők maguk foglalnak órát, amikor ráérsz. A heti órák maguktól ismétlődnek, személyesen vagy online.",
@@ -167,7 +167,7 @@ T = {
             "why": "Miért használják a korrepetálók a Bestlit",
             "features": [
                 ("Heti óra egyszeri foglalással", "A diák egyszer lefoglalja a heti óráját, és az ismétlődik. Nincs minden héten oda-vissza üzengetés."),
-                ("Online órák", "Taníts online, személyesen vagy mindkét módon. Add meg a meetinglinkedet, és a diák a foglalással együtt megkapja."),
+                ("Online órák", "Taníts online, személyesen vagy mindkét módon. Add meg a meeting-linkedet, és a diák a foglalással együtt megkapja."),
                 ("Kiscsoportok és vizsgafelkészítés", "Tarts csoportos órákat meghatározott létszámmal és órarenddel. Ha betelt a csoport, a diákok feliratkozhatnak a várólistára."),
                 ("Minden diák előzményei", "Lásd a korábbi órákat, a kimaradásokat és a privát jegyzeteidet, például hogy mit vettetek legutóbb és mit kell gyakorolni."),
             ],
@@ -189,7 +189,7 @@ T = {
                 ("A munkáid eladják a fotózást", "Minden fotózástípushoz adj fotókat, leírást, árat és időtartamot. Az ügyfelek saját fotókkal is értékelhetnek."),
                 ("Idő a szerkesztésre és az utazásra", "Adj szünetet minden fotózás után a szerkesztéshez vagy az odaúthoz. A Bestli ezt az időt szabadon hagyja."),
                 ("Világos szabályok a fotózás előtt", "Írd le egyszer a szabályaidat, például mit hozzanak magukkal, vagy hogyan lehet időpontot módosítani. Az új ügyfelek az első foglalás előtt elfogadják."),
-                ("Tudd, mennyit keresel", "A teljesített fotózások összeadódnak a bevételedben, mellettük a kiadások és az ÁFA."),
+                ("Tudd, mennyit keresel", "A teljesített fotózások összeadódnak a bevételedben, mellettük a kiadások és az áfa."),
             ],
             "faq": [
                 ("Kezel előleget a Bestli?", "Nem. A Bestli nem kezel fizetést, az ügyfelek közvetlenül neked fizetnek. Megadhatsz késői lemondási vagy meg nem jelenési díjat, amit az ügyfelek foglalás előtt látnak."),
@@ -209,7 +209,7 @@ T = {
                 ("Rendszeres takarítás egyszeri foglalással", "Az ügyfelek egyszerre foglalnak heti vagy kétheti takarítást. Minden alkalmat látsz a naptáradban."),
                 ("Cím és teendők a foglalásban", "Az ügyfelek a foglalási megjegyzésbe írják a címet, a kapukódot vagy a külön kéréseket, így a csapatodnál minden egy helyen van."),
                 ("Beosztás minden takarítónak", "Minden csapattagnak saját munkaideje és szabadnapjai vannak, és az appban maga igazolhatja vissza vagy zárhatja le a foglalásait."),
-                ("Bevétel és ÁFA táblázat nélkül", "A teljesített munkák automatikusan bekerülnek a bevételedbe, mellettük a kiadások és az ÁFA."),
+                ("Bevétel és áfa táblázat nélkül", "A teljesített munkák automatikusan bekerülnek a bevételedbe, mellettük a kiadások és az áfa."),
             ],
             "faq": [
                 ("Az ügyfelek hozzám jönnek?", "Nem, te mész hozzájuk. A Bestli megmutatja a vállalkozásod címét az oldaladon, ezért a szolgáltatások leírásában és a házirendben írd le, hogy az ügyfél otthonában takarítasz, az ügyfelek pedig a foglalási megjegyzésben adják meg a címüket."),
@@ -219,7 +219,7 @@ T = {
         "small-business": {
             "name": "Bármilyen kisvállalkozás",
             "title": "Foglalási app kisvállalkozásoknak | Bestli",
-            "desc": "A Bestli foglalási app időpontra dolgozó kisvállalkozásoknak: online foglalás, foglalási link és QR-kód, ügyfelek, munkatársak, emlékeztetők, bevétel és ÁFA. Az ügyfeleknek ingyenes.",
+            "desc": "A Bestli foglalási app időpontra dolgozó kisvállalkozásoknak: online foglalás, foglalási link és QR-kód, ügyfelek, munkatársak, emlékeztetők, bevétel és áfa. Az ügyfeleknek ingyenes.",
             "kicker": "Kisvállalkozásoknak",
             "h1": "Foglalási app kisvállalkozásoknak",
             "lead": "Ha az ügyfeleid időpontot foglalnak nálad, a Bestli neked való. Az egyszemélyes stúdiótól a kis csapatig a foglalások, az ügyfelek és a bevétel egy appban vannak.",
@@ -229,11 +229,11 @@ T = {
                 ("Online foglalás éjjel-nappal", "Az ügyfelek látják a szolgáltatásaidat, az áraidat és a szabad időpontokat, és maguk foglalnak, akkor is, ha épp dolgozol vagy zárva vagy."),
                 ("Találjanak rád", "Oszd meg a foglalási linkedet vagy QR-kódodat, és az új ügyfelek a Bestli Felfedezés térképén is megtalálnak."),
                 ("Kevesebb elmaradó vendég", "Az ügyfelek előző este emlékeztetőt kapnak. Állíts be ingyenes lemondási időt és késői lemondási díjat, amit foglaláskor látnak."),
-                ("Ügyfelek, csapat és pénzügyek egy helyen", "Ügyféljegyzetek és előzmények, munkatársak saját beosztással, valamint bevétel, kiadások és ÁFA, mind ugyanabban az appban."),
+                ("Ügyfelek, csapat és pénzügyek egy helyen", "Ügyféljegyzetek és előzmények, munkatársak saját beosztással, valamint bevétel, kiadások és áfa, mind ugyanabban az appban."),
             ],
             "faq": [
                 ("Milyen vállalkozások használják a Bestlit?", "Bármilyen vállalkozás, amely időpontra dolgozik: szépség és wellness, egészség, coaching, órák, kreatív munka, otthoni szolgáltatások, állatok, autók és még sok más. Több mint 30 kategóriából választhatsz."),
-                ("Kell weboldal?", "Nem. A Bestli-oldalad a szolgáltatásaiddal, áraiddal, fotóiddal és értékeléseiddel foglalási oldalként működik, és bárhonnan linkelheted."),
+                ("Kell weboldal?", "Nem. A Bestli-oldalad megmutatja a szolgáltatásaidat, áraidat, fotóidat és értékeléseidet, és bárhonnan linkelheted. Az ügyfelek az ingyenes Bestli appban foglalnak."),
             ],
         },
     },

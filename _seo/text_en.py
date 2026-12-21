@@ -13,7 +13,7 @@ T = {
         "Client notes and visit history",
         "Revenue, expenses and VAT",
         "Staff with their own schedules and accounts",
-        "Sync with Apple and Google Calendar",
+        "Bookings in your Apple or Google Calendar",
         "Works in 32 languages",
     ],
     "price_h": "One simple price",
@@ -233,7 +233,7 @@ T = {
             ],
             "faq": [
                 ("What kinds of businesses use Bestli?", "Any business that works by appointment: beauty and wellness, health, coaching, lessons, creative work, home services, pets, cars and more. You pick from over 30 categories."),
-                ("Do I need a website?", "No. Your Bestli page with your services, prices, photos and reviews works as your booking page, and you can link to it from anywhere."),
+                ("Do I need a website?", "No. Your Bestli page shows your services, prices, photos and reviews, and you can link to it from anywhere. Clients book in the free Bestli app."),
             ],
         },
     },
