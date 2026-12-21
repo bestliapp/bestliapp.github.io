@@ -4,9 +4,11 @@
 
 Run on or after 1 January 2027 (.github/workflows/offer-switch.yml does it). It edits the English
 source pages, moves every language's translation to the new text's key (from offer-switch/2027.json),
-and rebuilds the language pages, the /for/ pages and the sitemap. Running it again changes nothing.
+and rebuilds the language pages, the /for/ pages and the sitemap. It also removes the founding-offer
+countdown (home and Pricing: the .cd block, its style and script) and its translations ("drop" in
+offer-switch/2027.json). Running it again changes nothing.
 """
-import datetime, glob, json, os, subprocess, sys
+import datetime, glob, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -20,6 +22,8 @@ def main():
         return
     data = json.load(open(os.path.join(HERE, "offer-switch", "2027.json"), encoding="utf-8"))
     old, new = data["old"], data["new"]
+    drop = [build.key_of(t) for t in data.get("drop", [])]
+    countdown = re.compile(r'<!--cd-->.*?<!--/cd-->|<style id="cd-css">.*?</style>|<script id="cd-js">.*?</script>', re.S)
     changed = 0
     for page in build.PAGES:
         page = page["src"]
@@ -29,6 +33,7 @@ def main():
         # Longest first: the calculator note starts with the hero pill's text.
         for k, text in sorted(old.items(), key=lambda kv: -len(kv[1])):
             t = t.replace(text, new["en"][k])
+        t = countdown.sub("", t)
         if t != s:
             open(p, "w", encoding="utf-8", newline="").write(t)
             changed += 1
@@ -40,6 +45,8 @@ def main():
         for k, text in old.items():
             d["text"].pop(build.key_of(text), None)
             d["text"][build.key_of(new["en"][k])] = new[lang][k]
+        for k in drop:
+            d["text"].pop(k, None)
         with open(f, "w", encoding="utf-8", newline="\n") as out:
             json.dump(d, out, ensure_ascii=False, indent=1)
             out.write("\n")

@@ -205,5 +205,12 @@
    "calc": "新商家首月免费",
    "pricing": "<strong>新商家可免费使用一个月</strong>，之后 $8.99/月。2027年1月1日前创建的商家是创始会员：2027年2月1日前免费，之后第一年 $4.99/月。"
   }
- }
+ },
+ "drop": [
+  "Time left to join as a founding member",
+  "Today is the last day to join as a founding member.",
+  "days",
+  "hours",
+  "sec"
+ ]
 }

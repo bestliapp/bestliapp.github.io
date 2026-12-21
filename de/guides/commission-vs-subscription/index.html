@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buchungs-App: Provision oder Monatspreis? | Bestli</title>
+<meta name="description" content="Provision auf jede Buchung oder ein fester Monatspreis? Ein Rechenbeispiel mit deinen Zahlen, und was du vor der Wahl einer App prüfen solltest.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://bestli.app/de/guides/commission-vs-subscription/">
+<link rel="alternate" hreflang="en" href="https://bestli.app/guides/commission-vs-subscription/"><link rel="alternate" hreflang="hu" href="https://bestli.app/hu/guides/commission-vs-subscription/"><link rel="alternate" hreflang="de" href="https://bestli.app/de/guides/commission-vs-subscription/"><link rel="alternate" hreflang="da" href="https://bestli.app/da/guides/commission-vs-subscription/"><link rel="alternate" hreflang="nl" href="https://bestli.app/nl/guides/commission-vs-subscription/"><link rel="alternate" hreflang="es" href="https://bestli.app/es/guides/commission-vs-subscription/"><link rel="alternate" hreflang="x-default" href="https://bestli.app/guides/commission-vs-subscription/">
+<meta property="og:type" content="article"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Buchungs-App: Provision oder Monatspreis?">
+<meta property="og:description" content="Provision auf jede Buchung oder ein fester Monatspreis? Ein Rechenbeispiel mit deinen Zahlen, und was du vor der Wahl einer App prüfen solltest.">
+<meta property="og:url" content="https://bestli.app/de/guides/commission-vs-subscription/">
+<meta property="og:image" content="https://bestli.app/assets/og/de.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/bestli-logo.webp" type="image/webp"><link rel="apple-touch-icon" href="/assets/bestli-logo.webp">
+<style>
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+1F00-2115,U+2117-FFFF}@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB,U+02DD-036F,U+1E00-1EFF}@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500-cyrgr.woff2) format("woff2");unicode-range:U+0370-052F,U+2116}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+1F00-2115,U+2117-FFFF}@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB,U+02DD-036F,U+1E00-1EFF}@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-700-cyrgr.woff2) format("woff2");unicode-range:U+0370-052F,U+2116}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+1F00-2115,U+2117-FFFF}@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB,U+02DD-036F,U+1E00-1EFF}@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-800-cyrgr.woff2) format("woff2");unicode-range:U+0370-052F,U+2116}
+:root{--bg:#fffdf9;--bg2:#f7f2ea;--ink:#17120d;--ink2:#3b3229;--muted:#7a6e62;--line:#ece4d8;--orange:#f47b00;--orange-d:#c25f00;--soft:#fff1dc;--max:1100px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+h1,h2,h3{font-weight:800;margin:0;letter-spacing:-.03em}
+.wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.88);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.03em}
+.brand img{width:34px;height:34px;border-radius:10px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px}
+.hero{position:relative;padding:56px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto auto;width:620px;height:620px;background:radial-gradient(closest-side,rgba(244,123,0,.18),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.kicker{display:inline-block;background:var(--soft);color:var(--orange-d);font-size:13px;font-weight:800;letter-spacing:.02em;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(36px,5.4vw,62px);line-height:1.04;margin:20px 0 18px}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--muted);margin:0 0 28px;max-width:560px}
+.stores{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.stores img{height:48px;width:auto}
+.trust{margin-top:18px;color:var(--muted);font-size:14px;font-weight:600}
+.phone{justify-self:center;width:min(300px,78vw);height:auto;border:11px solid #141414;border-radius:46px;overflow:hidden;box-shadow:0 30px 70px rgba(70,35,0,.22),0 0 0 2px #9a9aa0}
+section{padding:56px 0}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin-bottom:28px}
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.feat svg{width:42px;height:42px;padding:9px;border-radius:12px;background:linear-gradient(135deg,#ffb15c,var(--orange));stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{font-size:20px;margin:16px 0 8px}
+.feat p{margin:0;color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;counter-increment:s}
+.step:before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:6px}.step p{margin:0;color:var(--ink2)}
+.also{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 24px;list-style:none;padding:0;margin:0}
+.also li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:var(--ink2)}
+.also li:before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat}
+.price{background:var(--ink);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.price h2{margin-bottom:10px;color:#fff}
+.price p{margin:0;color:#e9dfd3}
+.price .big{font-size:20px;font-weight:700;color:#fff;margin-bottom:10px}
+.price .tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--orange-d);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--ink2)}
+.read{margin:26px 0 0;font-weight:700}.read a{color:#b35600;text-decoration:none}.read a:after{content:" \2192"}.read a:hover{text-decoration:underline}
+.end{text-align:center}
+.end .stores{justify-content:center;margin-top:20px}
+.others{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.others a{text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;padding:9px 16px;border-radius:999px}
+.others a:hover{border-color:var(--orange);color:var(--orange-d)}
+footer{padding:32px 0 44px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot nav a{text-decoration:none;font-weight:600;color:var(--ink2);margin-left:18px}
+.foot nav a:first-child{margin-left:0}
+@media (max-width:860px){.hero-grid,.price{grid-template-columns:1fr}.phone{margin-top:8px}.steps,.also{grid-template-columns:1fr}}
+@media (max-width:620px){.feats{grid-template-columns:1fr}.cta span{display:none}.price{padding:28px}section{padding:44px 0}}
+@media (prefers-color-scheme:dark){:root{--bg:#14110d;--bg2:#1b1712;--ink:#f6efe6;--ink2:#d9cfc2;--muted:#a89a8a;--line:#2e271f;--soft:#3a2a17}
+ header{background:rgba(20,17,13,.88)}.feat,.step,.faq details,.others a{background:#1f1a14}.cta{background:#f6efe6;color:#17120d}.price{background:#241d15}}
+
+.article{max-width:720px}
+.article .lead{max-width:none}
+.article h2{font-size:clamp(24px,3vw,30px);margin:44px 0 14px}
+.article p,.article li{font-size:17px;color:var(--ink2)}
+.article ul,.article ol{padding-left:22px}
+.article li{margin:6px 0}
+.article li strong,.article p strong{color:var(--ink)}
+.article .check{list-style:none;padding:0}
+.article .check li{position:relative;padding-left:30px}
+.article .check li:before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:6px;border:2px solid var(--orange)}
+.meta{color:var(--muted);font-size:14px;font-weight:600;margin:-6px 0 8px}
+.cta-box{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:28px;margin-top:48px}
+.cta-box h2{margin:0 0 8px!important}
+.cta-box .stores{margin-top:18px}
+.links{margin-top:18px;font-weight:700}
+.links a{color:#b35600;text-decoration:none;margin-right:18px}
+.links a:hover{text-decoration:underline}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Buchungs-App: Provision oder Monatspreis?", "description": "Provision auf jede Buchung oder ein fester Monatspreis? Ein Rechenbeispiel mit deinen Zahlen, und was du vor der Wahl einer App prüfen solltest.", "url": "https://bestli.app/de/guides/commission-vs-subscription/", "inLanguage": "de", "author": {"@type": "Organization", "name": "Bestli", "url": "https://bestli.app/"}, "publisher": {"@type": "Organization", "name": "Bestli", "url": "https://bestli.app/", "logo": {"@type": "ImageObject", "url": "https://bestli.app/assets/bestli-logo-120.webp"}}, "image": "https://bestli.app/assets/og/de.jpg", "mainEntityOfPage": "https://bestli.app/de/guides/commission-vs-subscription/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Bestli", "item": "https://bestli.app/de/"}, {"@type": "ListItem", "position": 2, "name": "Buchungs-App: Provision oder Monatspreis?", "item": "https://bestli.app/de/guides/commission-vs-subscription/"}]}]}</script>
+<script src="/assets/consent.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="/de/"><img src="/assets/bestli-logo-120.webp" alt="" width="34" height="34">Bestli</a><a class="cta" href="/get/">App holen</a></div></header>
+<main>
+<section class="hero"><div class="wrap article">
+<span class="kicker">Ratgeber</span>
+<h1>Buchungs-App: Provision oder Monatspreis?</h1>
+<p class="lead">Für Buchungs-Apps zahlst du meist auf eine von zwei Arten: einen Anteil an jeder Buchung oder einen festen Preis im Monat. Beides kann fair sein. Was für dich günstiger ist, hängt von deinen eigenen Zahlen ab, und das rechnest du in fünf Minuten aus.</p>
+<h2>Die beiden Modelle einfach erklärt</h2>
+<ul>
+<li><strong>Provision</strong>: Die App behält einen Prozentsatz dessen, was der Kunde für eine Buchung zahlt, oder
+eine feste Gebühr pro Buchung. Je mehr gebucht wird, desto mehr zahlst du.</li>
+<li><strong>Monatspreis</strong>: Du zahlst jeden Monat denselben Betrag, egal wie viele Buchungen du hast. Je mehr
+gebucht wird, desto weniger kostet dich jede einzelne Buchung.</li>
+</ul>
+<p>Manche Apps mischen beides, zum Beispiel ein Monatspreis plus eine Gebühr für neue Kunden, die über die App kommen.</p>
+
+<h2>Ein Rechenbeispiel</h2>
+<p>Nimm deine eigenen Zahlen: wie viele Buchungen du im Monat hast und was ein typischer Termin kostet.</p>
+<ul>
+<li>120 Buchungen im Monat × $40 pro Termin = $4.800 über die App gebucht.</li>
+<li>Bei 5 % Provision sind das <strong>$240 im Monat</strong>.</li>
+<li>Ein Monatspreis von $8.99 bleibt <strong>$8.99</strong>, ob du 20 oder 200 Buchungen hast.</li>
+</ul>
+<p>Der Rechner auf unserer <a href="/pricing/de/">Preisseite</a> macht das mit deinen eigenen Zahlen und deiner Währung.</p>
+
+<h2>Wann eine Provision sinnvoll sein kann</h2>
+<p>Wenn du sehr wenige Buchungen hast, kann eine Provision günstiger sein. Bei 5 Buchungen im Monat zu je $30
+sind 5 % Provision $7.50. Ab ein paar Buchungen im Monat ist ein fester Preis fast immer günstiger, und der
+Unterschied wächst mit jedem Monat, in dem du mehr zu tun hast.</p>
+<p>Eine Provision kann sich auch lohnen, wenn die App dir wirklich neue Kunden bringt, die du anders nicht finden
+würdest. Dann ist die Frage, was dir ein neuer Kunde wert ist, nicht nur, was die App kostet.</p>
+
+<h2>Weitere Kosten, die du prüfen solltest</h2>
+<ul class="check">
+<li><strong>Kartengebühren</strong>: Wenn die App die Zahlung abwickelt, kommt meist eine Kartengebühr dazu.</li>
+<li><strong>SMS-Erinnerungen</strong>: Manche Apps berechnen jede SMS oder verkaufen sie in Paketen.</li>
+<li><strong>Mitarbeiter</strong>: Gibt es einen Preis pro Mitarbeiter oder pro Kalender?</li>
+<li><strong>Gebühren für Neukunden</strong>: Ist die Gebühr höher für Kunden, die dich über die App gefunden haben?</li>
+<li><strong>Kündigung</strong>: Kannst du jederzeit gehen und deine Daten mitnehmen?</li>
+<li><strong>Deine Kunden</strong>: Ist das Buchen für sie kostenlos?</li>
+</ul>
+
+<h2>So rechnet Bestli ab</h2>
+<ul>
+<li>Für Kunden immer kostenlos.</li>
+<li><strong>Keine Provision und keine Gebühr pro Buchung.</strong> Kunden bezahlen dich direkt, so wie du schon heute Zahlungen annimmst.</li>
+<li>Ein Monatspreis für alle Business-Funktionen, Mitarbeiterkonten inklusive. Abgerechnet über Apple oder
+Google, jederzeit kündbar.</li>
+<li>Ab dem 1. Januar 2027 bekommen neue Unternehmen einen kostenlosen Monat, danach $8.99/Monat. Unternehmen,
+die vorher angelegt wurden, sind Gründungsmitglieder: kostenlos bis 1. Februar 2027, danach $4.99/Monat im
+ersten Jahr.</li>
+<li>Erinnerungen sind Push-Benachrichtigungen in der App, dafür zahlst du nichts extra. Buchungen und Umsatz
+kannst du jederzeit als CSV exportieren.</li>
+</ul>
+<div class="cta-box"><h2>Probier Bestli aus</h2>
+<p>Kostenlos für deine Kundschaft. Unternehmen zahlen einen festen Monatspreis, ohne Provision pro Buchung.</p>
+<div class="stores"><a href="https://apps.apple.com/app/id6816223412" aria-label="App Store"><img src="/assets/badges/app-store.svg" alt="App Store" width="144" height="48"></a><a href="https://play.google.com/store/apps/details?id=com.bathorizsolt.bookli" aria-label="Google Play"><img src="/assets/badges/google-play.png" alt="Google Play" width="162" height="48"></a></div>
+<p class="links"><a href="/pricing/de/">Preise ansehen</a><a href="/features/de/">Alle Funktionen</a><a href="/guide/de/">Anleitung</a></p>
+<div class="others" style="justify-content:flex-start"><a href="/de/for/small-business/">Jedes kleine Unternehmen</a><a href="/de/for/hair-salons/">Friseure &amp; Barbiere</a><a href="/de/for/massage/">Massage &amp; Spa</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div>© Bestli</div><nav><a href="/de/">Startseite</a><a href="/features/de/">Funktionen</a><a href="/pricing/de/">Preise</a><a href="/guide/de/">Anleitung</a><a href="/privacy/de/">Datenschutzerklärung</a><a href="/terms/de/">Nutzungsbedingungen</a></nav></div></footer>
+</body>
+</html>

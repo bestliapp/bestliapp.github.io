@@ -97,4 +97,136 @@ dagen).</p>
 </ul>
 """,
     },
+    {
+        "slug": "reduce-no-shows",
+        "title": "Færre udeblivelser: 7 ting, der virker | Bestli",
+        "desc": "Tomme tider koster penge. Syv praktiske måder at få færre udeblivelser: påmindelser, klare "
+                "afbudsregler, fair gebyrer, ventelister og mere.",
+        "h1": "Færre udeblivelser: 7 ting, der virker",
+        "lead": "En kunde, der ikke dukker op, koster dig mere end én aftale: tiden var holdt fri, og ingen andre kunne "
+                "booke den. Du kan ikke undgå alle udeblivelser, men de fleste kan forebygges. De her syv vaner virker "
+                "for saloner, behandlere, trænere og alle, der arbejder med aftaler.",
+        "related": ["hair-salons", "massage", "personal-trainers"],
+        "body": """
+<h2>Regn først ud, hvad udeblivelser koster dig</h2>
+<p>Du behøver ingen branchestatistik, kun dine egne tal. Tæl udeblivelserne i den seneste måned, og gang med det,
+et typisk besøg giver.</p>
+<ul>
+<li>4 udeblivelser om måneden × $40 pr. besøg = <strong>$160 om måneden</strong>, eller næsten $2.000 om året.</li>
+<li>Læg de sene afbud til, som du ikke kunne fylde, for i din kalender er det det samme.</li>
+</ul>
+<p>Når du har det tal, er det lettere at vælge, hvilke af trinene herunder der er indsatsen værd.</p>
+
+<h2>1. Mind kunderne om aftalen aftenen før</h2>
+<p>De fleste udeblivelser skyldes ikke uhøflighed, men glemsomhed. En påmindelse aftenen før er den enkleste løsning:
+tidligt nok til at aflyse eller flytte, sent nok til at blive husket. En god påmindelse siger hvad, hvornår og hvor,
+og hvordan man ændrer aftalen, hvis planerne har ændret sig.</p>
+
+<h2>2. Gør afbudsreglen klar, før folk booker</h2>
+<p>Bestem, hvornår en kunde senest kan aflyse eller flytte gratis, for eksempel 24 timer før. Vis så reglen der, hvor
+folk booker, ikke kun når noget går galt. En kunde, der kender reglen på forhånd, melder langt oftere afbud i tide.</p>
+
+<h2>3. Beslut et gebyr for sene afbud og udeblivelser</h2>
+<p>Et gebyr handler ikke om pengene: det gør aftalen til en forpligtelse. Hvis du bruger et:</p>
+<ul>
+<li>Hold det fair, for eksempel en del af prisen i stedet for hele beløbet.</li>
+<li>Sig det tydeligt, før bookingen laves, med de samme ord hver gang.</li>
+<li>Beslut på forhånd, hvornår du frafalder det (sygdom, en nødsituation, første gang), og hold fast i det.</li>
+</ul>
+
+<h2>4. Gør det let at melde afbud</h2>
+<p>Det lyder bagvendt, men det virker. Hvis et afbud kræver et pinligt opkald, kommer nogle bare ikke. Kan de aflyse
+eller flytte med få tryk, hører du om det i tide og kan tilbyde tiden til en anden.</p>
+
+<h2>5. Fyld hullet, når nogen melder afbud</h2>
+<ul>
+<li><strong>En venteliste</strong> til travle tider eller hold: når en plads bliver ledig, kan den næste tage den.</li>
+<li><strong>Annoncér en ledig tid</strong> til kunder, der allerede kender dig, for eksempel „der er lige blevet en tid
+ledig kl. 14:00 i dag“.</li>
+<li><strong>Faste kunder</strong>, der booker samme tid hver uge, efterlader færre huller fra starten.</li>
+</ul>
+
+<h2>6. Notér, hvem der udebliver flere gange</h2>
+<p>De fleste kunder misser en aftale én gang og aldrig igen. Nogle få gør det igen og igen. Notér det på kundens kort,
+så du ser mønsteret, og tal med dem: bed dem bekræfte dagen før, eller kun booke, når de er sikre.</p>
+
+<h2>7. Skriv dine regler ned én gang</h2>
+<p>Afbudsfrist, gebyr, hvad der sker ved forsinkelse: saml det i en kort tekst, som kunderne læser og accepterer før
+deres første besøg. Så slipper du for at forklare det igen og igen, og ingen kan sige, at de ikke vidste det.</p>
+
+<h2>Sådan hjælper Bestli</h2>
+<ul>
+<li>Kunderne får en <strong>påmindelse aftenen før</strong> deres booking.</li>
+<li>Du sætter en <strong>frist for gratis afbud</strong>. Indtil da kan kunderne aflyse eller flytte i appen; derefter
+skal de ringe til dig.</li>
+<li>Du kan sætte et <strong>gebyr for sene afbud eller udeblivelser</strong>. Kunderne ser det på din side, når de
+booker, og når fristen for gratis afbud er udløbet. Bestli håndterer ikke betalinger: gebyret opkræver du selv.</li>
+<li><strong>Husregler</strong>, som en kunde læser og accepterer før sin første booking hos dig.</li>
+<li>Markér en booking som <strong>udeblivelse</strong>: antallet står på kundens kort, og din andel af udeblivelser
+ser du under Indsigter.</li>
+<li><strong>Venteliste</strong> til fyldte holdtimer, og <strong>Annoncér en ledig tid</strong> til kunder, der har gemt
+din virksomhed (op til 3 om dagen).</li>
+<li><strong>Gentagne bookinger</strong> til faste kunder og en påmindelse om at booke igen pr. ydelse.</li>
+</ul>
+""",
+    },
+    {
+        "slug": "commission-vs-subscription",
+        "title": "Bookingapp: kommission eller fast månedspris? | Bestli",
+        "desc": "Kommission på hver booking eller én fast månedspris? Et regneeksempel med dine egne tal, og hvad "
+                "du ellers skal tjekke, før du vælger en app.",
+        "h1": "Bookingapp: kommission eller fast månedspris?",
+        "lead": "Bookingapps betales typisk på en af to måder: en andel af hver booking eller en fast pris om måneden. "
+                "Begge kan være fair. Hvad der er billigst for dig, afhænger af dine egne tal, og det tager fem minutter "
+                "at regne ud.",
+        "related": ["small-business", "hair-salons", "massage"],
+        "body": """
+<h2>De to modeller forklaret enkelt</h2>
+<ul>
+<li><strong>Kommission</strong>: appen beholder en procentdel af det, kunden betaler for hver booking, eller et fast
+gebyr pr. booking. Jo mere du bliver booket, jo mere betaler du.</li>
+<li><strong>Månedspris</strong>: du betaler det samme hver måned, uanset hvor mange bookinger du får. Jo mere du bliver
+booket, jo mindre koster hver booking dig.</li>
+</ul>
+<p>Nogle apps blander de to, for eksempel en månedspris plus et gebyr for nye kunder, som appen skaffer.</p>
+
+<h2>Et regneeksempel</h2>
+<p>Tag dine egne tal: hvor mange bookinger du får om måneden, og hvad et typisk besøg koster.</p>
+<ul>
+<li>120 bookinger om måneden × $40 pr. besøg = $4.800 booket gennem appen.</li>
+<li>Med 5 % kommission er det <strong>$240 om måneden</strong>.</li>
+<li>En månedspris på $8.99 forbliver <strong>$8.99</strong>, uanset om du har 20 eller 200 bookinger.</li>
+</ul>
+<p>Beregneren på vores <a href="/pricing/da/">prisside</a> gør det med dine egne tal og din valuta.</p>
+
+<h2>Hvornår kommission kan give mening</h2>
+<p>Hvis du får meget få bookinger, kan kommission være det billigste. Med 5 bookinger om måneden til $30 er 5 %
+kommission $7.50. Over en håndfuld bookinger om måneden er en fast pris næsten altid billigere, og forskellen
+vokser for hver måned, du får mere at lave.</p>
+<p>Kommission kan også være det værd, hvis appen virkelig giver dig nye kunder, som du ikke ville finde på anden
+måde. Så er spørgsmålet, hvad en ny kunde er værd for dig, ikke kun hvad appen koster.</p>
+
+<h2>Andre udgifter, du skal tjekke</h2>
+<ul class="check">
+<li><strong>Kortgebyrer</strong>: hvis appen tager imod betalingen, kommer der som regel et kortgebyr oveni.</li>
+<li><strong>SMS-påmindelser</strong>: nogle apps tager betaling for hver SMS eller sælger dem i pakker.</li>
+<li><strong>Medarbejdere</strong>: er der en pris pr. medarbejder eller pr. kalender?</li>
+<li><strong>Gebyrer for nye kunder</strong>: er gebyret højere for kunder, der fandt dig gennem appen?</li>
+<li><strong>Opsigelse</strong>: kan du stoppe når som helst og tage dine data med?</li>
+<li><strong>Dine kunder</strong>: er det gratis for dem at booke?</li>
+</ul>
+
+<h2>Sådan tager Bestli betaling</h2>
+<ul>
+<li>Altid gratis for kunderne.</li>
+<li><strong>Ingen kommission og intet gebyr pr. booking.</strong> Kunderne betaler dig direkte, sådan som du allerede tager imod betaling.</li>
+<li>Én månedspris for alle virksomhedsværktøjer, medarbejderkonti inkluderet. Faktureres af Apple eller Google,
+og du kan opsige når som helst.</li>
+<li>Fra 1. januar 2027 får nye virksomheder én gratis måned, derefter $8.99/måned. Virksomheder oprettet før den
+dato er stiftende medlemmer: gratis til 1. februar 2027, derefter $4.99/måned det første år.</li>
+<li>Påmindelser er pushnotifikationer i appen, så de koster ikke ekstra. Du kan eksportere dine bookinger og din
+omsætning som CSV når som helst.</li>
+</ul>
+""",
+    },
 ]
