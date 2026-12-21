@@ -1,6 +1,20 @@
 # Articles for /guides/<slug>/ (English). Built by _seo/build_guides.py.
 # Only claims that are true for the app today (see Bookli_Android/docs/seo/SEO_AUDIT.md §3).
 # "published" is the date shown on the page and in the Article data; set it when the owner approves.
+# Translations (guides_<lang>.py) use the same slugs and take "published" from here.
+
+UI = {
+    "kicker": "Guide",
+    "cta_h": "Try Bestli",
+    "cta_p": "Free for your clients. Businesses pay one monthly price, with no commission per booking.",
+    "pricing": "See pricing",
+    "features": "All features",
+    "guide": "User guide",
+    "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+               "October", "November", "December"],
+    "date": "{d} {month} {y}",
+    "read": "How to take bookings without a website",
+}
 
 ARTICLES = [
     {
@@ -9,7 +23,6 @@ ARTICLES = [
         "desc": "No website yet? How small businesses take appointments with a booking link, a QR code at the "
                 "desk and a free client app. A practical guide.",
         "h1": "How to take bookings without a website",
-        "kicker": "Guide",
         "lead": "Plenty of good businesses don't have a website, and don't need one to get booked. "
                 "What clients need is a quick way to see what you offer and pick a time. "
                 "Here is how to get there with what you already have: a phone and a profile people can find.",

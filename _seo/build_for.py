@@ -155,7 +155,7 @@ def page(lang, slug, T, P):
 <meta property="og:description" content="%(desc)s">
 <meta property="og:url" content="%(base)s%(me)s">
 <meta property="og:image" content="%(base)s/assets/og/%(lang)s.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/bestli-logo.webp" type="image/webp"><link rel="apple-touch-icon" href="/assets/bestli-logo.webp">
 <link rel="preload" href="/assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
 <style>%(css)s</style>
 <script type="application/ld+json">%(ld)s</script>
@@ -204,8 +204,28 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         pricing=("/pricing/" if lang == "en" else "/pricing/%s/" % lang), pricing_l=e(T["pricing_l"]), privacy=legal(lang, "privacy"), privacy_l=e(T["privacy"]),
         terms=legal(lang, "terms"), terms_l=e(T["terms"]),
         locale={"en": "en_US", "hu": "hu_HU", "de": "de_DE", "da": "da_DK", "nl": "nl_NL", "es": "es_ES"}[lang],
-        read=('<p class="read"><a href="/guides/booking-without-website/">How to take bookings without a website</a></p>' if lang == "en" and slug in ("small-business", "cleaning", "tutors", "photographers", "personal-trainers") else ""),
+        read=guide_link(lang, slug),
         f_hidden=(" hidden" if OFFER_OVER else ""), s_hidden=("" if OFFER_OVER else " hidden"))
+
+
+GUIDE_ON = ("small-business", "cleaning", "tutors", "photographers", "personal-trainers")
+
+
+def guide_link(lang, slug):
+    """Link to the "bookings without a website" article on some trade pages, in the page's language."""
+    path = os.path.join(HERE, "guides_%s.py" % lang)
+    if slug not in GUIDE_ON or not os.path.exists(path):
+        return ""
+    text = load_module("guides_" + lang).UI["read"]
+    href = "/guides/booking-without-website/" if lang == "en" else "/%s/guides/booking-without-website/" % lang
+    return '<p class="read"><a href="%s">%s</a></p>' % (href, e(text))
+
+
+def load_module(name):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(HERE, name + ".py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def small_image(path, widths=(400, 560)):
