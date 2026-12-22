@@ -115,7 +115,7 @@ when you announce one (up to three a day).</p>
         "lead": "A client who doesn't turn up costs you more than one appointment: the time was kept free, "
                 "and nobody else could book it. You can't stop every no-show, but most of them can be prevented. "
                 "These seven habits work for salons, therapists, trainers and anyone who works by appointment.",
-        "published": "",
+        "published": "2026-12-22",
         "related": ["hair-salons", "massage", "personal-trainers"],
         "body": """
 <h2>First, work out what no-shows cost you</h2>
@@ -193,7 +193,7 @@ your business (up to 3 a day).</li>
         "lead": "Booking apps are paid for in two main ways: a share of every booking, or one fixed price a month. "
                 "Both can be fair. Which one costs you less depends on your own numbers, and it takes "
                 "five minutes to work out.",
-        "published": "",
+        "published": "2026-12-22",
         "related": ["small-business", "hair-salons", "massage"],
         "body": """
 <h2>The two models in plain words</h2>

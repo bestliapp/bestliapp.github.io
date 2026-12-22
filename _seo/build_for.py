@@ -100,7 +100,7 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin-bottom:28px}
 .faq summary:after{content:"+";color:var(--orange-d);font-size:22px;line-height:1}
 .faq details[open] summary:after{content:"–"}
 .faq p{margin:10px 0 0;color:var(--ink2)}
-.read{margin:26px 0 0;font-weight:700}.read a{color:#b35600;text-decoration:none}.read a:after{content:" \\2192"}.read a:hover{text-decoration:underline}
+.read{margin:26px 0 0;font-weight:700}.read a{color:#b35600;text-decoration:none}.read a:after{content:" \\2192"}.read a:hover{text-decoration:underline}.read+.read{margin-top:8px}
 .end{text-align:center}
 .end .stores{justify-content:center;margin-top:20px}
 .others{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
@@ -208,17 +208,27 @@ if (new Date() >= new Date("2027-01-01T00:00:00")) {
         f_hidden=(" hidden" if OFFER_OVER else ""), s_hidden=("" if OFFER_OVER else " hidden"))
 
 
-GUIDE_ON = ("small-business", "cleaning", "tutors", "photographers", "personal-trainers")
+# Which guide articles each trade page links to (only articles with a "published" date in guides_en.py).
+GUIDE_ON = {
+    "booking-without-website": ("small-business", "cleaning", "tutors", "photographers", "personal-trainers"),
+    "reduce-no-shows": ("hair-salons", "nail-salons", "beauty-salons", "massage", "personal-trainers", "yoga-pilates"),
+    "commission-vs-subscription": ("small-business", "hair-salons", "nail-salons", "beauty-salons", "massage"),
+}
 
 
 def guide_link(lang, slug):
-    """Link to the "bookings without a website" article on some trade pages, in the page's language."""
+    """Links to the guide articles that fit this trade page, in the page's language, titled as the article."""
     path = os.path.join(HERE, "guides_%s.py" % lang)
-    if slug not in GUIDE_ON or not os.path.exists(path):
+    if not os.path.exists(path):
         return ""
-    text = load_module("guides_" + lang).UI["read"]
-    href = "/guides/booking-without-website/" if lang == "en" else "/%s/guides/booking-without-website/" % lang
-    return '<p class="read"><a href="%s">%s</a></p>' % (href, e(text))
+    published = {a["slug"] for a in load_module("guides_en").ARTICLES if a.get("published")}
+    titles = {a["slug"]: a["h1"] for a in load_module("guides_" + lang).ARTICLES}
+    out = ""
+    for article, trades in GUIDE_ON.items():
+        if slug in trades and article in published and article in titles:
+            href = "/guides/%s/" % article if lang == "en" else "/%s/guides/%s/" % (lang, article)
+            out += '<p class="read"><a href="%s">%s</a></p>' % (href, e(titles[article]))
+    return out
 
 
 def load_module(name):
